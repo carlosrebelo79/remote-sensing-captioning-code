@@ -1,0 +1,60 @@
+{
+  "citation": "",
+  "description": "NWPU_Captions",
+  "features": {
+    "filename": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "imgid": {
+      "dtype": "int64",
+      "_type": "Value"
+    },
+    "sentids": {
+      "dtype": "int64",
+      "_type": "Value"
+    },
+    "caption_Portuguese": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "caption_Spanish": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "caption_French": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "caption_German": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "caption_Dutch": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "caption_Italian": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "caption_Korean": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "caption_Chinese": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "caption_Russian": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "caption": {
+      "dtype": "string",
+      "_type": "Value"
+    }
+  },
+  "homepage": "",
+  "license": ""
+}

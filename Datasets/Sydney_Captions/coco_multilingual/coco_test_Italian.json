@@ -1,0 +1,2052 @@
+{
+  "info": {
+    "year": 2024,
+    "version": 1,
+    "description": "none",
+    "contributor": "none",
+    "url": "none",
+    "date_created": "2024-06-20 15:52:33.875526"
+  },
+  "images": [
+    {
+      "id": 218,
+      "width": 0,
+      "height": 0,
+      "file_name": "219.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.833805"
+    },
+    {
+      "id": 219,
+      "width": 0,
+      "height": 0,
+      "file_name": "220.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.834530"
+    },
+    {
+      "id": 220,
+      "width": 0,
+      "height": 0,
+      "file_name": "221.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.835262"
+    },
+    {
+      "id": 221,
+      "width": 0,
+      "height": 0,
+      "file_name": "222.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.835972"
+    },
+    {
+      "id": 222,
+      "width": 0,
+      "height": 0,
+      "file_name": "223.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.836694"
+    },
+    {
+      "id": 223,
+      "width": 0,
+      "height": 0,
+      "file_name": "224.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.837425"
+    },
+    {
+      "id": 224,
+      "width": 0,
+      "height": 0,
+      "file_name": "225.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.838149"
+    },
+    {
+      "id": 225,
+      "width": 0,
+      "height": 0,
+      "file_name": "226.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.838854"
+    },
+    {
+      "id": 226,
+      "width": 0,
+      "height": 0,
+      "file_name": "227.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.839577"
+    },
+    {
+      "id": 227,
+      "width": 0,
+      "height": 0,
+      "file_name": "228.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.840285"
+    },
+    {
+      "id": 228,
+      "width": 0,
+      "height": 0,
+      "file_name": "229.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.841027"
+    },
+    {
+      "id": 229,
+      "width": 0,
+      "height": 0,
+      "file_name": "230.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.841737"
+    },
+    {
+      "id": 230,
+      "width": 0,
+      "height": 0,
+      "file_name": "231.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.842469"
+    },
+    {
+      "id": 231,
+      "width": 0,
+      "height": 0,
+      "file_name": "232.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.843178"
+    },
+    {
+      "id": 232,
+      "width": 0,
+      "height": 0,
+      "file_name": "233.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.843901"
+    },
+    {
+      "id": 233,
+      "width": 0,
+      "height": 0,
+      "file_name": "234.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.844616"
+    },
+    {
+      "id": 234,
+      "width": 0,
+      "height": 0,
+      "file_name": "235.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.845366"
+    },
+    {
+      "id": 235,
+      "width": 0,
+      "height": 0,
+      "file_name": "236.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.846080"
+    },
+    {
+      "id": 236,
+      "width": 0,
+      "height": 0,
+      "file_name": "237.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.846808"
+    },
+    {
+      "id": 237,
+      "width": 0,
+      "height": 0,
+      "file_name": "238.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.847525"
+    },
+    {
+      "id": 238,
+      "width": 0,
+      "height": 0,
+      "file_name": "239.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.848249"
+    },
+    {
+      "id": 239,
+      "width": 0,
+      "height": 0,
+      "file_name": "240.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.848957"
+    },
+    {
+      "id": 240,
+      "width": 0,
+      "height": 0,
+      "file_name": "241.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.849693"
+    },
+    {
+      "id": 241,
+      "width": 0,
+      "height": 0,
+      "file_name": "242.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.850397"
+    },
+    {
+      "id": 263,
+      "width": 0,
+      "height": 0,
+      "file_name": "264.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.851118"
+    },
+    {
+      "id": 309,
+      "width": 0,
+      "height": 0,
+      "file_name": "310.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.851828"
+    },
+    {
+      "id": 310,
+      "width": 0,
+      "height": 0,
+      "file_name": "311.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.852557"
+    },
+    {
+      "id": 311,
+      "width": 0,
+      "height": 0,
+      "file_name": "312.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.853286"
+    },
+    {
+      "id": 312,
+      "width": 0,
+      "height": 0,
+      "file_name": "313.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.854019"
+    },
+    {
+      "id": 313,
+      "width": 0,
+      "height": 0,
+      "file_name": "314.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.854727"
+    },
+    {
+      "id": 355,
+      "width": 0,
+      "height": 0,
+      "file_name": "356.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.855458"
+    },
+    {
+      "id": 356,
+      "width": 0,
+      "height": 0,
+      "file_name": "357.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.856170"
+    },
+    {
+      "id": 357,
+      "width": 0,
+      "height": 0,
+      "file_name": "358.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.856897"
+    },
+    {
+      "id": 358,
+      "width": 0,
+      "height": 0,
+      "file_name": "359.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.857624"
+    },
+    {
+      "id": 442,
+      "width": 0,
+      "height": 0,
+      "file_name": "443.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.858354"
+    },
+    {
+      "id": 443,
+      "width": 0,
+      "height": 0,
+      "file_name": "444.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.859065"
+    },
+    {
+      "id": 444,
+      "width": 0,
+      "height": 0,
+      "file_name": "445.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.859789"
+    },
+    {
+      "id": 445,
+      "width": 0,
+      "height": 0,
+      "file_name": "446.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.860506"
+    },
+    {
+      "id": 446,
+      "width": 0,
+      "height": 0,
+      "file_name": "447.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.861241"
+    },
+    {
+      "id": 447,
+      "width": 0,
+      "height": 0,
+      "file_name": "448.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.861948"
+    },
+    {
+      "id": 448,
+      "width": 0,
+      "height": 0,
+      "file_name": "449.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.862677"
+    },
+    {
+      "id": 449,
+      "width": 0,
+      "height": 0,
+      "file_name": "450.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.863389"
+    },
+    {
+      "id": 450,
+      "width": 0,
+      "height": 0,
+      "file_name": "451.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.864116"
+    },
+    {
+      "id": 538,
+      "width": 0,
+      "height": 0,
+      "file_name": "539.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.864826"
+    },
+    {
+      "id": 539,
+      "width": 0,
+      "height": 0,
+      "file_name": "540.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.865576"
+    },
+    {
+      "id": 540,
+      "width": 0,
+      "height": 0,
+      "file_name": "541.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.866291"
+    },
+    {
+      "id": 541,
+      "width": 0,
+      "height": 0,
+      "file_name": "542.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.867021"
+    },
+    {
+      "id": 542,
+      "width": 0,
+      "height": 0,
+      "file_name": "543.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.867732"
+    },
+    {
+      "id": 543,
+      "width": 0,
+      "height": 0,
+      "file_name": "544.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.868456"
+    },
+    {
+      "id": 544,
+      "width": 0,
+      "height": 0,
+      "file_name": "545.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.869179"
+    },
+    {
+      "id": 545,
+      "width": 0,
+      "height": 0,
+      "file_name": "546.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.869906"
+    },
+    {
+      "id": 546,
+      "width": 0,
+      "height": 0,
+      "file_name": "547.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.870618"
+    },
+    {
+      "id": 607,
+      "width": 0,
+      "height": 0,
+      "file_name": "608.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.871345"
+    },
+    {
+      "id": 608,
+      "width": 0,
+      "height": 0,
+      "file_name": "609.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.872053"
+    },
+    {
+      "id": 609,
+      "width": 0,
+      "height": 0,
+      "file_name": "610.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.872779"
+    },
+    {
+      "id": 610,
+      "width": 0,
+      "height": 0,
+      "file_name": "611.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.873500"
+    },
+    {
+      "id": 611,
+      "width": 0,
+      "height": 0,
+      "file_name": "612.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.874228"
+    },
+    {
+      "id": 612,
+      "width": 0,
+      "height": 0,
+      "file_name": "613.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.874940"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 0,
+      "image_id": 218,
+      "caption": "Un quartiere residenziale con molte case disposte in modo ordinato e un pezzo di prato nell'angolo in alto a destra."
+    },
+    {
+      "id": 1,
+      "image_id": 218,
+      "caption": "Ci sono molte case con tetti rossi e arancioni disposti in modo compatto, mentre un prato nell'angolo in alto a destra."
+    },
+    {
+      "id": 2,
+      "image_id": 218,
+      "caption": "Un quartiere residenziale con molte case disposte in modo ordinato e un pezzo di prato nell'angolo in alto a destra."
+    },
+    {
+      "id": 3,
+      "image_id": 218,
+      "caption": "Un sacco di case con tetti rossi e arancioni disposti in modo compatto e un pezzo di prato nell'angolo in alto a destra."
+    },
+    {
+      "id": 4,
+      "image_id": 218,
+      "caption": "Molte case con tetti rossi e arancioni disposte in modo compatto e un pezzo di prato nell'angolo in alto a destra."
+    },
+    {
+      "id": 5,
+      "image_id": 219,
+      "caption": "Un quartiere residenziale con molte case disposte in linee e alcune strade attraversano questa zona."
+    },
+    {
+      "id": 6,
+      "image_id": 219,
+      "caption": "Ci sono molte case con tetti rossi e arancioni disposti a raggiera."
+    },
+    {
+      "id": 7,
+      "image_id": 219,
+      "caption": "Si tratta di una zona residenziale con molte case disposte in fila e alcune strade che attraversano questa zona."
+    },
+    {
+      "id": 8,
+      "image_id": 219,
+      "caption": "Numerose case con tetti rossi e arancioni, disposte in modo compatto, e alcune strade attraversano questa zona."
+    },
+    {
+      "id": 9,
+      "image_id": 219,
+      "caption": "Molte case con tetti rossi e arancioni disposti in modo compatto e alcune strade attraversano questa zona."
+    },
+    {
+      "id": 10,
+      "image_id": 220,
+      "caption": "Un quartiere residenziale con molte case disposte in modo ordinato e una grande autostrada accanto."
+    },
+    {
+      "id": 11,
+      "image_id": 220,
+      "caption": "Ci sono molte case con tetti rossi e arancioni disposti in modo compatto, mentre una grande autostrada adiacente."
+    },
+    {
+      "id": 12,
+      "image_id": 220,
+      "caption": "Un quartiere residenziale con molte case disposte in modo ordinato e una strada larga."
+    },
+    {
+      "id": 13,
+      "image_id": 220,
+      "caption": "Un sacco di case con tetti rossi e arancioni disposti in modo compatto, mentre una grande autostrada a fianco."
+    },
+    {
+      "id": 14,
+      "image_id": 220,
+      "caption": "Molte case con tetti rossi e arancioni disposte in modo compatto e una strada larga accanto."
+    },
+    {
+      "id": 15,
+      "image_id": 221,
+      "caption": "Un quartiere residenziale con molte case disposte in modo compatto e alcune strade che attraversano questa zona."
+    },
+    {
+      "id": 16,
+      "image_id": 221,
+      "caption": "Ci sono molte case con tetti grigi e arancioni disposti a raggiera."
+    },
+    {
+      "id": 17,
+      "image_id": 221,
+      "caption": "Un quartiere residenziale con molte case disposte in modo ordinato, mentre alcune strade attraversano questa zona."
+    },
+    {
+      "id": 18,
+      "image_id": 221,
+      "caption": "Numerose case con tetti rossi e arancioni disposte in modo compatto, mentre alcune strade attraversano questa zona."
+    },
+    {
+      "id": 19,
+      "image_id": 221,
+      "caption": "Molte case con tetti rossi e arancioni disposti in modo compatto."
+    },
+    {
+      "id": 20,
+      "image_id": 222,
+      "caption": "Molte case ordinate con alcune strade attraversano questa zona."
+    },
+    {
+      "id": 21,
+      "image_id": 222,
+      "caption": "Un quartiere residenziale con molte case disposte in modo ordinato e alcune strade che attraversano questa zona."
+    },
+    {
+      "id": 22,
+      "image_id": 222,
+      "caption": "Si tratta di una zona residenziale con un gran numero di case disposte in modo compatto e alcune strade attraversano questa zona."
+    },
+    {
+      "id": 23,
+      "image_id": 222,
+      "caption": "Un quartiere residenziale con alcune case disposte in modo ordinato."
+    },
+    {
+      "id": 24,
+      "image_id": 222,
+      "caption": "Numerose case con tetti rossi e arancioni, disposte in modo compatto nella zona residenziale."
+    },
+    {
+      "id": 25,
+      "image_id": 223,
+      "caption": "Molte case disposte in linee con alcune strade attraversano questa zona."
+    },
+    {
+      "id": 26,
+      "image_id": 223,
+      "caption": "Si tratta di una zona residenziale con un sacco di case disposte in linee."
+    },
+    {
+      "id": 27,
+      "image_id": 223,
+      "caption": "Si tratta di una zona residenziale con molte case disposte in fila e alcune strade che attraversano l'area."
+    },
+    {
+      "id": 28,
+      "image_id": 223,
+      "caption": "Una zona residenziale fitta con un sacco di case disposte in linee mentre alcune strade passano attraverso."
+    },
+    {
+      "id": 29,
+      "image_id": 223,
+      "caption": "Nella zona ci sono molte case, disposte in file, e alcune strade che attraversano l'area."
+    },
+    {
+      "id": 30,
+      "image_id": 224,
+      "caption": "Molte case disposte in linee con alcune strade attraversano questa zona."
+    },
+    {
+      "id": 31,
+      "image_id": 224,
+      "caption": "Si tratta di una zona residenziale con un sacco di case disposte in linee."
+    },
+    {
+      "id": 32,
+      "image_id": 224,
+      "caption": "Si tratta di una zona residenziale con molte case disposte in fila e alcune strade che attraversano l'area."
+    },
+    {
+      "id": 33,
+      "image_id": 224,
+      "caption": "Una zona residenziale fitta con un sacco di case disposte in linee mentre alcune strade passano attraverso."
+    },
+    {
+      "id": 34,
+      "image_id": 224,
+      "caption": "Nella zona ci sono molte case, disposte in file, e alcune strade che attraversano l'area."
+    },
+    {
+      "id": 35,
+      "image_id": 225,
+      "caption": "Molte case disposte in linee con alcune strade attraversano questa zona."
+    },
+    {
+      "id": 36,
+      "image_id": 225,
+      "caption": "Si tratta di una zona residenziale con un sacco di case disposte in linee."
+    },
+    {
+      "id": 37,
+      "image_id": 225,
+      "caption": "Si tratta di una zona residenziale con molte case disposte in fila e alcune strade che attraversano l'area."
+    },
+    {
+      "id": 38,
+      "image_id": 225,
+      "caption": "Una zona residenziale fitta con un sacco di case disposte in linee mentre alcune strade passano attraverso."
+    },
+    {
+      "id": 39,
+      "image_id": 225,
+      "caption": "Nella zona ci sono molte case, disposte in file, e alcune strade che attraversano l'area."
+    },
+    {
+      "id": 40,
+      "image_id": 226,
+      "caption": "Molte case disposte in linee con alcune strade attraversano questa zona."
+    },
+    {
+      "id": 41,
+      "image_id": 226,
+      "caption": "Si tratta di una zona residenziale con un sacco di case disposte in linee."
+    },
+    {
+      "id": 42,
+      "image_id": 226,
+      "caption": "Si tratta di una zona residenziale con molte case disposte in fila e alcune strade che attraversano l'area."
+    },
+    {
+      "id": 43,
+      "image_id": 226,
+      "caption": "Una zona residenziale fitta con un sacco di case disposte in linee mentre alcune strade passano attraverso."
+    },
+    {
+      "id": 44,
+      "image_id": 226,
+      "caption": "Nella zona ci sono molte case, disposte in file, e alcune strade che attraversano l'area."
+    },
+    {
+      "id": 45,
+      "image_id": 227,
+      "caption": "Molte case disposte ordinatamente e divise in rettangoli da alcune strade."
+    },
+    {
+      "id": 46,
+      "image_id": 227,
+      "caption": "Un quartiere residenziale con un sacco di case disposte ordinatamente e alcune strade attraversano questa zona."
+    },
+    {
+      "id": 47,
+      "image_id": 227,
+      "caption": "Numerose case ordinate nell'area residenziale e divise in rettangoli da alcune strade."
+    },
+    {
+      "id": 48,
+      "image_id": 227,
+      "caption": "Si tratta di una zona residenziale con molte case disposte in modo ordinato."
+    },
+    {
+      "id": 49,
+      "image_id": 227,
+      "caption": "Ci sono un sacco di case disposte in modo compatto e divise in rettangoli da alcune strade."
+    },
+    {
+      "id": 50,
+      "image_id": 228,
+      "caption": "Molte case disposte ordinatamente e divise in rettangoli da alcune strade."
+    },
+    {
+      "id": 51,
+      "image_id": 228,
+      "caption": "Un quartiere residenziale con un sacco di case disposte ordinatamente e alcune strade attraversano questa zona."
+    },
+    {
+      "id": 52,
+      "image_id": 228,
+      "caption": "Numerose case ordinate nell'area residenziale e divise in rettangoli da alcune strade."
+    },
+    {
+      "id": 53,
+      "image_id": 228,
+      "caption": "Si tratta di una zona residenziale con molte case disposte in modo ordinato."
+    },
+    {
+      "id": 54,
+      "image_id": 228,
+      "caption": "Ci sono un sacco di case disposte in modo compatto e divise in rettangoli da alcune strade."
+    },
+    {
+      "id": 55,
+      "image_id": 229,
+      "caption": "Molte case disposte ordinatamente e divise in rettangoli da alcune strade."
+    },
+    {
+      "id": 56,
+      "image_id": 229,
+      "caption": "Un quartiere residenziale con un sacco di case disposte ordinatamente e alcune strade attraversano questa zona."
+    },
+    {
+      "id": 57,
+      "image_id": 229,
+      "caption": "Numerose case ordinate nell'area residenziale e divise in rettangoli da alcune strade."
+    },
+    {
+      "id": 58,
+      "image_id": 229,
+      "caption": "Si tratta di una zona residenziale con molte case disposte in modo ordinato."
+    },
+    {
+      "id": 59,
+      "image_id": 229,
+      "caption": "Ci sono un sacco di case disposte in modo compatto e divise in rettangoli da alcune strade."
+    },
+    {
+      "id": 60,
+      "image_id": 230,
+      "caption": "Molte case disposte in modo compatto mentre un pezzo di prato accanto."
+    },
+    {
+      "id": 61,
+      "image_id": 230,
+      "caption": "Un quartiere residenziale con molte case disposte in modo ordinato, mentre un pezzo di prato accanto."
+    },
+    {
+      "id": 62,
+      "image_id": 230,
+      "caption": "Una zona residenziale fitta con molte case disposte in modo ordinato."
+    },
+    {
+      "id": 63,
+      "image_id": 230,
+      "caption": "Si tratta di una zona residenziale con molte case disposte in modo ordinato, mentre un prato accanto."
+    },
+    {
+      "id": 64,
+      "image_id": 230,
+      "caption": "Ci sono molte case disposte ordinatamente con un pezzo di prato accanto."
+    },
+    {
+      "id": 65,
+      "image_id": 231,
+      "caption": "Questa zona \u00e8 caratterizzata da un gran numero di case disposte in fila, con alcune strade che la attraversano."
+    },
+    {
+      "id": 66,
+      "image_id": 231,
+      "caption": "Numerose case disposte in fila nella fitta zona residenziale."
+    },
+    {
+      "id": 67,
+      "image_id": 231,
+      "caption": "Un quartiere residenziale con molte case disposte in linee."
+    },
+    {
+      "id": 68,
+      "image_id": 231,
+      "caption": "Un quartiere residenziale con un sacco di case disposte in linee."
+    },
+    {
+      "id": 69,
+      "image_id": 231,
+      "caption": "In questa zona si trovano numerose case disposte in fila, con alcune strade che attraversano l'area."
+    },
+    {
+      "id": 70,
+      "image_id": 232,
+      "caption": "Un quartiere residenziale con molte case disposte in modo ordinato."
+    },
+    {
+      "id": 71,
+      "image_id": 232,
+      "caption": "Molte case disposte in modo compatto e divise in rettangoli da alcune strade."
+    },
+    {
+      "id": 72,
+      "image_id": 232,
+      "caption": "Si tratta di una zona residenziale con molte case disposte in modo ordinato e divise in rettangoli da alcune strade."
+    },
+    {
+      "id": 73,
+      "image_id": 232,
+      "caption": "Numerose case ordinate nell'area residenziale e divise in rettangoli da alcune strade."
+    },
+    {
+      "id": 74,
+      "image_id": 232,
+      "caption": "Ci sono molte case disposte in modo ordinato e divise in rettangoli da alcune strade."
+    },
+    {
+      "id": 75,
+      "image_id": 233,
+      "caption": "Un quartiere residenziale con molte case disposte in modo ordinato."
+    },
+    {
+      "id": 76,
+      "image_id": 233,
+      "caption": "Molte case disposte in modo compatto e divise in rettangoli da alcune strade."
+    },
+    {
+      "id": 77,
+      "image_id": 233,
+      "caption": "Si tratta di una zona residenziale con molte case disposte in modo ordinato e divise in rettangoli da alcune strade."
+    },
+    {
+      "id": 78,
+      "image_id": 233,
+      "caption": "Numerose case ordinate nell'area residenziale e divise in rettangoli da alcune strade."
+    },
+    {
+      "id": 79,
+      "image_id": 233,
+      "caption": "Ci sono molte case disposte in modo ordinato e divise in rettangoli da alcune strade."
+    },
+    {
+      "id": 80,
+      "image_id": 234,
+      "caption": "Un quartiere residenziale con molte case disposte in modo ordinato."
+    },
+    {
+      "id": 81,
+      "image_id": 234,
+      "caption": "Molte case disposte in modo compatto e divise in rettangoli da alcune strade."
+    },
+    {
+      "id": 82,
+      "image_id": 234,
+      "caption": "Si tratta di una zona residenziale con molte case disposte in modo ordinato e divise in rettangoli da alcune strade."
+    },
+    {
+      "id": 83,
+      "image_id": 234,
+      "caption": "Numerose case ordinate nell'area residenziale e divise in rettangoli da alcune strade."
+    },
+    {
+      "id": 84,
+      "image_id": 234,
+      "caption": "Ci sono molte case disposte in modo ordinato e divise in rettangoli da alcune strade."
+    },
+    {
+      "id": 85,
+      "image_id": 235,
+      "caption": "Un quartiere residenziale con molte case disposte in modo ordinato."
+    },
+    {
+      "id": 86,
+      "image_id": 235,
+      "caption": "Molte case disposte in modo compatto e divise in rettangoli da alcune strade."
+    },
+    {
+      "id": 87,
+      "image_id": 235,
+      "caption": "Si tratta di una zona residenziale con molte case disposte in modo ordinato e divise in rettangoli da alcune strade."
+    },
+    {
+      "id": 88,
+      "image_id": 235,
+      "caption": "Numerose case ordinate nell'area residenziale e divise in rettangoli da alcune strade."
+    },
+    {
+      "id": 89,
+      "image_id": 235,
+      "caption": "Ci sono molte case disposte in modo ordinato e divise in rettangoli da alcune strade."
+    },
+    {
+      "id": 90,
+      "image_id": 236,
+      "caption": "Un quartiere residenziale con molte case disposte in modo ordinato."
+    },
+    {
+      "id": 91,
+      "image_id": 236,
+      "caption": "Molte case disposte in modo compatto e divise in rettangoli da alcune strade."
+    },
+    {
+      "id": 92,
+      "image_id": 236,
+      "caption": "Si tratta di una zona residenziale con molte case disposte in modo ordinato e divise in rettangoli da alcune strade."
+    },
+    {
+      "id": 93,
+      "image_id": 236,
+      "caption": "Numerose case ordinate nell'area residenziale e divise in rettangoli da alcune strade."
+    },
+    {
+      "id": 94,
+      "image_id": 236,
+      "caption": "Ci sono molte case disposte in modo ordinato e divise in rettangoli da alcune strade."
+    },
+    {
+      "id": 95,
+      "image_id": 237,
+      "caption": "Questa zona \u00e8 caratterizzata da un gran numero di case disposte in fila, con alcune strade che la attraversano."
+    },
+    {
+      "id": 96,
+      "image_id": 237,
+      "caption": "Numerose case disposte in fila nella fitta zona residenziale."
+    },
+    {
+      "id": 97,
+      "image_id": 237,
+      "caption": "Un quartiere residenziale con molte case disposte in linee."
+    },
+    {
+      "id": 98,
+      "image_id": 237,
+      "caption": "Un quartiere residenziale con un sacco di case disposte in linee."
+    },
+    {
+      "id": 99,
+      "image_id": 237,
+      "caption": "In questa zona si trovano numerose case disposte in fila, con alcune strade che attraversano l'area."
+    },
+    {
+      "id": 100,
+      "image_id": 238,
+      "caption": "Questa zona \u00e8 caratterizzata da un gran numero di case disposte in fila, con alcune strade che la attraversano."
+    },
+    {
+      "id": 101,
+      "image_id": 238,
+      "caption": "Numerose case disposte in fila nella fitta zona residenziale."
+    },
+    {
+      "id": 102,
+      "image_id": 238,
+      "caption": "Un quartiere residenziale con molte case disposte in linee."
+    },
+    {
+      "id": 103,
+      "image_id": 238,
+      "caption": "Un quartiere residenziale con un sacco di case disposte in linee."
+    },
+    {
+      "id": 104,
+      "image_id": 238,
+      "caption": "In questa zona si trovano numerose case disposte in fila, con alcune strade che attraversano l'area."
+    },
+    {
+      "id": 105,
+      "image_id": 239,
+      "caption": "Numerose case con tetti rossi e arancioni, ordinate nell'area residenziale."
+    },
+    {
+      "id": 106,
+      "image_id": 239,
+      "caption": "Numerose case ordinate e alcune strade attraversano questa zona."
+    },
+    {
+      "id": 107,
+      "image_id": 239,
+      "caption": "Un quartiere residenziale con alcune case di tetti arancioni disposte ordinatamente."
+    },
+    {
+      "id": 108,
+      "image_id": 239,
+      "caption": "Si tratta di una zona residenziale con molte case disposte in modo ordinato e alcune strade attraversano questa zona."
+    },
+    {
+      "id": 109,
+      "image_id": 239,
+      "caption": "Un quartiere residenziale con molte case disposte in modo ordinato e alcune strade attraversano questa zona."
+    },
+    {
+      "id": 110,
+      "image_id": 240,
+      "caption": "In questa zona si trovano molte case ordinate con una strada larga."
+    },
+    {
+      "id": 111,
+      "image_id": 240,
+      "caption": "Una zona residenziale fitta con molte case disposte in modo ordinato."
+    },
+    {
+      "id": 112,
+      "image_id": 240,
+      "caption": "Un quartiere residenziale con molte case con tetti rossi e arancioni disposte ordinatamente."
+    },
+    {
+      "id": 113,
+      "image_id": 240,
+      "caption": "Si tratta di una zona residenziale densa, con molte case disposte in modo ordinato."
+    },
+    {
+      "id": 114,
+      "image_id": 240,
+      "caption": "Un quartiere residenziale con un sacco di case disposte ordinatamente, mentre una strada larga attraversa questa zona."
+    },
+    {
+      "id": 115,
+      "image_id": 241,
+      "caption": "Un quartiere residenziale con molte case disposte in modo ordinato e una strada statale passava vicino."
+    },
+    {
+      "id": 116,
+      "image_id": 241,
+      "caption": "Si tratta di una zona residenziale con molte case disposte in modo ordinato, mentre una strada statale passava vicino."
+    },
+    {
+      "id": 117,
+      "image_id": 241,
+      "caption": "Molte case sistemate in modo ordinato mentre una strada passava accanto."
+    },
+    {
+      "id": 118,
+      "image_id": 241,
+      "caption": "Nella zona residenziale ci sono molte case ordinate, mentre una strada passa vicino."
+    },
+    {
+      "id": 119,
+      "image_id": 241,
+      "caption": "Un quartiere residenziale con molte case disposte in modo ordinato e una strada statale passava vicino."
+    },
+    {
+      "id": 120,
+      "image_id": 263,
+      "caption": "Un aereo bianco parcheggiato in aeroporto con alcune piste di atterraggio accanto."
+    },
+    {
+      "id": 121,
+      "image_id": 263,
+      "caption": "Un aereo bianco parcheggiato in aeroporto con alcune piste di atterraggio accanto."
+    },
+    {
+      "id": 122,
+      "image_id": 263,
+      "caption": "Un aereo bianco parcheggiato in aeroporto con alcune piste di decollo passate."
+    },
+    {
+      "id": 123,
+      "image_id": 263,
+      "caption": "C'\u00e8 un grande aeroporto con un aereo bianco parcheggiato su ."
+    },
+    {
+      "id": 124,
+      "image_id": 263,
+      "caption": "C'\u00e8 un grande aeroporto con un aereo bianco parcheggiato su ."
+    },
+    {
+      "id": 125,
+      "image_id": 309,
+      "caption": "Un prato con alcuni cespugli verdi mentre alcune strade passavano ."
+    },
+    {
+      "id": 126,
+      "image_id": 309,
+      "caption": "Un prato con cespugli e strade, con alcune case accanto."
+    },
+    {
+      "id": 127,
+      "image_id": 309,
+      "caption": "Si tratta di un prato con alcuni cespugli verdi, mentre alcune strade passano vicino."
+    },
+    {
+      "id": 128,
+      "image_id": 309,
+      "caption": "Alcune siepi verdi e sentieri sul prato con alcune case accanto."
+    },
+    {
+      "id": 129,
+      "image_id": 309,
+      "caption": "Ci sono alcuni cespugli verdi e sentieri sul prato mentre alcune case accanto."
+    },
+    {
+      "id": 130,
+      "image_id": 310,
+      "caption": "Un prato con alcuni cespugli verdi mentre alcune strade passavano ."
+    },
+    {
+      "id": 131,
+      "image_id": 310,
+      "caption": "Un prato con cespugli e strade, con alcune case accanto."
+    },
+    {
+      "id": 132,
+      "image_id": 310,
+      "caption": "Si tratta di un prato con alcuni cespugli verdi, mentre alcune strade passano vicino."
+    },
+    {
+      "id": 133,
+      "image_id": 310,
+      "caption": "Alcune siepi verdi e sentieri sul prato con alcune case accanto."
+    },
+    {
+      "id": 134,
+      "image_id": 310,
+      "caption": "Ci sono alcuni cespugli verdi e sentieri sul prato mentre alcune case accanto."
+    },
+    {
+      "id": 135,
+      "image_id": 311,
+      "caption": "Un prato con alcuni cespugli verdi mentre alcune strade passavano ."
+    },
+    {
+      "id": 136,
+      "image_id": 311,
+      "caption": "Un prato con cespugli e strade, con alcune case accanto."
+    },
+    {
+      "id": 137,
+      "image_id": 311,
+      "caption": "Si tratta di un prato con alcuni cespugli verdi, mentre alcune strade passano vicino."
+    },
+    {
+      "id": 138,
+      "image_id": 311,
+      "caption": "Alcune siepi verdi e sentieri sul prato con alcune case accanto."
+    },
+    {
+      "id": 139,
+      "image_id": 311,
+      "caption": "Ci sono alcuni cespugli verdi e sentieri sul prato mentre alcune case accanto."
+    },
+    {
+      "id": 140,
+      "image_id": 312,
+      "caption": "Un prato con alcuni cespugli verdi mentre passava un'autostrada."
+    },
+    {
+      "id": 141,
+      "image_id": 312,
+      "caption": "C'\u00e8 un prato con cespugli sparsi e alcune case su di esso."
+    },
+    {
+      "id": 142,
+      "image_id": 312,
+      "caption": "Alcune piante verdi sul prato mentre una strada passava vicino."
+    },
+    {
+      "id": 143,
+      "image_id": 312,
+      "caption": "Un prato con alcuni cespugli verdi e alcune case accanto."
+    },
+    {
+      "id": 144,
+      "image_id": 312,
+      "caption": "Alcune siepi verdi sul prato con alcune case e una strada accanto."
+    },
+    {
+      "id": 145,
+      "image_id": 313,
+      "caption": "Un prato con alcuni cespugli verdi mentre passava un'autostrada."
+    },
+    {
+      "id": 146,
+      "image_id": 313,
+      "caption": "C'\u00e8 un prato con cespugli sparsi e alcune case su di esso."
+    },
+    {
+      "id": 147,
+      "image_id": 313,
+      "caption": "Alcune piante verdi sul prato mentre una strada passava vicino."
+    },
+    {
+      "id": 148,
+      "image_id": 313,
+      "caption": "Un prato con alcuni cespugli verdi e alcune case accanto."
+    },
+    {
+      "id": 149,
+      "image_id": 313,
+      "caption": "Alcune siepi verdi sul prato con alcune case e una strada accanto."
+    },
+    {
+      "id": 150,
+      "image_id": 355,
+      "caption": "Un fiume ampio con acque verde scuro e alcune barche su di esso."
+    },
+    {
+      "id": 151,
+      "image_id": 355,
+      "caption": "Ci sono alcune barche bianche sul fiume con alcune case sulla riva."
+    },
+    {
+      "id": 152,
+      "image_id": 355,
+      "caption": "Alcune piccole barche sul fiume con alcune case sulla riva."
+    },
+    {
+      "id": 153,
+      "image_id": 355,
+      "caption": "Ci sono alcune piccole barche sul fiume ampio con alcune case sulla riva."
+    },
+    {
+      "id": 154,
+      "image_id": 355,
+      "caption": "Un fiume ampio con acque verde scuro e alcune barche su di esso."
+    },
+    {
+      "id": 155,
+      "image_id": 356,
+      "caption": "Un fiume ampio con acque verde scuro e alcune barche su di esso."
+    },
+    {
+      "id": 156,
+      "image_id": 356,
+      "caption": "Ci sono alcune barche bianche sul fiume con alcune case sulla riva."
+    },
+    {
+      "id": 157,
+      "image_id": 356,
+      "caption": "Alcune piccole barche sul fiume con alcune case sulla riva."
+    },
+    {
+      "id": 158,
+      "image_id": 356,
+      "caption": "Ci sono alcune piccole barche sul fiume ampio con alcune case sulla riva."
+    },
+    {
+      "id": 159,
+      "image_id": 356,
+      "caption": "Un fiume ampio con acque verde scuro e alcune barche su di esso."
+    },
+    {
+      "id": 160,
+      "image_id": 357,
+      "caption": "Ci sono alcune alghe sul fiume con alcune piante e un prato accanto."
+    },
+    {
+      "id": 161,
+      "image_id": 357,
+      "caption": "Alcune alghe galleggiano sulle acque con alcune piante accanto."
+    },
+    {
+      "id": 162,
+      "image_id": 357,
+      "caption": "C'\u00e8 un fiume dalle acque verde smeraldo, mentre alcune alghe galleggiano sulle acque."
+    },
+    {
+      "id": 163,
+      "image_id": 357,
+      "caption": "C'\u00e8 un fiume dalle acque verde smeraldo, mentre alcune alghe galleggiano sulle acque."
+    },
+    {
+      "id": 164,
+      "image_id": 357,
+      "caption": "Un fiume dalle acque verde smeraldo, mentre alcune alghe galleggiano sulle acque."
+    },
+    {
+      "id": 165,
+      "image_id": 358,
+      "caption": "Un fiume attraversa una zona industriale con molti edifici bianchi sulle rive del fiume."
+    },
+    {
+      "id": 166,
+      "image_id": 358,
+      "caption": "Ci sono molti edifici bianchi sulle rive di un fiume."
+    },
+    {
+      "id": 167,
+      "image_id": 358,
+      "caption": "Sulle rive di un fiume curvo si trovano molti edifici bianchi."
+    },
+    {
+      "id": 168,
+      "image_id": 358,
+      "caption": "Ci sono molti edifici bianchi sulle rive di un fiume curvo."
+    },
+    {
+      "id": 169,
+      "image_id": 358,
+      "caption": "Un fiume attraversa la zona industriale con edifici bianchi su entrambi i lati del fiume."
+    },
+    {
+      "id": 170,
+      "image_id": 442,
+      "caption": "Si tratta di una parte di mare verde intenso e scintillante."
+    },
+    {
+      "id": 171,
+      "image_id": 442,
+      "caption": "Una parte di oceano con acque di colore verde scuro."
+    },
+    {
+      "id": 172,
+      "image_id": 442,
+      "caption": "Si tratta di una parte di oceano con acque di colore verde scuro."
+    },
+    {
+      "id": 173,
+      "image_id": 442,
+      "caption": "Si tratta di una parte di mare verde intenso e scintillante."
+    },
+    {
+      "id": 174,
+      "image_id": 442,
+      "caption": "Si tratta di una parte di oceano con acque verde scuro brillanti."
+    },
+    {
+      "id": 175,
+      "image_id": 443,
+      "caption": "Si tratta di una parte di mare verde intenso e scintillante."
+    },
+    {
+      "id": 176,
+      "image_id": 443,
+      "caption": "Una parte di oceano con acque di colore verde scuro."
+    },
+    {
+      "id": 177,
+      "image_id": 443,
+      "caption": "Si tratta di una parte di oceano con acque di colore verde scuro."
+    },
+    {
+      "id": 178,
+      "image_id": 443,
+      "caption": "Si tratta di una parte di mare verde intenso e scintillante."
+    },
+    {
+      "id": 179,
+      "image_id": 443,
+      "caption": "Si tratta di una parte di oceano con acque verde scuro brillanti."
+    },
+    {
+      "id": 180,
+      "image_id": 444,
+      "caption": "Si tratta di una parte di mare verde intenso e scintillante."
+    },
+    {
+      "id": 181,
+      "image_id": 444,
+      "caption": "Una parte di oceano con acque di colore verde scuro."
+    },
+    {
+      "id": 182,
+      "image_id": 444,
+      "caption": "Si tratta di una parte di oceano con acque di colore verde scuro."
+    },
+    {
+      "id": 183,
+      "image_id": 444,
+      "caption": "Si tratta di una parte di mare verde intenso e scintillante."
+    },
+    {
+      "id": 184,
+      "image_id": 444,
+      "caption": "Si tratta di una parte di oceano con acque verde scuro brillanti."
+    },
+    {
+      "id": 185,
+      "image_id": 445,
+      "caption": "Si tratta di una parte di mare verde intenso e scintillante."
+    },
+    {
+      "id": 186,
+      "image_id": 445,
+      "caption": "Una parte di oceano con acque di colore verde scuro."
+    },
+    {
+      "id": 187,
+      "image_id": 445,
+      "caption": "Si tratta di una parte di oceano con acque di colore verde scuro."
+    },
+    {
+      "id": 188,
+      "image_id": 445,
+      "caption": "Si tratta di una parte di mare verde intenso e scintillante."
+    },
+    {
+      "id": 189,
+      "image_id": 445,
+      "caption": "Si tratta di una parte di oceano con acque verde scuro brillanti."
+    },
+    {
+      "id": 190,
+      "image_id": 446,
+      "caption": "Si tratta di una parte di mare verde intenso e scintillante."
+    },
+    {
+      "id": 191,
+      "image_id": 446,
+      "caption": "Una parte di oceano con acque di colore verde scuro."
+    },
+    {
+      "id": 192,
+      "image_id": 446,
+      "caption": "Si tratta di una parte di oceano con acque di colore verde scuro."
+    },
+    {
+      "id": 193,
+      "image_id": 446,
+      "caption": "Si tratta di una parte di mare verde intenso e scintillante."
+    },
+    {
+      "id": 194,
+      "image_id": 446,
+      "caption": "Si tratta di una parte di oceano con acque verde scuro brillanti."
+    },
+    {
+      "id": 195,
+      "image_id": 447,
+      "caption": "Si tratta di una parte di mare verde intenso e scintillante con una strada accanto."
+    },
+    {
+      "id": 196,
+      "image_id": 447,
+      "caption": "Una parte di oceano con acque verde scuro e una strada accanto."
+    },
+    {
+      "id": 197,
+      "image_id": 447,
+      "caption": "Si tratta di una parte di oceano con acque verde scuro e una strada accanto."
+    },
+    {
+      "id": 198,
+      "image_id": 447,
+      "caption": "Si tratta di una parte di mare verde intenso e scintillante con una strada accanto."
+    },
+    {
+      "id": 199,
+      "image_id": 447,
+      "caption": "Si tratta di una parte di oceano con acque verde scuro brillanti e una strada accanto."
+    },
+    {
+      "id": 200,
+      "image_id": 448,
+      "caption": "Si tratta di una parte di mare verde intenso e scintillante."
+    },
+    {
+      "id": 201,
+      "image_id": 448,
+      "caption": "Una parte di oceano con acque di colore verde scuro."
+    },
+    {
+      "id": 202,
+      "image_id": 448,
+      "caption": "Si tratta di una parte di oceano con acque di colore verde scuro."
+    },
+    {
+      "id": 203,
+      "image_id": 448,
+      "caption": "Si tratta di una parte di mare verde intenso e scintillante."
+    },
+    {
+      "id": 204,
+      "image_id": 448,
+      "caption": "Si tratta di una parte di oceano con acque verde scuro brillanti."
+    },
+    {
+      "id": 205,
+      "image_id": 449,
+      "caption": "Si tratta di una parte di mare verde intenso e scintillante."
+    },
+    {
+      "id": 206,
+      "image_id": 449,
+      "caption": "Una parte di oceano con acque di colore verde scuro."
+    },
+    {
+      "id": 207,
+      "image_id": 449,
+      "caption": "Si tratta di una parte di oceano con acque di colore verde scuro."
+    },
+    {
+      "id": 208,
+      "image_id": 449,
+      "caption": "Si tratta di una parte di mare verde intenso e scintillante."
+    },
+    {
+      "id": 209,
+      "image_id": 449,
+      "caption": "Si tratta di una parte di oceano con acque verde scuro brillanti."
+    },
+    {
+      "id": 210,
+      "image_id": 450,
+      "caption": "Si tratta di una parte di mare verde intenso e scintillante."
+    },
+    {
+      "id": 211,
+      "image_id": 450,
+      "caption": "Una parte di oceano con acque di colore verde scuro."
+    },
+    {
+      "id": 212,
+      "image_id": 450,
+      "caption": "Si tratta di una parte di oceano con acque di colore verde scuro."
+    },
+    {
+      "id": 213,
+      "image_id": 450,
+      "caption": "Si tratta di una parte di mare verde intenso e scintillante."
+    },
+    {
+      "id": 214,
+      "image_id": 450,
+      "caption": "Si tratta di una parte di oceano con acque verde scuro brillanti."
+    },
+    {
+      "id": 215,
+      "image_id": 538,
+      "caption": "Numerosi edifici bianchi disposti in modo compatto nella zona industriale, mentre alcune case accanto."
+    },
+    {
+      "id": 216,
+      "image_id": 538,
+      "caption": "Si tratta di una zona industriale con molti edifici bianchi disposti in modo compatto, mentre accanto c\u2019\u00e8 una zona residenziale."
+    },
+    {
+      "id": 217,
+      "image_id": 538,
+      "caption": "Un'area industriale con molti edifici bianchi disposti in modo compatto, mentre un quartiere residenziale accanto."
+    },
+    {
+      "id": 218,
+      "image_id": 538,
+      "caption": "Un'area industriale con una zona residenziale accanto."
+    },
+    {
+      "id": 219,
+      "image_id": 538,
+      "caption": "Nell'area industriale ci sono molti edifici bianchi, mentre nell'area residenziale c'\u00e8 una zona adiacente."
+    },
+    {
+      "id": 220,
+      "image_id": 539,
+      "caption": "Un'area industriale con molti edifici bianchi disposti in modo compatto e alcuni container accanto."
+    },
+    {
+      "id": 221,
+      "image_id": 539,
+      "caption": "Nell'area industriale ci sono alcuni container."
+    },
+    {
+      "id": 222,
+      "image_id": 539,
+      "caption": "Un'area industriale con molti edifici bianchi disposti a raggiera."
+    },
+    {
+      "id": 223,
+      "image_id": 539,
+      "caption": "Un'area industriale con molti container e edifici bianchi disposti a raggiera."
+    },
+    {
+      "id": 224,
+      "image_id": 539,
+      "caption": "Si tratta di un'area industriale con molti container e palazzi bianchi disposti in modo compatto."
+    },
+    {
+      "id": 225,
+      "image_id": 540,
+      "caption": "Un'area industriale con molti edifici bianchi disposti a raggiera, mentre un prato accanto."
+    },
+    {
+      "id": 226,
+      "image_id": 540,
+      "caption": "C'\u00e8 un prato con un'area industriale accanto."
+    },
+    {
+      "id": 227,
+      "image_id": 540,
+      "caption": "Nella zona industriale, molte case bianche disposte in modo compatto, accanto a un prato."
+    },
+    {
+      "id": 228,
+      "image_id": 540,
+      "caption": "Nell'area industriale, con un prato accanto, ci sono molti edifici bianchi disposti in modo compatto."
+    },
+    {
+      "id": 229,
+      "image_id": 540,
+      "caption": "Un'area industriale con molti edifici bianchi disposti a raggiera, mentre un prato accanto."
+    },
+    {
+      "id": 230,
+      "image_id": 541,
+      "caption": "Un'area industriale con molti edifici bianchi disposti a raggiera, mentre un prato accanto."
+    },
+    {
+      "id": 231,
+      "image_id": 541,
+      "caption": "C'\u00e8 un prato con un'area industriale accanto."
+    },
+    {
+      "id": 232,
+      "image_id": 541,
+      "caption": "Nella zona industriale, molte case bianche disposte in modo compatto, accanto a un prato."
+    },
+    {
+      "id": 233,
+      "image_id": 541,
+      "caption": "Nell'area industriale, con un prato accanto, ci sono molti edifici bianchi disposti in modo compatto."
+    },
+    {
+      "id": 234,
+      "image_id": 541,
+      "caption": "Un'area industriale con molti edifici bianchi disposti a raggiera, mentre un prato accanto."
+    },
+    {
+      "id": 235,
+      "image_id": 542,
+      "caption": "Un'area industriale con molti edifici bianchi e container."
+    },
+    {
+      "id": 236,
+      "image_id": 542,
+      "caption": "Nell'area industriale ci sono molti edifici e container bianchi."
+    },
+    {
+      "id": 237,
+      "image_id": 542,
+      "caption": "Un'area industriale con molti edifici bianchi e container."
+    },
+    {
+      "id": 238,
+      "image_id": 542,
+      "caption": "Si tratta di un'area industriale con molti edifici bianchi e container."
+    },
+    {
+      "id": 239,
+      "image_id": 542,
+      "caption": "Nell'area industriale ci sono molti edifici e container bianchi."
+    },
+    {
+      "id": 240,
+      "image_id": 543,
+      "caption": "Numerosi edifici bianchi disposti in modo compatto nella zona industriale, mentre alcune case accanto."
+    },
+    {
+      "id": 241,
+      "image_id": 543,
+      "caption": "Si tratta di una zona industriale con molti edifici bianchi disposti in modo compatto, mentre accanto c\u2019\u00e8 una zona residenziale."
+    },
+    {
+      "id": 242,
+      "image_id": 543,
+      "caption": "Un'area industriale con molti edifici bianchi disposti in modo compatto, mentre un quartiere residenziale accanto."
+    },
+    {
+      "id": 243,
+      "image_id": 543,
+      "caption": "Un'area industriale con una zona residenziale accanto."
+    },
+    {
+      "id": 244,
+      "image_id": 543,
+      "caption": "Nell'area industriale ci sono molti edifici bianchi, mentre nell'area residenziale c'\u00e8 una zona adiacente."
+    },
+    {
+      "id": 245,
+      "image_id": 544,
+      "caption": "Numerosi edifici bianchi disposti in modo compatto nella zona industriale, mentre alcune case accanto."
+    },
+    {
+      "id": 246,
+      "image_id": 544,
+      "caption": "Si tratta di una zona industriale con molti edifici bianchi disposti in modo compatto, mentre accanto c\u2019\u00e8 una zona residenziale."
+    },
+    {
+      "id": 247,
+      "image_id": 544,
+      "caption": "Un'area industriale con molti edifici bianchi disposti in modo compatto, mentre un quartiere residenziale accanto."
+    },
+    {
+      "id": 248,
+      "image_id": 544,
+      "caption": "Un'area industriale con una zona residenziale accanto."
+    },
+    {
+      "id": 249,
+      "image_id": 544,
+      "caption": "Nell'area industriale ci sono molti edifici bianchi, mentre nell'area residenziale c'\u00e8 una zona adiacente."
+    },
+    {
+      "id": 250,
+      "image_id": 545,
+      "caption": "Un'area industriale con molti edifici bianchi e grigi disposti a raggiera, mentre un prato accanto."
+    },
+    {
+      "id": 251,
+      "image_id": 545,
+      "caption": "C'\u00e8 un prato con un'area industriale accanto."
+    },
+    {
+      "id": 252,
+      "image_id": 545,
+      "caption": "Nella zona industriale, molti edifici bianchi e grigi sono disposti in modo compatto, mentre un prato accanto."
+    },
+    {
+      "id": 253,
+      "image_id": 545,
+      "caption": "Nell'area industriale, con un prato adiacente, ci sono molti edifici bianchi e grigi disposti in modo compatto."
+    },
+    {
+      "id": 254,
+      "image_id": 545,
+      "caption": "Un'area industriale con molti edifici bianchi e grigi disposti a raggiera, mentre un prato accanto."
+    },
+    {
+      "id": 255,
+      "image_id": 546,
+      "caption": "Un'area industriale con molti edifici bianchi e grigi disposti a raggiera, mentre un prato accanto."
+    },
+    {
+      "id": 256,
+      "image_id": 546,
+      "caption": "C'\u00e8 un prato con un'area industriale accanto."
+    },
+    {
+      "id": 257,
+      "image_id": 546,
+      "caption": "Nella zona industriale, molti edifici bianchi e grigi sono disposti in modo compatto, mentre un prato accanto."
+    },
+    {
+      "id": 258,
+      "image_id": 546,
+      "caption": "Nell'area industriale, con un prato adiacente, ci sono molti edifici bianchi e grigi disposti in modo compatto."
+    },
+    {
+      "id": 259,
+      "image_id": 546,
+      "caption": "Un'area industriale con molti edifici bianchi e grigi disposti a raggiera, mentre un prato accanto."
+    },
+    {
+      "id": 260,
+      "image_id": 607,
+      "caption": "Una pista stretta con qualche prato ai lati."
+    },
+    {
+      "id": 261,
+      "image_id": 607,
+      "caption": "Una pista rettangolare attraversa il prato."
+    },
+    {
+      "id": 262,
+      "image_id": 607,
+      "caption": "C'\u00e8 una stretta pista rettangolare che attraversa l'erba."
+    },
+    {
+      "id": 263,
+      "image_id": 607,
+      "caption": "Una pista rettangolare attraversa il prato."
+    },
+    {
+      "id": 264,
+      "image_id": 607,
+      "caption": "Una stretta pista rettangolare attraversa il prato."
+    },
+    {
+      "id": 265,
+      "image_id": 608,
+      "caption": "Una pista larga con linee bianche di segnalazione, accanto ad un fiume."
+    },
+    {
+      "id": 266,
+      "image_id": 608,
+      "caption": "Un fiume con acqua verde scuro si trova accanto a una pista d'atterraggio ampia."
+    },
+    {
+      "id": 267,
+      "image_id": 608,
+      "caption": "C'\u00e8 una pista larga con linee bianche di segnalazione, mentre un fiume accanto."
+    },
+    {
+      "id": 268,
+      "image_id": 608,
+      "caption": "C'\u00e8 un fiume accanto a una pista d'atterraggio larga."
+    },
+    {
+      "id": 269,
+      "image_id": 608,
+      "caption": "Una pista larga con linee bianche di segnalazione e numeri, e un fiume accanto."
+    },
+    {
+      "id": 270,
+      "image_id": 609,
+      "caption": "Una pista stretta sulla riva del fiume."
+    },
+    {
+      "id": 271,
+      "image_id": 609,
+      "caption": "C'\u00e8 una pista stretta e curva sulla riva del fiume."
+    },
+    {
+      "id": 272,
+      "image_id": 609,
+      "caption": "Una pista stretta e curva si trova sulla riva del fiume."
+    },
+    {
+      "id": 273,
+      "image_id": 609,
+      "caption": "C'\u00e8 una pista stretta sulla riva del fiume, mentre un prato accanto."
+    },
+    {
+      "id": 274,
+      "image_id": 609,
+      "caption": "Una pista stretta attraversa un prato con un fiume a lato."
+    },
+    {
+      "id": 275,
+      "image_id": 610,
+      "caption": "Una pista stretta sulla riva del fiume."
+    },
+    {
+      "id": 276,
+      "image_id": 610,
+      "caption": "C'\u00e8 una pista stretta e curva sulla riva del fiume."
+    },
+    {
+      "id": 277,
+      "image_id": 610,
+      "caption": "Una pista stretta e curva si trova sulla riva del fiume."
+    },
+    {
+      "id": 278,
+      "image_id": 610,
+      "caption": "C'\u00e8 una pista stretta sulla riva del fiume, mentre un prato accanto."
+    },
+    {
+      "id": 279,
+      "image_id": 610,
+      "caption": "Una pista stretta attraversa un prato con un fiume a lato."
+    },
+    {
+      "id": 280,
+      "image_id": 611,
+      "caption": "Alcune piste curve con alcune linee di marcatura, mentre alcuni prati laterali."
+    },
+    {
+      "id": 281,
+      "image_id": 611,
+      "caption": "Sul percorso ci sono delle linee di segnalazione, mentre alcuni prati laterali."
+    },
+    {
+      "id": 282,
+      "image_id": 611,
+      "caption": "Alcuni prati curvi con molte linee di marcatura su di essi, mentre alcuni prati accanto."
+    },
+    {
+      "id": 283,
+      "image_id": 611,
+      "caption": "Ci sono alcune piste curve con molte linee di marcatura, mentre alcuni prati accanto."
+    },
+    {
+      "id": 284,
+      "image_id": 611,
+      "caption": "Alcune linee di marcatura sono sulle piste di atterraggio, mentre altri prati accanto."
+    },
+    {
+      "id": 285,
+      "image_id": 612,
+      "caption": "Alcune piste curve con alcune linee di marcatura, mentre alcuni prati laterali."
+    },
+    {
+      "id": 286,
+      "image_id": 612,
+      "caption": "Sul percorso ci sono delle linee di segnalazione, mentre alcuni prati laterali."
+    },
+    {
+      "id": 287,
+      "image_id": 612,
+      "caption": "Alcuni prati curvi con molte linee di marcatura su di essi, mentre alcuni prati accanto."
+    },
+    {
+      "id": 288,
+      "image_id": 612,
+      "caption": "Ci sono alcune piste curve con molte linee di marcatura, mentre alcuni prati accanto."
+    },
+    {
+      "id": 289,
+      "image_id": 612,
+      "caption": "Alcune linee di marcatura sono sulle piste di atterraggio, mentre altri prati accanto."
+    }
+  ],
+  "licenses": [
+    {
+      "id": 1,
+      "name": "",
+      "url": ""
+    }
+  ],
+  "type": "captions"
+}

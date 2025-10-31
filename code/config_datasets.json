@@ -1,0 +1,37 @@
+{
+    "NWPU": {
+        "dataset_dir": "/cfs/home/u035904/remote-sensing-project/Datasets/NWPU-Captions/",
+        "image_dir": "/cfs/home/u035904/remote-sensing-project/Datasets/NWPU-Captions/NWPU_images",
+        "hf_dataset_with_translations": "dataset_nwpu_translation_augmentated"
+    },
+    "RSICD": {
+        "dataset_dir": "/cfs/home/u035904/remote-sensing-project/Datasets/RSICD_optimal",
+        "image_dir": "/cfs/home/u035904/remote-sensing-project/Datasets/RSICD_optimal/RSICD_images",
+        "hf_dataset_with_translations": "dataset_rsicd_translation_augmentated"
+    },
+    "RSICD_ORIGINAL": {
+        "dataset_dir": "/cfs/home/u035904/remote-sensing-project/Datasets/RSICD_optimal",
+        "image_dir": "/cfs/home/u035904/remote-sensing-project/Datasets/RSICD_optimal/RSICD_images",
+        "hf_dataset_with_translations": "dataset_rsicd_translation_augmentated"
+    },
+    "Sydney": {
+        "dataset_dir": "/cfs/home/u035904/remote-sensing-project/Datasets/Sydney_Captions",
+        "image_dir": "/cfs/home/u035904/remote-sensing-project/Datasets/Sydney_Captions/images",
+        "hf_dataset_with_translations": "dataset_translation_augmentated"
+    },
+    "Sydney_ORIGINAL": {
+        "dataset_dir": "/cfs/home/u035904/remote-sensing-project/Datasets/Sydney_Captions",
+        "image_dir": "/cfs/home/u035904/remote-sensing-project/Datasets/Sydney_Captions/images",
+        "hf_dataset_with_translations": "dataset_translation_augmentated"
+    },
+    "UCM": {
+        "dataset_dir": "/cfs/home/u035904/remote-sensing-project/Datasets/UCM_Captions",
+        "image_dir": "/cfs/home/u035904/remote-sensing-project/Datasets/UCM_Captions/images",
+        "hf_dataset_with_translations": "dataset_translation_augmentated"
+    },
+    "UCM_ORIGINAL": {
+        "dataset_dir": "/cfs/home/u035904/remote-sensing-project/Datasets/UCM_Captions",
+        "image_dir": "/cfs/home/u035904/remote-sensing-project/Datasets/UCM_Captions/images",
+        "hf_dataset_with_translations": "dataset_translation_augmentated"
+    }
+}

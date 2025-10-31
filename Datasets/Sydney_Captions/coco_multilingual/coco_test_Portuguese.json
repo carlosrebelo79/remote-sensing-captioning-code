@@ -1,0 +1,2052 @@
+{
+  "info": {
+    "year": 2024,
+    "version": 1,
+    "description": "none",
+    "contributor": "none",
+    "url": "none",
+    "date_created": "2024-06-20 15:52:33.634642"
+  },
+  "images": [
+    {
+      "id": 218,
+      "width": 0,
+      "height": 0,
+      "file_name": "219.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.591991"
+    },
+    {
+      "id": 219,
+      "width": 0,
+      "height": 0,
+      "file_name": "220.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.592734"
+    },
+    {
+      "id": 220,
+      "width": 0,
+      "height": 0,
+      "file_name": "221.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.593490"
+    },
+    {
+      "id": 221,
+      "width": 0,
+      "height": 0,
+      "file_name": "222.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.594214"
+    },
+    {
+      "id": 222,
+      "width": 0,
+      "height": 0,
+      "file_name": "223.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.594953"
+    },
+    {
+      "id": 223,
+      "width": 0,
+      "height": 0,
+      "file_name": "224.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.595678"
+    },
+    {
+      "id": 224,
+      "width": 0,
+      "height": 0,
+      "file_name": "225.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.596420"
+    },
+    {
+      "id": 225,
+      "width": 0,
+      "height": 0,
+      "file_name": "226.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.597153"
+    },
+    {
+      "id": 226,
+      "width": 0,
+      "height": 0,
+      "file_name": "227.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.597895"
+    },
+    {
+      "id": 227,
+      "width": 0,
+      "height": 0,
+      "file_name": "228.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.598614"
+    },
+    {
+      "id": 228,
+      "width": 0,
+      "height": 0,
+      "file_name": "229.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.599350"
+    },
+    {
+      "id": 229,
+      "width": 0,
+      "height": 0,
+      "file_name": "230.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.600069"
+    },
+    {
+      "id": 230,
+      "width": 0,
+      "height": 0,
+      "file_name": "231.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.600804"
+    },
+    {
+      "id": 231,
+      "width": 0,
+      "height": 0,
+      "file_name": "232.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.601538"
+    },
+    {
+      "id": 232,
+      "width": 0,
+      "height": 0,
+      "file_name": "233.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.602275"
+    },
+    {
+      "id": 233,
+      "width": 0,
+      "height": 0,
+      "file_name": "234.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.602997"
+    },
+    {
+      "id": 234,
+      "width": 0,
+      "height": 0,
+      "file_name": "235.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.603735"
+    },
+    {
+      "id": 235,
+      "width": 0,
+      "height": 0,
+      "file_name": "236.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.604456"
+    },
+    {
+      "id": 236,
+      "width": 0,
+      "height": 0,
+      "file_name": "237.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.605208"
+    },
+    {
+      "id": 237,
+      "width": 0,
+      "height": 0,
+      "file_name": "238.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.605930"
+    },
+    {
+      "id": 238,
+      "width": 0,
+      "height": 0,
+      "file_name": "239.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.606738"
+    },
+    {
+      "id": 239,
+      "width": 0,
+      "height": 0,
+      "file_name": "240.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.607462"
+    },
+    {
+      "id": 240,
+      "width": 0,
+      "height": 0,
+      "file_name": "241.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.608212"
+    },
+    {
+      "id": 241,
+      "width": 0,
+      "height": 0,
+      "file_name": "242.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.608941"
+    },
+    {
+      "id": 263,
+      "width": 0,
+      "height": 0,
+      "file_name": "264.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.609719"
+    },
+    {
+      "id": 309,
+      "width": 0,
+      "height": 0,
+      "file_name": "310.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.610480"
+    },
+    {
+      "id": 310,
+      "width": 0,
+      "height": 0,
+      "file_name": "311.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.611226"
+    },
+    {
+      "id": 311,
+      "width": 0,
+      "height": 0,
+      "file_name": "312.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.611949"
+    },
+    {
+      "id": 312,
+      "width": 0,
+      "height": 0,
+      "file_name": "313.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.612709"
+    },
+    {
+      "id": 313,
+      "width": 0,
+      "height": 0,
+      "file_name": "314.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.613436"
+    },
+    {
+      "id": 355,
+      "width": 0,
+      "height": 0,
+      "file_name": "356.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.614177"
+    },
+    {
+      "id": 356,
+      "width": 0,
+      "height": 0,
+      "file_name": "357.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.614898"
+    },
+    {
+      "id": 357,
+      "width": 0,
+      "height": 0,
+      "file_name": "358.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.615637"
+    },
+    {
+      "id": 358,
+      "width": 0,
+      "height": 0,
+      "file_name": "359.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.616359"
+    },
+    {
+      "id": 442,
+      "width": 0,
+      "height": 0,
+      "file_name": "443.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.617116"
+    },
+    {
+      "id": 443,
+      "width": 0,
+      "height": 0,
+      "file_name": "444.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.617840"
+    },
+    {
+      "id": 444,
+      "width": 0,
+      "height": 0,
+      "file_name": "445.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.618580"
+    },
+    {
+      "id": 445,
+      "width": 0,
+      "height": 0,
+      "file_name": "446.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.619300"
+    },
+    {
+      "id": 446,
+      "width": 0,
+      "height": 0,
+      "file_name": "447.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.620037"
+    },
+    {
+      "id": 447,
+      "width": 0,
+      "height": 0,
+      "file_name": "448.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.620758"
+    },
+    {
+      "id": 448,
+      "width": 0,
+      "height": 0,
+      "file_name": "449.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.621512"
+    },
+    {
+      "id": 449,
+      "width": 0,
+      "height": 0,
+      "file_name": "450.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.622237"
+    },
+    {
+      "id": 450,
+      "width": 0,
+      "height": 0,
+      "file_name": "451.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.622982"
+    },
+    {
+      "id": 538,
+      "width": 0,
+      "height": 0,
+      "file_name": "539.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.623707"
+    },
+    {
+      "id": 539,
+      "width": 0,
+      "height": 0,
+      "file_name": "540.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.624454"
+    },
+    {
+      "id": 540,
+      "width": 0,
+      "height": 0,
+      "file_name": "541.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.625185"
+    },
+    {
+      "id": 541,
+      "width": 0,
+      "height": 0,
+      "file_name": "542.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.625927"
+    },
+    {
+      "id": 542,
+      "width": 0,
+      "height": 0,
+      "file_name": "543.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.626651"
+    },
+    {
+      "id": 543,
+      "width": 0,
+      "height": 0,
+      "file_name": "544.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.627390"
+    },
+    {
+      "id": 544,
+      "width": 0,
+      "height": 0,
+      "file_name": "545.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.628118"
+    },
+    {
+      "id": 545,
+      "width": 0,
+      "height": 0,
+      "file_name": "546.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.628866"
+    },
+    {
+      "id": 546,
+      "width": 0,
+      "height": 0,
+      "file_name": "547.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.629613"
+    },
+    {
+      "id": 607,
+      "width": 0,
+      "height": 0,
+      "file_name": "608.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.630359"
+    },
+    {
+      "id": 608,
+      "width": 0,
+      "height": 0,
+      "file_name": "609.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.631089"
+    },
+    {
+      "id": 609,
+      "width": 0,
+      "height": 0,
+      "file_name": "610.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.631834"
+    },
+    {
+      "id": 610,
+      "width": 0,
+      "height": 0,
+      "file_name": "611.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.632558"
+    },
+    {
+      "id": 611,
+      "width": 0,
+      "height": 0,
+      "file_name": "612.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.633312"
+    },
+    {
+      "id": 612,
+      "width": 0,
+      "height": 0,
+      "file_name": "613.tif",
+      "license": 1,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": "2024-06-20 15:52:33.634041"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 0,
+      "image_id": 218,
+      "caption": "Uma \u00e1rea residencial com muitas casas dispostas de forma organizada e um peda\u00e7o de relvado no canto superior direito."
+    },
+    {
+      "id": 1,
+      "image_id": 218,
+      "caption": "H\u00e1 muitas casas com telhados vermelhos e laranjas dispostos de forma densa, enquanto uma pradaria no canto superior direito."
+    },
+    {
+      "id": 2,
+      "image_id": 218,
+      "caption": "Uma \u00e1rea residencial com muitas casas organizadas de maneira limpa e um peda\u00e7o de gramado no canto superior direito."
+    },
+    {
+      "id": 3,
+      "image_id": 218,
+      "caption": "Muitas casas com telhados vermelhos e laranjas dispostas densamente e um peda\u00e7o de relvado no canto superior direito."
+    },
+    {
+      "id": 4,
+      "image_id": 218,
+      "caption": "Muitas casas com telhados vermelhos e laranjas dispostas densamente e um peda\u00e7o de relvado no canto superior direito."
+    },
+    {
+      "id": 5,
+      "image_id": 219,
+      "caption": "Uma \u00e1rea residencial com muitas casas dispostas em linhas e algumas estradas passam por esta \u00e1rea."
+    },
+    {
+      "id": 6,
+      "image_id": 219,
+      "caption": "H\u00e1 muitas casas com telhados vermelhos e laranjas dispostos de forma densa."
+    },
+    {
+      "id": 7,
+      "image_id": 219,
+      "caption": "Uma \u00e1rea residencial com muitas casas dispostas em linhas e algumas estradas passam por esta \u00e1rea."
+    },
+    {
+      "id": 8,
+      "image_id": 219,
+      "caption": "Muitas casas com telhados vermelhos e laranjas dispostas densamente e algumas estradas passam por esta \u00e1rea."
+    },
+    {
+      "id": 9,
+      "image_id": 219,
+      "caption": "Muitas casas com telhados vermelhos e laranjas dispostas densamente e algumas estradas passam por esta \u00e1rea."
+    },
+    {
+      "id": 10,
+      "image_id": 220,
+      "caption": "Uma \u00e1rea residencial com muitas casas organizadas de forma limpa e uma estrada larga ao lado."
+    },
+    {
+      "id": 11,
+      "image_id": 220,
+      "caption": "H\u00e1 muitas casas com telhados vermelhos e laranjas dispostos de forma densa, ao lado de uma estrada larga."
+    },
+    {
+      "id": 12,
+      "image_id": 220,
+      "caption": "Uma \u00e1rea residencial com muitas casas organizadas de forma limpa e uma estrada larga ao lado."
+    },
+    {
+      "id": 13,
+      "image_id": 220,
+      "caption": "Muitas casas com telhados vermelhos e laranjas dispostas densamente enquanto uma estrada larga ao lado."
+    },
+    {
+      "id": 14,
+      "image_id": 220,
+      "caption": "Muitas casas com telhados vermelhos e laranjas dispostas densamente e uma estrada larga ao lado."
+    },
+    {
+      "id": 15,
+      "image_id": 221,
+      "caption": "Uma \u00e1rea residencial com muitas casas dispostas densamente e algumas estradas passam por esta \u00e1rea."
+    },
+    {
+      "id": 16,
+      "image_id": 221,
+      "caption": "H\u00e1 muitas casas com telhados cinzentos e laranjas dispostos de forma densa."
+    },
+    {
+      "id": 17,
+      "image_id": 221,
+      "caption": "Uma \u00e1rea residencial com muitas casas organizadas de forma limpa, enquanto algumas estradas passam por esta \u00e1rea."
+    },
+    {
+      "id": 18,
+      "image_id": 221,
+      "caption": "Muitas casas com telhados vermelhos e laranjas dispostas densamente, enquanto algumas estradas passam por esta \u00e1rea."
+    },
+    {
+      "id": 19,
+      "image_id": 221,
+      "caption": "Muitas casas com telhados vermelhos e laranjas dispostas densamente."
+    },
+    {
+      "id": 20,
+      "image_id": 222,
+      "caption": "Muitas casas organizadas com cuidado com algumas estradas atravessam esta \u00e1rea."
+    },
+    {
+      "id": 21,
+      "image_id": 222,
+      "caption": "Uma \u00e1rea residencial com muitas casas organizadas de forma limpa e algumas estradas passam por esta \u00e1rea."
+    },
+    {
+      "id": 22,
+      "image_id": 222,
+      "caption": "Esta \u00e9 uma \u00e1rea residencial com muitas casas dispostas densamente e algumas estradas passam por esta \u00e1rea."
+    },
+    {
+      "id": 23,
+      "image_id": 222,
+      "caption": "Uma \u00e1rea residencial com algumas casas organizadas de forma limpa."
+    },
+    {
+      "id": 24,
+      "image_id": 222,
+      "caption": "Muitas casas com telhados vermelhos e laranja dispostas densamente na \u00e1rea residencial."
+    },
+    {
+      "id": 25,
+      "image_id": 223,
+      "caption": "Muitas casas dispostas em linhas com algumas estradas passam por esta \u00e1rea."
+    },
+    {
+      "id": 26,
+      "image_id": 223,
+      "caption": "Esta \u00e9 uma \u00e1rea residencial com muitas casas dispostas em linhas."
+    },
+    {
+      "id": 27,
+      "image_id": 223,
+      "caption": "Uma \u00e1rea residencial com muitas casas dispostas em linhas e algumas estradas atravessam esta \u00e1rea."
+    },
+    {
+      "id": 28,
+      "image_id": 223,
+      "caption": "Uma \u00e1rea residencial densa com muitas casas dispostas em linhas, enquanto algumas estradas passam por cima."
+    },
+    {
+      "id": 29,
+      "image_id": 223,
+      "caption": "Muitas casas com muitas casas dispostas em linhas e algumas estradas atravessam esta \u00e1rea."
+    },
+    {
+      "id": 30,
+      "image_id": 224,
+      "caption": "Muitas casas dispostas em linhas com algumas estradas passam por esta \u00e1rea."
+    },
+    {
+      "id": 31,
+      "image_id": 224,
+      "caption": "Esta \u00e9 uma \u00e1rea residencial com muitas casas dispostas em linhas."
+    },
+    {
+      "id": 32,
+      "image_id": 224,
+      "caption": "Uma \u00e1rea residencial com muitas casas dispostas em linhas e algumas estradas atravessam esta \u00e1rea."
+    },
+    {
+      "id": 33,
+      "image_id": 224,
+      "caption": "Uma \u00e1rea residencial densa com muitas casas dispostas em linhas, enquanto algumas estradas passam por cima."
+    },
+    {
+      "id": 34,
+      "image_id": 224,
+      "caption": "Muitas casas com muitas casas dispostas em linhas e algumas estradas atravessam esta \u00e1rea."
+    },
+    {
+      "id": 35,
+      "image_id": 225,
+      "caption": "Muitas casas dispostas em linhas com algumas estradas passam por esta \u00e1rea."
+    },
+    {
+      "id": 36,
+      "image_id": 225,
+      "caption": "Esta \u00e9 uma \u00e1rea residencial com muitas casas dispostas em linhas."
+    },
+    {
+      "id": 37,
+      "image_id": 225,
+      "caption": "Uma \u00e1rea residencial com muitas casas dispostas em linhas e algumas estradas atravessam esta \u00e1rea."
+    },
+    {
+      "id": 38,
+      "image_id": 225,
+      "caption": "Uma \u00e1rea residencial densa com muitas casas dispostas em linhas, enquanto algumas estradas passam por cima."
+    },
+    {
+      "id": 39,
+      "image_id": 225,
+      "caption": "Muitas casas com muitas casas dispostas em linhas e algumas estradas atravessam esta \u00e1rea."
+    },
+    {
+      "id": 40,
+      "image_id": 226,
+      "caption": "Muitas casas dispostas em linhas com algumas estradas passam por esta \u00e1rea."
+    },
+    {
+      "id": 41,
+      "image_id": 226,
+      "caption": "Esta \u00e9 uma \u00e1rea residencial com muitas casas dispostas em linhas."
+    },
+    {
+      "id": 42,
+      "image_id": 226,
+      "caption": "Uma \u00e1rea residencial com muitas casas dispostas em linhas e algumas estradas atravessam esta \u00e1rea."
+    },
+    {
+      "id": 43,
+      "image_id": 226,
+      "caption": "Uma \u00e1rea residencial densa com muitas casas dispostas em linhas, enquanto algumas estradas passam por cima."
+    },
+    {
+      "id": 44,
+      "image_id": 226,
+      "caption": "Muitas casas com muitas casas dispostas em linhas e algumas estradas atravessam esta \u00e1rea."
+    },
+    {
+      "id": 45,
+      "image_id": 227,
+      "caption": "Muitas casas dispostas de forma organizada e divididas em ret\u00e2ngulos por algumas estradas."
+    },
+    {
+      "id": 46,
+      "image_id": 227,
+      "caption": "Uma \u00e1rea residencial com muitas casas organizadas de forma limpa e algumas estradas passam por esta \u00e1rea."
+    },
+    {
+      "id": 47,
+      "image_id": 227,
+      "caption": "Muitas casas dispostas de forma organizada na \u00e1rea residencial e divididas em ret\u00e2ngulos por algumas estradas."
+    },
+    {
+      "id": 48,
+      "image_id": 227,
+      "caption": "Esta \u00e9 uma \u00e1rea residencial com muitas casas dispostas de forma organizada."
+    },
+    {
+      "id": 49,
+      "image_id": 227,
+      "caption": "H\u00e1 muitas casas dispostas densamente e divididas em ret\u00e2ngulos por algumas estradas."
+    },
+    {
+      "id": 50,
+      "image_id": 228,
+      "caption": "Muitas casas dispostas de forma organizada e divididas em ret\u00e2ngulos por algumas estradas."
+    },
+    {
+      "id": 51,
+      "image_id": 228,
+      "caption": "Uma \u00e1rea residencial com muitas casas organizadas de forma limpa e algumas estradas passam por esta \u00e1rea."
+    },
+    {
+      "id": 52,
+      "image_id": 228,
+      "caption": "Muitas casas dispostas de forma organizada na \u00e1rea residencial e divididas em ret\u00e2ngulos por algumas estradas."
+    },
+    {
+      "id": 53,
+      "image_id": 228,
+      "caption": "Esta \u00e9 uma \u00e1rea residencial com muitas casas dispostas de forma organizada."
+    },
+    {
+      "id": 54,
+      "image_id": 228,
+      "caption": "H\u00e1 muitas casas dispostas densamente e divididas em ret\u00e2ngulos por algumas estradas."
+    },
+    {
+      "id": 55,
+      "image_id": 229,
+      "caption": "Muitas casas dispostas de forma organizada e divididas em ret\u00e2ngulos por algumas estradas."
+    },
+    {
+      "id": 56,
+      "image_id": 229,
+      "caption": "Uma \u00e1rea residencial com muitas casas organizadas de forma limpa e algumas estradas passam por esta \u00e1rea."
+    },
+    {
+      "id": 57,
+      "image_id": 229,
+      "caption": "Muitas casas dispostas de forma organizada na \u00e1rea residencial e divididas em ret\u00e2ngulos por algumas estradas."
+    },
+    {
+      "id": 58,
+      "image_id": 229,
+      "caption": "Esta \u00e9 uma \u00e1rea residencial com muitas casas dispostas de forma organizada."
+    },
+    {
+      "id": 59,
+      "image_id": 229,
+      "caption": "H\u00e1 muitas casas dispostas densamente e divididas em ret\u00e2ngulos por algumas estradas."
+    },
+    {
+      "id": 60,
+      "image_id": 230,
+      "caption": "Muitas casas dispostas densamente enquanto um peda\u00e7o de relvado ao lado."
+    },
+    {
+      "id": 61,
+      "image_id": 230,
+      "caption": "Uma \u00e1rea residencial com muitas casas organizadas de forma limpa, ao lado de um peda\u00e7o de relvado."
+    },
+    {
+      "id": 62,
+      "image_id": 230,
+      "caption": "Uma \u00e1rea residencial densa com muitas casas dispostas de forma organizada."
+    },
+    {
+      "id": 63,
+      "image_id": 230,
+      "caption": "Esta \u00e9 uma \u00e1rea residencial com muitas casas organizadas de forma limpa, enquanto um relvado ao lado."
+    },
+    {
+      "id": 64,
+      "image_id": 230,
+      "caption": "H\u00e1 muitas casas organizadas com cuidado com um peda\u00e7o de relvado ao lado."
+    },
+    {
+      "id": 65,
+      "image_id": 231,
+      "caption": "Muitas casas dispostas em linhas com algumas estradas passam por esta \u00e1rea."
+    },
+    {
+      "id": 66,
+      "image_id": 231,
+      "caption": "Muitas casas dispostas em linhas na \u00e1rea residencial densa."
+    },
+    {
+      "id": 67,
+      "image_id": 231,
+      "caption": "Uma \u00e1rea residencial com muitas casas dispostas em linhas."
+    },
+    {
+      "id": 68,
+      "image_id": 231,
+      "caption": "Uma \u00e1rea residencial com muitas casas dispostas em linhas."
+    },
+    {
+      "id": 69,
+      "image_id": 231,
+      "caption": "Muitas casas dispostas em linhas com algumas estradas atravessam esta \u00e1rea."
+    },
+    {
+      "id": 70,
+      "image_id": 232,
+      "caption": "Uma \u00e1rea residencial com muitas casas organizadas de forma limpa."
+    },
+    {
+      "id": 71,
+      "image_id": 232,
+      "caption": "Muitas casas dispostas densamente e divididas em ret\u00e2ngulos por algumas estradas."
+    },
+    {
+      "id": 72,
+      "image_id": 232,
+      "caption": "Esta \u00e9 uma \u00e1rea residencial com muitas casas dispostas de forma organizada e divididas em ret\u00e2ngulos por algumas estradas."
+    },
+    {
+      "id": 73,
+      "image_id": 232,
+      "caption": "Muitas casas dispostas de forma organizada na \u00e1rea residencial e divididas em ret\u00e2ngulos por algumas estradas."
+    },
+    {
+      "id": 74,
+      "image_id": 232,
+      "caption": "H\u00e1 muitas casas dispostas de forma organizada e divididas em ret\u00e2ngulos por algumas estradas."
+    },
+    {
+      "id": 75,
+      "image_id": 233,
+      "caption": "Uma \u00e1rea residencial com muitas casas organizadas de forma limpa."
+    },
+    {
+      "id": 76,
+      "image_id": 233,
+      "caption": "Muitas casas dispostas densamente e divididas em ret\u00e2ngulos por algumas estradas."
+    },
+    {
+      "id": 77,
+      "image_id": 233,
+      "caption": "Esta \u00e9 uma \u00e1rea residencial com muitas casas dispostas de forma organizada e divididas em ret\u00e2ngulos por algumas estradas."
+    },
+    {
+      "id": 78,
+      "image_id": 233,
+      "caption": "Muitas casas dispostas de forma organizada na \u00e1rea residencial e divididas em ret\u00e2ngulos por algumas estradas."
+    },
+    {
+      "id": 79,
+      "image_id": 233,
+      "caption": "H\u00e1 muitas casas dispostas de forma organizada e divididas em ret\u00e2ngulos por algumas estradas."
+    },
+    {
+      "id": 80,
+      "image_id": 234,
+      "caption": "Uma \u00e1rea residencial com muitas casas organizadas de forma limpa."
+    },
+    {
+      "id": 81,
+      "image_id": 234,
+      "caption": "Muitas casas dispostas densamente e divididas em ret\u00e2ngulos por algumas estradas."
+    },
+    {
+      "id": 82,
+      "image_id": 234,
+      "caption": "Esta \u00e9 uma \u00e1rea residencial com muitas casas dispostas de forma organizada e divididas em ret\u00e2ngulos por algumas estradas."
+    },
+    {
+      "id": 83,
+      "image_id": 234,
+      "caption": "Muitas casas dispostas de forma organizada na \u00e1rea residencial e divididas em ret\u00e2ngulos por algumas estradas."
+    },
+    {
+      "id": 84,
+      "image_id": 234,
+      "caption": "H\u00e1 muitas casas dispostas de forma organizada e divididas em ret\u00e2ngulos por algumas estradas."
+    },
+    {
+      "id": 85,
+      "image_id": 235,
+      "caption": "Uma \u00e1rea residencial com muitas casas organizadas de forma limpa."
+    },
+    {
+      "id": 86,
+      "image_id": 235,
+      "caption": "Muitas casas dispostas densamente e divididas em ret\u00e2ngulos por algumas estradas."
+    },
+    {
+      "id": 87,
+      "image_id": 235,
+      "caption": "Esta \u00e9 uma \u00e1rea residencial com muitas casas dispostas de forma organizada e divididas em ret\u00e2ngulos por algumas estradas."
+    },
+    {
+      "id": 88,
+      "image_id": 235,
+      "caption": "Muitas casas dispostas de forma organizada na \u00e1rea residencial e divididas em ret\u00e2ngulos por algumas estradas."
+    },
+    {
+      "id": 89,
+      "image_id": 235,
+      "caption": "H\u00e1 muitas casas dispostas de forma organizada e divididas em ret\u00e2ngulos por algumas estradas."
+    },
+    {
+      "id": 90,
+      "image_id": 236,
+      "caption": "Uma \u00e1rea residencial com muitas casas organizadas de forma limpa."
+    },
+    {
+      "id": 91,
+      "image_id": 236,
+      "caption": "Muitas casas dispostas densamente e divididas em ret\u00e2ngulos por algumas estradas."
+    },
+    {
+      "id": 92,
+      "image_id": 236,
+      "caption": "Esta \u00e9 uma \u00e1rea residencial com muitas casas dispostas de forma organizada e divididas em ret\u00e2ngulos por algumas estradas."
+    },
+    {
+      "id": 93,
+      "image_id": 236,
+      "caption": "Muitas casas dispostas de forma organizada na \u00e1rea residencial e divididas em ret\u00e2ngulos por algumas estradas."
+    },
+    {
+      "id": 94,
+      "image_id": 236,
+      "caption": "H\u00e1 muitas casas dispostas de forma organizada e divididas em ret\u00e2ngulos por algumas estradas."
+    },
+    {
+      "id": 95,
+      "image_id": 237,
+      "caption": "Muitas casas dispostas em linhas com algumas estradas passam por esta \u00e1rea."
+    },
+    {
+      "id": 96,
+      "image_id": 237,
+      "caption": "Muitas casas dispostas em linhas na \u00e1rea residencial densa."
+    },
+    {
+      "id": 97,
+      "image_id": 237,
+      "caption": "Uma \u00e1rea residencial com muitas casas dispostas em linhas."
+    },
+    {
+      "id": 98,
+      "image_id": 237,
+      "caption": "Uma \u00e1rea residencial com muitas casas dispostas em linhas."
+    },
+    {
+      "id": 99,
+      "image_id": 237,
+      "caption": "Muitas casas dispostas em linhas com algumas estradas atravessam esta \u00e1rea."
+    },
+    {
+      "id": 100,
+      "image_id": 238,
+      "caption": "Muitas casas dispostas em linhas com algumas estradas passam por esta \u00e1rea."
+    },
+    {
+      "id": 101,
+      "image_id": 238,
+      "caption": "Muitas casas dispostas em linhas na \u00e1rea residencial densa."
+    },
+    {
+      "id": 102,
+      "image_id": 238,
+      "caption": "Uma \u00e1rea residencial com muitas casas dispostas em linhas."
+    },
+    {
+      "id": 103,
+      "image_id": 238,
+      "caption": "Uma \u00e1rea residencial com muitas casas dispostas em linhas."
+    },
+    {
+      "id": 104,
+      "image_id": 238,
+      "caption": "Muitas casas dispostas em linhas com algumas estradas atravessam esta \u00e1rea."
+    },
+    {
+      "id": 105,
+      "image_id": 239,
+      "caption": "Muitas casas com telhados vermelhos e laranjas dispostas de forma arrumada na \u00e1rea residencial."
+    },
+    {
+      "id": 106,
+      "image_id": 239,
+      "caption": "Muitas casas organizadas com cuidado com algumas estradas passam por esta \u00e1rea."
+    },
+    {
+      "id": 107,
+      "image_id": 239,
+      "caption": "Uma \u00e1rea residencial com algumas casas de telhados laranjas dispostas de forma arrumada."
+    },
+    {
+      "id": 108,
+      "image_id": 239,
+      "caption": "Esta \u00e9 uma \u00e1rea residencial com muitas casas organizadas de forma limpa e algumas estradas passam por esta \u00e1rea."
+    },
+    {
+      "id": 109,
+      "image_id": 239,
+      "caption": "Uma \u00e1rea residencial com muitas casas organizadas de forma limpa e algumas estradas passam por esta \u00e1rea."
+    },
+    {
+      "id": 110,
+      "image_id": 240,
+      "caption": "Muitas casas dispostas de forma organizada com uma estrada larga passam por esta \u00e1rea."
+    },
+    {
+      "id": 111,
+      "image_id": 240,
+      "caption": "Uma \u00e1rea residencial densa com muitas casas dispostas de forma organizada."
+    },
+    {
+      "id": 112,
+      "image_id": 240,
+      "caption": "Uma \u00e1rea residencial com muitas casas de telhados vermelhos e laranjas dispostas de maneira organizada."
+    },
+    {
+      "id": 113,
+      "image_id": 240,
+      "caption": "Esta \u00e9 uma \u00e1rea residencial densa com muitas casas dispostas de forma organizada."
+    },
+    {
+      "id": 114,
+      "image_id": 240,
+      "caption": "Uma \u00e1rea residencial com muitas casas organizadas de forma limpa, enquanto uma estrada larga passa por essa \u00e1rea."
+    },
+    {
+      "id": 115,
+      "image_id": 241,
+      "caption": "Uma \u00e1rea residencial com muitas casas organizadas de maneira limpa e uma estrada passava por ali."
+    },
+    {
+      "id": 116,
+      "image_id": 241,
+      "caption": "Esta \u00e9 uma \u00e1rea residencial com muitas casas organizadas de forma limpa, enquanto uma estrada passava por ali."
+    },
+    {
+      "id": 117,
+      "image_id": 241,
+      "caption": "Muitas casas dispostas de forma organizada enquanto uma estrada passava por elas."
+    },
+    {
+      "id": 118,
+      "image_id": 241,
+      "caption": "H\u00e1 muitas casas organizadas de forma limpa na \u00e1rea residencial, enquanto uma estrada passa por ali."
+    },
+    {
+      "id": 119,
+      "image_id": 241,
+      "caption": "Uma \u00e1rea residencial com muitas casas organizadas de maneira limpa e uma estrada passava por ali."
+    },
+    {
+      "id": 120,
+      "image_id": 263,
+      "caption": "Um avi\u00e3o branco estacionado no aeroporto com algumas pistas ao lado."
+    },
+    {
+      "id": 121,
+      "image_id": 263,
+      "caption": "Um avi\u00e3o branco estacionado no aeroporto com algumas pistas ao lado."
+    },
+    {
+      "id": 122,
+      "image_id": 263,
+      "caption": "Um avi\u00e3o branco estacionado no aeroporto com algumas pistas passando por ele."
+    },
+    {
+      "id": 123,
+      "image_id": 263,
+      "caption": "H\u00e1 um grande aeroporto com um avi\u00e3o branco estacionado ."
+    },
+    {
+      "id": 124,
+      "image_id": 263,
+      "caption": "H\u00e1 um grande aeroporto com um avi\u00e3o branco estacionado ."
+    },
+    {
+      "id": 125,
+      "image_id": 309,
+      "caption": "Uma pradaria com alguns arbustos verdes enquanto algumas estradas passavam por ali."
+    },
+    {
+      "id": 126,
+      "image_id": 309,
+      "caption": "Uma pradaria com arbustos e estradas, ao lado de algumas casas."
+    },
+    {
+      "id": 127,
+      "image_id": 309,
+      "caption": "Esta \u00e9 uma pradaria com alguns arbustos verdes enquanto algumas estradas passavam por ela."
+    },
+    {
+      "id": 128,
+      "image_id": 309,
+      "caption": "Alguns arbustos verdes e caminhos na pradaria com algumas casas ao lado."
+    },
+    {
+      "id": 129,
+      "image_id": 309,
+      "caption": "H\u00e1 alguns arbustos verdes e caminhos na pradaria, enquanto algumas casas ao lado."
+    },
+    {
+      "id": 130,
+      "image_id": 310,
+      "caption": "Uma pradaria com alguns arbustos verdes enquanto algumas estradas passavam por ali."
+    },
+    {
+      "id": 131,
+      "image_id": 310,
+      "caption": "Uma pradaria com arbustos e estradas, ao lado de algumas casas."
+    },
+    {
+      "id": 132,
+      "image_id": 310,
+      "caption": "Esta \u00e9 uma pradaria com alguns arbustos verdes enquanto algumas estradas passavam por ela."
+    },
+    {
+      "id": 133,
+      "image_id": 310,
+      "caption": "Alguns arbustos verdes e caminhos na pradaria com algumas casas ao lado."
+    },
+    {
+      "id": 134,
+      "image_id": 310,
+      "caption": "H\u00e1 alguns arbustos verdes e caminhos na pradaria, enquanto algumas casas ao lado."
+    },
+    {
+      "id": 135,
+      "image_id": 311,
+      "caption": "Uma pradaria com alguns arbustos verdes enquanto algumas estradas passavam por ali."
+    },
+    {
+      "id": 136,
+      "image_id": 311,
+      "caption": "Uma pradaria com arbustos e estradas, ao lado de algumas casas."
+    },
+    {
+      "id": 137,
+      "image_id": 311,
+      "caption": "Esta \u00e9 uma pradaria com alguns arbustos verdes enquanto algumas estradas passavam por ela."
+    },
+    {
+      "id": 138,
+      "image_id": 311,
+      "caption": "Alguns arbustos verdes e caminhos na pradaria com algumas casas ao lado."
+    },
+    {
+      "id": 139,
+      "image_id": 311,
+      "caption": "H\u00e1 alguns arbustos verdes e caminhos na pradaria, enquanto algumas casas ao lado."
+    },
+    {
+      "id": 140,
+      "image_id": 312,
+      "caption": "Uma pradaria com alguns arbustos verdes enquanto uma estrada passava por ali."
+    },
+    {
+      "id": 141,
+      "image_id": 312,
+      "caption": "H\u00e1 um prado com arbustos dispersos e algumas casas ."
+    },
+    {
+      "id": 142,
+      "image_id": 312,
+      "caption": "Alguns arbustos verdes na pradaria enquanto uma estrada passava por ali."
+    },
+    {
+      "id": 143,
+      "image_id": 312,
+      "caption": "Uma pradaria com alguns arbustos verdes e casas ao lado."
+    },
+    {
+      "id": 144,
+      "image_id": 312,
+      "caption": "Alguns arbustos verdes na pradaria com algumas casas e uma estrada ao lado."
+    },
+    {
+      "id": 145,
+      "image_id": 313,
+      "caption": "Uma pradaria com alguns arbustos verdes enquanto uma estrada passava por ali."
+    },
+    {
+      "id": 146,
+      "image_id": 313,
+      "caption": "H\u00e1 um prado com arbustos dispersos e algumas casas ."
+    },
+    {
+      "id": 147,
+      "image_id": 313,
+      "caption": "Alguns arbustos verdes na pradaria enquanto uma estrada passava por ali."
+    },
+    {
+      "id": 148,
+      "image_id": 313,
+      "caption": "Uma pradaria com alguns arbustos verdes e casas ao lado."
+    },
+    {
+      "id": 149,
+      "image_id": 313,
+      "caption": "Alguns arbustos verdes na pradaria com algumas casas e uma estrada ao lado."
+    },
+    {
+      "id": 150,
+      "image_id": 355,
+      "caption": "Um rio largo com \u00e1guas verde-esmeralda profundas e alguns barcos nele."
+    },
+    {
+      "id": 151,
+      "image_id": 355,
+      "caption": "H\u00e1 alguns barcos brancos no rio com algumas casas na margem."
+    },
+    {
+      "id": 152,
+      "image_id": 355,
+      "caption": "Algumas pequenas barcas no rio com algumas casas na margem."
+    },
+    {
+      "id": 153,
+      "image_id": 355,
+      "caption": "H\u00e1 alguns barcos pequenos no rio largo com algumas casas na margem."
+    },
+    {
+      "id": 154,
+      "image_id": 355,
+      "caption": "Um rio largo com \u00e1guas verde-esmeralda profundas e alguns barcos nele."
+    },
+    {
+      "id": 155,
+      "image_id": 356,
+      "caption": "Um rio largo com \u00e1guas verde-esmeralda profundas e alguns barcos nele."
+    },
+    {
+      "id": 156,
+      "image_id": 356,
+      "caption": "H\u00e1 alguns barcos brancos no rio com algumas casas na margem."
+    },
+    {
+      "id": 157,
+      "image_id": 356,
+      "caption": "Algumas pequenas barcas no rio com algumas casas na margem."
+    },
+    {
+      "id": 158,
+      "image_id": 356,
+      "caption": "H\u00e1 alguns barcos pequenos no rio largo com algumas casas na margem."
+    },
+    {
+      "id": 159,
+      "image_id": 356,
+      "caption": "Um rio largo com \u00e1guas verde-esmeralda profundas e alguns barcos nele."
+    },
+    {
+      "id": 160,
+      "image_id": 357,
+      "caption": "H\u00e1 algumas algas no rio com algumas plantas e relvado ao lado."
+    },
+    {
+      "id": 161,
+      "image_id": 357,
+      "caption": "Algumas algas flutuam nas \u00e1guas com algumas plantas ao lado."
+    },
+    {
+      "id": 162,
+      "image_id": 357,
+      "caption": "H\u00e1 um rio com \u00e1guas verde-esmeralda, enquanto algumas algas flutuam nas \u00e1guas."
+    },
+    {
+      "id": 163,
+      "image_id": 357,
+      "caption": "H\u00e1 um rio com \u00e1guas verde-esmeralda, enquanto algumas algas flutuam nas \u00e1guas."
+    },
+    {
+      "id": 164,
+      "image_id": 357,
+      "caption": "Um rio com \u00e1guas verde-esmeralda, enquanto algumas algas flutuam nas \u00e1guas."
+    },
+    {
+      "id": 165,
+      "image_id": 358,
+      "caption": "Um rio passa por uma \u00e1rea industrial com muitos edif\u00edcios brancos nas margens do rio."
+    },
+    {
+      "id": 166,
+      "image_id": 358,
+      "caption": "H\u00e1 muitos edif\u00edcios brancos nas margens de um rio."
+    },
+    {
+      "id": 167,
+      "image_id": 358,
+      "caption": "Muitos edif\u00edcios brancos est\u00e3o nas margens de um rio curvo."
+    },
+    {
+      "id": 168,
+      "image_id": 358,
+      "caption": "H\u00e1 muitos edif\u00edcios brancos nas margens de um rio curvo."
+    },
+    {
+      "id": 169,
+      "image_id": 358,
+      "caption": "Um rio atravessa a \u00e1rea industrial com edif\u00edcios brancos em ambos os lados do rio."
+    },
+    {
+      "id": 170,
+      "image_id": 442,
+      "caption": "Esta \u00e9 uma parte do azul brilhante e profundo do mar."
+    },
+    {
+      "id": 171,
+      "image_id": 442,
+      "caption": "Uma parte do oceano com \u00e1guas verde-esmeralda profundas."
+    },
+    {
+      "id": 172,
+      "image_id": 442,
+      "caption": "Esta \u00e9 uma parte do oceano com \u00e1gua verde escura."
+    },
+    {
+      "id": 173,
+      "image_id": 442,
+      "caption": "Esta \u00e9 uma parte do azul brilhante e profundo do mar."
+    },
+    {
+      "id": 174,
+      "image_id": 442,
+      "caption": "Esta \u00e9 uma parte do oceano com \u00e1gua verde escura brilhante."
+    },
+    {
+      "id": 175,
+      "image_id": 443,
+      "caption": "Esta \u00e9 uma parte do azul brilhante e profundo do mar."
+    },
+    {
+      "id": 176,
+      "image_id": 443,
+      "caption": "Uma parte do oceano com \u00e1guas verde-esmeralda profundas."
+    },
+    {
+      "id": 177,
+      "image_id": 443,
+      "caption": "Esta \u00e9 uma parte do oceano com \u00e1gua verde escura."
+    },
+    {
+      "id": 178,
+      "image_id": 443,
+      "caption": "Esta \u00e9 uma parte do azul brilhante e profundo do mar."
+    },
+    {
+      "id": 179,
+      "image_id": 443,
+      "caption": "Esta \u00e9 uma parte do oceano com \u00e1gua verde escura brilhante."
+    },
+    {
+      "id": 180,
+      "image_id": 444,
+      "caption": "Esta \u00e9 uma parte do azul brilhante e profundo do mar."
+    },
+    {
+      "id": 181,
+      "image_id": 444,
+      "caption": "Uma parte do oceano com \u00e1guas verde-esmeralda profundas."
+    },
+    {
+      "id": 182,
+      "image_id": 444,
+      "caption": "Esta \u00e9 uma parte do oceano com \u00e1gua verde escura."
+    },
+    {
+      "id": 183,
+      "image_id": 444,
+      "caption": "Esta \u00e9 uma parte do azul brilhante e profundo do mar."
+    },
+    {
+      "id": 184,
+      "image_id": 444,
+      "caption": "Esta \u00e9 uma parte do oceano com \u00e1gua verde escura brilhante."
+    },
+    {
+      "id": 185,
+      "image_id": 445,
+      "caption": "Esta \u00e9 uma parte do azul brilhante e profundo do mar."
+    },
+    {
+      "id": 186,
+      "image_id": 445,
+      "caption": "Uma parte do oceano com \u00e1guas verde-esmeralda profundas."
+    },
+    {
+      "id": 187,
+      "image_id": 445,
+      "caption": "Esta \u00e9 uma parte do oceano com \u00e1gua verde escura."
+    },
+    {
+      "id": 188,
+      "image_id": 445,
+      "caption": "Esta \u00e9 uma parte do azul brilhante e profundo do mar."
+    },
+    {
+      "id": 189,
+      "image_id": 445,
+      "caption": "Esta \u00e9 uma parte do oceano com \u00e1gua verde escura brilhante."
+    },
+    {
+      "id": 190,
+      "image_id": 446,
+      "caption": "Esta \u00e9 uma parte do azul brilhante e profundo do mar."
+    },
+    {
+      "id": 191,
+      "image_id": 446,
+      "caption": "Uma parte do oceano com \u00e1guas verde-esmeralda profundas."
+    },
+    {
+      "id": 192,
+      "image_id": 446,
+      "caption": "Esta \u00e9 uma parte do oceano com \u00e1gua verde escura."
+    },
+    {
+      "id": 193,
+      "image_id": 446,
+      "caption": "Esta \u00e9 uma parte do azul brilhante e profundo do mar."
+    },
+    {
+      "id": 194,
+      "image_id": 446,
+      "caption": "Esta \u00e9 uma parte do oceano com \u00e1gua verde escura brilhante."
+    },
+    {
+      "id": 195,
+      "image_id": 447,
+      "caption": "Esta \u00e9 uma parte do azul brilhante e profundo do mar com uma estrada ao lado."
+    },
+    {
+      "id": 196,
+      "image_id": 447,
+      "caption": "Uma parte do oceano com \u00e1guas verde-esmeralda profundas e uma estrada ao lado."
+    },
+    {
+      "id": 197,
+      "image_id": 447,
+      "caption": "Esta \u00e9 uma parte do oceano com \u00e1gua verde escura e uma estrada ao lado."
+    },
+    {
+      "id": 198,
+      "image_id": 447,
+      "caption": "Esta \u00e9 uma parte do azul brilhante e profundo do mar com uma estrada ao lado."
+    },
+    {
+      "id": 199,
+      "image_id": 447,
+      "caption": "Esta \u00e9 uma parte do oceano com \u00e1gua verde escura brilhante e uma estrada ao lado."
+    },
+    {
+      "id": 200,
+      "image_id": 448,
+      "caption": "Esta \u00e9 uma parte do azul brilhante e profundo do mar."
+    },
+    {
+      "id": 201,
+      "image_id": 448,
+      "caption": "Uma parte do oceano com \u00e1guas verde-esmeralda profundas."
+    },
+    {
+      "id": 202,
+      "image_id": 448,
+      "caption": "Esta \u00e9 uma parte do oceano com \u00e1gua verde escura."
+    },
+    {
+      "id": 203,
+      "image_id": 448,
+      "caption": "Esta \u00e9 uma parte do azul brilhante e profundo do mar."
+    },
+    {
+      "id": 204,
+      "image_id": 448,
+      "caption": "Esta \u00e9 uma parte do oceano com \u00e1gua verde escura brilhante."
+    },
+    {
+      "id": 205,
+      "image_id": 449,
+      "caption": "Esta \u00e9 uma parte do azul brilhante e profundo do mar."
+    },
+    {
+      "id": 206,
+      "image_id": 449,
+      "caption": "Uma parte do oceano com \u00e1guas verde-esmeralda profundas."
+    },
+    {
+      "id": 207,
+      "image_id": 449,
+      "caption": "Esta \u00e9 uma parte do oceano com \u00e1gua verde escura."
+    },
+    {
+      "id": 208,
+      "image_id": 449,
+      "caption": "Esta \u00e9 uma parte do azul brilhante e profundo do mar."
+    },
+    {
+      "id": 209,
+      "image_id": 449,
+      "caption": "Esta \u00e9 uma parte do oceano com \u00e1gua verde escura brilhante."
+    },
+    {
+      "id": 210,
+      "image_id": 450,
+      "caption": "Esta \u00e9 uma parte do azul brilhante e profundo do mar."
+    },
+    {
+      "id": 211,
+      "image_id": 450,
+      "caption": "Uma parte do oceano com \u00e1guas verde-esmeralda profundas."
+    },
+    {
+      "id": 212,
+      "image_id": 450,
+      "caption": "Esta \u00e9 uma parte do oceano com \u00e1gua verde escura."
+    },
+    {
+      "id": 213,
+      "image_id": 450,
+      "caption": "Esta \u00e9 uma parte do azul brilhante e profundo do mar."
+    },
+    {
+      "id": 214,
+      "image_id": 450,
+      "caption": "Esta \u00e9 uma parte do oceano com \u00e1gua verde escura brilhante."
+    },
+    {
+      "id": 215,
+      "image_id": 538,
+      "caption": "Muitos edif\u00edcios brancos dispostos densamente na \u00e1rea industrial, enquanto algumas casas ao lado."
+    },
+    {
+      "id": 216,
+      "image_id": 538,
+      "caption": "Esta \u00e9 uma \u00e1rea industrial com muitos edif\u00edcios brancos densamente agrupados, ao lado de uma \u00e1rea residencial."
+    },
+    {
+      "id": 217,
+      "image_id": 538,
+      "caption": "Uma \u00e1rea industrial com muitos edif\u00edcios brancos densamente dispostos, ao lado de uma \u00e1rea residencial."
+    },
+    {
+      "id": 218,
+      "image_id": 538,
+      "caption": "Uma \u00e1rea industrial com uma \u00e1rea residencial ao lado."
+    },
+    {
+      "id": 219,
+      "image_id": 538,
+      "caption": "Muitos edif\u00edcios brancos na \u00e1rea industrial, enquanto uma \u00e1rea residencial ao lado."
+    },
+    {
+      "id": 220,
+      "image_id": 539,
+      "caption": "Uma \u00e1rea industrial com muitos edif\u00edcios brancos dispostos de forma densa e alguns contentores ao lado."
+    },
+    {
+      "id": 221,
+      "image_id": 539,
+      "caption": "H\u00e1 alguns contentores na \u00e1rea industrial."
+    },
+    {
+      "id": 222,
+      "image_id": 539,
+      "caption": "Uma \u00e1rea industrial com muitos edif\u00edcios brancos dispostos de forma densa."
+    },
+    {
+      "id": 223,
+      "image_id": 539,
+      "caption": "Uma \u00e1rea industrial com muitos contentores e edif\u00edcios brancos dispostos de forma densa."
+    },
+    {
+      "id": 224,
+      "image_id": 539,
+      "caption": "Esta \u00e9 uma \u00e1rea industrial com muitos contentores e edif\u00edcios brancos dispostos de forma densa."
+    },
+    {
+      "id": 225,
+      "image_id": 540,
+      "caption": "Uma \u00e1rea industrial com muitos edif\u00edcios brancos dispostos de forma densa, enquanto um relvado ao lado."
+    },
+    {
+      "id": 226,
+      "image_id": 540,
+      "caption": "H\u00e1 um relvado com uma \u00e1rea industrial ao lado."
+    },
+    {
+      "id": 227,
+      "image_id": 540,
+      "caption": "Muitas casas brancas dispostas densamente na \u00e1rea industrial, enquanto um relvado ao lado."
+    },
+    {
+      "id": 228,
+      "image_id": 540,
+      "caption": "H\u00e1 muitos edif\u00edcios brancos dispostos densamente na \u00e1rea industrial com um relvado ao lado."
+    },
+    {
+      "id": 229,
+      "image_id": 540,
+      "caption": "Uma \u00e1rea industrial com muitos edif\u00edcios brancos dispostos de forma densa, enquanto um relvado ao lado."
+    },
+    {
+      "id": 230,
+      "image_id": 541,
+      "caption": "Uma \u00e1rea industrial com muitos edif\u00edcios brancos dispostos de forma densa, enquanto um relvado ao lado."
+    },
+    {
+      "id": 231,
+      "image_id": 541,
+      "caption": "H\u00e1 um relvado com uma \u00e1rea industrial ao lado."
+    },
+    {
+      "id": 232,
+      "image_id": 541,
+      "caption": "Muitas casas brancas dispostas densamente na \u00e1rea industrial, enquanto um relvado ao lado."
+    },
+    {
+      "id": 233,
+      "image_id": 541,
+      "caption": "H\u00e1 muitos edif\u00edcios brancos dispostos densamente na \u00e1rea industrial com um relvado ao lado."
+    },
+    {
+      "id": 234,
+      "image_id": 541,
+      "caption": "Uma \u00e1rea industrial com muitos edif\u00edcios brancos dispostos de forma densa, enquanto um relvado ao lado."
+    },
+    {
+      "id": 235,
+      "image_id": 542,
+      "caption": "Uma \u00e1rea industrial com muitos edif\u00edcios e contentores brancos."
+    },
+    {
+      "id": 236,
+      "image_id": 542,
+      "caption": "H\u00e1 muitos edif\u00edcios e contentores brancos na \u00e1rea industrial."
+    },
+    {
+      "id": 237,
+      "image_id": 542,
+      "caption": "Uma \u00e1rea industrial com muitos edif\u00edcios e contentores brancos."
+    },
+    {
+      "id": 238,
+      "image_id": 542,
+      "caption": "Esta \u00e9 uma \u00e1rea industrial com muitos edif\u00edcios e contentores brancos."
+    },
+    {
+      "id": 239,
+      "image_id": 542,
+      "caption": "H\u00e1 muitos edif\u00edcios e contentores brancos na \u00e1rea industrial."
+    },
+    {
+      "id": 240,
+      "image_id": 543,
+      "caption": "Muitos edif\u00edcios brancos dispostos densamente na \u00e1rea industrial, enquanto algumas casas ao lado."
+    },
+    {
+      "id": 241,
+      "image_id": 543,
+      "caption": "Esta \u00e9 uma \u00e1rea industrial com muitos edif\u00edcios brancos densamente agrupados, ao lado de uma \u00e1rea residencial."
+    },
+    {
+      "id": 242,
+      "image_id": 543,
+      "caption": "Uma \u00e1rea industrial com muitos edif\u00edcios brancos dispostos de forma densa, ao lado de uma \u00e1rea residencial."
+    },
+    {
+      "id": 243,
+      "image_id": 543,
+      "caption": "Uma \u00e1rea industrial com uma \u00e1rea residencial ao lado."
+    },
+    {
+      "id": 244,
+      "image_id": 543,
+      "caption": "Muitos edif\u00edcios brancos na \u00e1rea industrial, enquanto uma \u00e1rea residencial ao lado."
+    },
+    {
+      "id": 245,
+      "image_id": 544,
+      "caption": "Muitos edif\u00edcios brancos dispostos densamente na \u00e1rea industrial, enquanto algumas casas ao lado."
+    },
+    {
+      "id": 246,
+      "image_id": 544,
+      "caption": "Esta \u00e9 uma \u00e1rea industrial com muitos edif\u00edcios brancos densamente agrupados, ao lado de uma \u00e1rea residencial."
+    },
+    {
+      "id": 247,
+      "image_id": 544,
+      "caption": "Uma \u00e1rea industrial com muitos edif\u00edcios brancos dispostos de forma densa, ao lado de uma \u00e1rea residencial."
+    },
+    {
+      "id": 248,
+      "image_id": 544,
+      "caption": "Uma \u00e1rea industrial com uma \u00e1rea residencial ao lado."
+    },
+    {
+      "id": 249,
+      "image_id": 544,
+      "caption": "Muitos edif\u00edcios brancos na \u00e1rea industrial, enquanto uma \u00e1rea residencial ao lado."
+    },
+    {
+      "id": 250,
+      "image_id": 545,
+      "caption": "Uma \u00e1rea industrial com muitos edif\u00edcios brancos e cinzentos dispostos de forma densa, enquanto um relvado ao lado."
+    },
+    {
+      "id": 251,
+      "image_id": 545,
+      "caption": "H\u00e1 um relvado com uma \u00e1rea industrial ao lado."
+    },
+    {
+      "id": 252,
+      "image_id": 545,
+      "caption": "Muitos edif\u00edcios brancos e cinzentos dispostos densamente na \u00e1rea industrial, enquanto um relvado ao lado."
+    },
+    {
+      "id": 253,
+      "image_id": 545,
+      "caption": "H\u00e1 muitos edif\u00edcios brancos e cinzentos dispostos densamente na \u00e1rea industrial com um relvado ao lado."
+    },
+    {
+      "id": 254,
+      "image_id": 545,
+      "caption": "Uma \u00e1rea industrial com muitos edif\u00edcios brancos e cinzentos dispostos de forma densa, enquanto um relvado ao lado."
+    },
+    {
+      "id": 255,
+      "image_id": 546,
+      "caption": "Uma \u00e1rea industrial com muitos edif\u00edcios brancos e cinzentos dispostos de forma densa, enquanto um relvado ao lado."
+    },
+    {
+      "id": 256,
+      "image_id": 546,
+      "caption": "H\u00e1 um relvado com uma \u00e1rea industrial ao lado."
+    },
+    {
+      "id": 257,
+      "image_id": 546,
+      "caption": "Muitos edif\u00edcios brancos e cinzentos dispostos densamente na \u00e1rea industrial, enquanto um relvado ao lado."
+    },
+    {
+      "id": 258,
+      "image_id": 546,
+      "caption": "H\u00e1 muitos edif\u00edcios brancos e cinzentos dispostos densamente na \u00e1rea industrial com um relvado ao lado."
+    },
+    {
+      "id": 259,
+      "image_id": 546,
+      "caption": "Uma \u00e1rea industrial com muitos edif\u00edcios brancos e cinzentos dispostos de forma densa, enquanto um relvado ao lado."
+    },
+    {
+      "id": 260,
+      "image_id": 607,
+      "caption": "Uma pista estreita com alguns relvados ao lado."
+    },
+    {
+      "id": 261,
+      "image_id": 607,
+      "caption": "Uma pista de pouso retangular atravessa o relvado."
+    },
+    {
+      "id": 262,
+      "image_id": 607,
+      "caption": "H\u00e1 uma pista de pouso estreita e retangular que atravessa o relvado."
+    },
+    {
+      "id": 263,
+      "image_id": 607,
+      "caption": "Uma pista de pouso retangular atravessa o relvado."
+    },
+    {
+      "id": 264,
+      "image_id": 607,
+      "caption": "Uma pista de pouso estreita e retangular atravessa o relvado."
+    },
+    {
+      "id": 265,
+      "image_id": 608,
+      "caption": "Uma ampla pista com linhas de marca\u00e7\u00e3o brancas enquanto um rio ao lado."
+    },
+    {
+      "id": 266,
+      "image_id": 608,
+      "caption": "Um rio com \u00e1gua verde-esmeralda fica ao lado de uma ampla pista de pouso."
+    },
+    {
+      "id": 267,
+      "image_id": 608,
+      "caption": "H\u00e1 uma ampla pista de pouso com linhas de marca\u00e7\u00e3o brancas enquanto um rio ao lado."
+    },
+    {
+      "id": 268,
+      "image_id": 608,
+      "caption": "H\u00e1 um rio ao lado de uma pista de pouso ampla."
+    },
+    {
+      "id": 269,
+      "image_id": 608,
+      "caption": "Uma ampla pista com linhas de marca\u00e7\u00e3o brancas e n\u00fameros, ao lado de um rio."
+    },
+    {
+      "id": 270,
+      "image_id": 609,
+      "caption": "Uma pista estreita na margem do rio."
+    },
+    {
+      "id": 271,
+      "image_id": 609,
+      "caption": "H\u00e1 uma pista curva estreita na margem do rio."
+    },
+    {
+      "id": 272,
+      "image_id": 609,
+      "caption": "Uma pista de pouso curva e estreita fica na margem do rio."
+    },
+    {
+      "id": 273,
+      "image_id": 609,
+      "caption": "H\u00e1 uma pista estreita na margem do rio, ao lado de um relvado."
+    },
+    {
+      "id": 274,
+      "image_id": 609,
+      "caption": "Uma pista estreita passa por um relvado com um rio ao lado."
+    },
+    {
+      "id": 275,
+      "image_id": 610,
+      "caption": "Uma pista estreita na margem do rio."
+    },
+    {
+      "id": 276,
+      "image_id": 610,
+      "caption": "H\u00e1 uma pista curva estreita na margem do rio."
+    },
+    {
+      "id": 277,
+      "image_id": 610,
+      "caption": "Uma pista de pouso curva e estreita fica na margem do rio."
+    },
+    {
+      "id": 278,
+      "image_id": 610,
+      "caption": "H\u00e1 uma pista estreita na margem do rio, ao lado de um relvado."
+    },
+    {
+      "id": 279,
+      "image_id": 610,
+      "caption": "Uma pista estreita passa por um relvado com um rio ao lado."
+    },
+    {
+      "id": 280,
+      "image_id": 611,
+      "caption": "Algumas pistas curvas com algumas linhas de marca\u00e7\u00e3o, enquanto alguns relvados ao lado."
+    },
+    {
+      "id": 281,
+      "image_id": 611,
+      "caption": "Existem algumas linhas de marca\u00e7\u00e3o nas pistas, enquanto alguns relvados ao lado."
+    },
+    {
+      "id": 282,
+      "image_id": 611,
+      "caption": "Alguns relvados curvos com muitas linhas de marca\u00e7\u00e3o, enquanto outros relvados ao lado."
+    },
+    {
+      "id": 283,
+      "image_id": 611,
+      "caption": "Existem pistas curvas com muitas linhas de marca\u00e7\u00e3o, enquanto alguns relvados ao lado."
+    },
+    {
+      "id": 284,
+      "image_id": 611,
+      "caption": "Algumas linhas de marca\u00e7\u00e3o est\u00e3o nas pistas, enquanto outros relvados ao lado."
+    },
+    {
+      "id": 285,
+      "image_id": 612,
+      "caption": "Algumas pistas curvas com algumas linhas de marca\u00e7\u00e3o, enquanto alguns relvados ao lado."
+    },
+    {
+      "id": 286,
+      "image_id": 612,
+      "caption": "Existem algumas linhas de marca\u00e7\u00e3o nas pistas, enquanto alguns relvados ao lado."
+    },
+    {
+      "id": 287,
+      "image_id": 612,
+      "caption": "Alguns relvados curvos com muitas linhas de marca\u00e7\u00e3o, enquanto outros relvados ao lado."
+    },
+    {
+      "id": 288,
+      "image_id": 612,
+      "caption": "Existem pistas curvas com muitas linhas de marca\u00e7\u00e3o, enquanto alguns relvados ao lado."
+    },
+    {
+      "id": 289,
+      "image_id": 612,
+      "caption": "Algumas linhas de marca\u00e7\u00e3o est\u00e3o nas pistas, enquanto outros relvados ao lado."
+    }
+  ],
+  "licenses": [
+    {
+      "id": 1,
+      "name": "",
+      "url": ""
+    }
+  ],
+  "type": "captions"
+}

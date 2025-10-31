@@ -1,0 +1,96 @@
+{
+  "citation": "",
+  "description": "Sydney",
+  "features": {
+    "imgid": {
+      "dtype": "int64",
+      "_type": "Value"
+    },
+    "sentid": {
+      "dtype": "int64",
+      "_type": "Value"
+    },
+    "filename": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "caption_Portuguese": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "caption_Spanish": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "caption_French": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "caption_German": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "caption_Dutch": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "caption_Italian": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "caption_Korean": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "caption_Chinese": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "caption_Russian": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "caption": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "scores_Portuguese": {
+      "dtype": "float64",
+      "_type": "Value"
+    },
+    "scores_Spanish": {
+      "dtype": "float64",
+      "_type": "Value"
+    },
+    "scores_French": {
+      "dtype": "float64",
+      "_type": "Value"
+    },
+    "scores_German": {
+      "dtype": "float64",
+      "_type": "Value"
+    },
+    "scores_Dutch": {
+      "dtype": "float64",
+      "_type": "Value"
+    },
+    "scores_Italian": {
+      "dtype": "float64",
+      "_type": "Value"
+    },
+    "scores_Korean": {
+      "dtype": "float64",
+      "_type": "Value"
+    },
+    "scores_Chinese": {
+      "dtype": "float64",
+      "_type": "Value"
+    },
+    "scores_Russian": {
+      "dtype": "float64",
+      "_type": "Value"
+    }
+  },
+  "homepage": "",
+  "license": ""
+}

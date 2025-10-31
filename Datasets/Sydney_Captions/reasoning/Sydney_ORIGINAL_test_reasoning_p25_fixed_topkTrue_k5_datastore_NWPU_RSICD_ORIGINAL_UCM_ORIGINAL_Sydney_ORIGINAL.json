@@ -1,0 +1,234 @@
+{
+  "219.tif": {
+    "id": 218,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n1. The presence of houses: The input image is likely to contain houses, and the caption should mention this fact.\n\n2. The arrangement of houses: The input image may show houses arranged in a neat or dense manner. The caption should mention this feature"
+  },
+  "220.tif": {
+    "id": 219,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n1. The presence of houses in the image.\n2. The arrangement of the houses in the image.\n3. The presence of roads in the image.\n4. The presence of crossroads in the image.\n5. The density of the houses in"
+  },
+  "221.tif": {
+    "id": 220,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n1. The presence of houses in the image.\n2. The arrangement of the houses in the image.\n3. The presence of roads in the image.\n4. The density of the houses in the image.\n5. The presence of crossroads in"
+  },
+  "222.tif": {
+    "id": 221,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n- The presence of houses or buildings in the image.\n- The arrangement of the houses or buildings in the image, such as whether they are arranged densely or sparsely.\n- The division of the houses or buildings into rectangles or other shapes.\n-"
+  },
+  "223.tif": {
+    "id": 222,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n- The presence of houses in the image\n- The arrangement of the houses in the image\n- The presence of roads in the image\n- The presence of a residential area in the image\n- The absence of any irrelevant or spurious information that may be present"
+  },
+  "224.tif": {
+    "id": 223,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n1. The presence of houses arranged in lines.\n2. The presence of roads going through the area.\n3. The presence of neatness in the arrangement of houses.\n4. The presence of plants on the roadside.\n\nThese features are common"
+  },
+  "225.tif": {
+    "id": 224,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n- The presence of houses or buildings in the image.\n- The arrangement of the houses or buildings in the image, which can be described as \"neatly arranged\" or \"densely arranged\".\n- The presence of roads or streets in the image, which can"
+  },
+  "226.tif": {
+    "id": 225,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n1. The presence of houses in the image.\n2. The arrangement of the houses in the image.\n3. The division of the houses in the image by some roads.\n4. The neatness of the arrangement of the houses in the image.\n\n"
+  },
+  "227.tif": {
+    "id": 226,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n1. The presence of houses in the image.\n2. The arrangement of the houses in the image.\n3. The presence of roads in the image.\n4. The presence of a residential area in the image.\n5. The presence of a piece"
+  },
+  "228.tif": {
+    "id": 227,
+    "reasoning": "The task of generating a caption for an aerial image is to describe the image in a concise and accurate manner, while avoiding spurious information. The caption should accurately describe the features present in the image, and should be derived from the similar captions, or from the English captions associated to the task demonstrations, although in this latter case"
+  },
+  "229.tif": {
+    "id": 228,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n1. The presence of houses in the image.\n2. The arrangement of the houses in the image.\n3. The density of the houses in the image.\n4. The presence of roads in the image.\n5. The division of the houses by the"
+  },
+  "230.tif": {
+    "id": 229,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n1. The presence of houses or buildings in the image.\n2. The presence of roads or highways in the image.\n3. The presence of warehouse districts or industrial areas in the image.\n4. The presence of parking lots or areas with"
+  },
+  "231.tif": {
+    "id": 230,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n1. The presence of houses in the image.\n2. The arrangement of houses in the image.\n3. The presence of a grassland in the image.\n4. The presence of a piece of lawn in the image.\n5. The presence of"
+  },
+  "232.tif": {
+    "id": 231,
+    "reasoning": "The caption that should be generated for the input image is a short one-sentence caption that accurately describes the input in English, and that should analyze the information present in a set of English captions associated to other images that are similar to the input, attending to common features in these descriptions and evitando spurious information resultante da t"
+  },
+  "233.tif": {
+    "id": 232,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n- The presence of houses arranged neatly in a residential area.\n- The presence of roads that divide or go through the residential area.\n- The presence of the word \"neatly\" to describe the arrangement of the houses.\n- The presence of"
+  },
+  "234.tif": {
+    "id": 233,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n1. The presence of houses in the image.\n2. The arrangement of the houses in the image.\n3. The division of the houses into rectangles by some roads.\n4. The presence of roads in the image.\n5. The presence of a"
+  },
+  "235.tif": {
+    "id": 234,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n1. The presence of houses in the image.\n2. The arrangement of the houses in a densely packed manner.\n3. The presence of roads that divide the area into rectangles.\n4. The presence of different colors of roofs on the houses"
+  },
+  "236.tif": {
+    "id": 235,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n- The presence of houses arranged in lines or rows\n- The presence of roads or streets that go through the area\n- The presence of a town or a residential area\n- The absence of any other features that are not related to the houses or the roads\n\n"
+  },
+  "237.tif": {
+    "id": 236,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n1. The presence of houses in the image.\n2. The arrangement of the houses in the image.\n3. The division of the houses in the image.\n4. The presence of roads in the image.\n5. The arrangement of the roads in the"
+  },
+  "238.tif": {
+    "id": 237,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n- The presence of houses or buildings, which is a common feature in the input images.\n- The presence of roads or other types of paths, which is also a common feature in the input images.\n- The presence of colors or other types of visual features, which"
+  },
+  "239.tif": {
+    "id": 238,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n- Lots of houses with different colors of roofs arranged densely: This feature is present in all the similar captions and is a common feature in residential areas.\n- Houses with different colors of roofs: This feature is also present in all the similar"
+  },
+  "240.tif": {
+    "id": 239,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n1. The presence of houses: The input image is likely to contain houses, and the caption should mention them.\n\n2. The arrangement of houses: The input image may show houses arranged in a particular way, and the caption should mention this.\n\n"
+  },
+  "241.tif": {
+    "id": 240,
+    "reasoning": "The captioning task involves generating a short one-sentence description of an input aerial image in the English language. The task requires analyzing the information present in a set of English captions associated to other images that are similar to the input, attending to common features in these descriptions and avoiding spurious information resulting from errors in the process of retr"
+  },
+  "242.tif": {
+    "id": 241,
+    "reasoning": "The task is to generate a caption for an aerial image that accurately describes l's input. The input is an aerial image, and the caption should accurately describe l's input in English. The caption should be concise, en compendio, and should accurately describir l's input. The caption should attender"
+  },
+  "264.tif": {
+    "id": 263,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n1. The presence of an airplane parked on the airport with a runway beside.\n2. The use of the word \"white\" to describe the airplane.\n3. The use of the word \"airport\" to describe the location of the"
+  },
+  "310.tif": {
+    "id": 309,
+    "reasoning": "In the previous captions, il est un motif de description qui doit être présent, et un autre motif de description qui doit être présent."
+  },
+  "311.tif": {
+    "id": 310,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n- The presence of a road or a square, which are common elements in aerial images.\n- The presence of green trees, which are also common elements in aerial images.\n- The absence of any specific objects or structures that are not related to the road or"
+  },
+  "312.tif": {
+    "id": 311,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n1. The presence of buildings in an industrial area.\n2. The presence of green trees around the buildings.\n3. The presence of a road or a river nearby.\n4. The absence of spurious information such as irrelevant details or errors in the description"
+  },
+  "313.tif": {
+    "id": 312,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n1. The presence of green bushes on the meadow.\n2. The presence of roads that go through the area.\n3. The presence of small bunkers on the meadow.\n4. The presence of curved paths that go through the area"
+  },
+  "314.tif": {
+    "id": 313,
+    "reasoning": "The features that should definitely be present in the caption are:\n\n- The presence of green bushes, which is a common feature in the images associated to the task.\n- The presence of a meadow, which is also a common feature in the images associated to the task.\n- The presence of a road or a highway, which is a common feature"
+  },
+  "356.tif": {
+    "id": 355,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n1. The presence of a highway bridge across a wide river.\n2. The presence of a parking lot at the river bank.\n3. The presence of white boats on the wide river.\n4. The presence of a highway passing by.\n\nThe"
+  },
+  "357.tif": {
+    "id": 356,
+    "reasoning": "The features that should definitely be present in the caption are:\n\n- The presence of plants or vegetation, which is a common feature in many aerial images.\n- The presence of water, which is also a common feature in many aerial images.\n- The presence of a river, which is a specific type of water feature.\n- The presence"
+  },
+  "358.tif": {
+    "id": 357,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n1. The presence of green plants on the lawn: This is a common feature in the similar captions associated with the input image.\n\n2. The presence of a river: This is also a common feature in the similar captions associated with the input image."
+  },
+  "359.tif": {
+    "id": 358,
+    "reasoning": "An industrial area with many white buildings and a river passed by"
+  },
+  "443.tif": {
+    "id": 442,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n1. The presence of the word \"ocean\" or a synonym for it, indicating that the image is likely of a body of water.\n2. The presence of the word \"deep\" or a synonym for it, indicating that the water is likely deep"
+  },
+  "444.tif": {
+    "id": 443,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n1. The presence of the word \"ocean\" or \"sea\" in the caption, as it is a common feature in the similar captions.\n2. The presence of the word \"water\" in the caption, as it is a common feature"
+  },
+  "445.tif": {
+    "id": 444,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n- The presence of the word \"ocean\" or a similar term that refers to a body of water.\n- The presence of the word \"green\" or a similar term that refers to the color of the water.\n- The presence of the word \"sparkling"
+  },
+  "446.tif": {
+    "id": 445,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n1. The presence of the word \"ocean\" or \"sea\" to indicate that the image is of a body of water.\n2. The presence of the word \"deep\" to indicate that the water is deep.\n3. The presence of the word"
+  },
+  "447.tif": {
+    "id": 446,
+    "reasoning": "A part of ocean with deep green sparkling water ."
+  },
+  "448.tif": {
+    "id": 447,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n1. Part of: This indicates that the image is a part of something larger, such as an ocean or a beach.\n\n2. Deep green: This describes the color of the water or the surrounding area, which is likely to be a greenish hue."
+  },
+  "449.tif": {
+    "id": 448,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n- The presence of the word \"ocean\" or a similar term that refers to a body of water.\n- The presence of the word \"deep\" or a similar term that refers to the depth of the water.\n- The presence of the word \"green\""
+  },
+  "450.tif": {
+    "id": 449,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n1. The presence of the word \"ocean\" or \"sea\" in the caption, as it is a common feature in the similar captions.\n2. The presence of the word \"water\" in the caption, as it is a common feature"
+  },
+  "451.tif": {
+    "id": 450,
+    "reasoning": "A part of ocean with dark water . \nThis is a part of ocean with deep water . \nThis is a part of ocean met met water . \nThis is een deel van een oceaan met water . \nThis is een deel van een oceaan met water . \nThis is een deel van een oceaan met"
+  },
+  "539.tif": {
+    "id": 538,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n1. The presence of white buildings and warehouses in the image.\n2. The presence of roads in the image.\n3. The presence of an industrial area in the image.\n4. The presence of neatly arranged warehouses in the"
+  },
+  "540.tif": {
+    "id": 539,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are the accurate description of the input image in English, and the avoidance of spurious information resulting from errors in the process of retrieving similar examples. The features that should probably be avoided are the presence of irrelevant information that does not correspond to the input image, and the presence of irrelevant"
+  },
+  "541.tif": {
+    "id": 540,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n1. The presence of buildings: The caption should mention the presence of buildings in the image.\n\n2. The presence of roads: The caption should mention the presence of roads in the image.\n\n3. The presence of industrial areas: The caption"
+  },
+  "542.tif": {
+    "id": 541,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n- The presence of buildings in the image, as this is a common feature in industrial areas.\n- The presence of roads in the image, as this is also a common feature in industrial areas.\n- The presence of white buildings, as this is a common feature in"
+  },
+  "543.tif": {
+    "id": 542,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n1. Accurate description: The caption should accurately describe the input image in English.\n\n2. Short and concise: The caption should be short and concise, preferably one sentence.\n\n3. Common features: The caption should"
+  },
+  "544.tif": {
+    "id": 543,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n- The presence of white buildings in the industrial area.\n- The presence of roads in the industrial area.\n- The presence of some roads that go through the industrial area.\n- The presence of green plants on the roadside.\n- The presence of a railway"
+  },
+  "545.tif": {
+    "id": 544,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n1. The presence of roads: The image shows a road network, and the caption should mention the presence of roads.\n\n2. The presence of plants: The image shows plants on the roadside, and the caption should mention the presence of plants.\n"
+  },
+  "546.tif": {
+    "id": 545,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n- The presence of white buildings in the image.\n- The presence of a lawn beside the buildings.\n- The presence of roads or other infrastructure in the image.\n- The presence of other objects in the image, such as plants or other buildings.\n"
+  },
+  "547.tif": {
+    "id": 546,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n1. The presence of white buildings and warehouses in the industrial area.\n2. The presence of roads that go through the industrial area.\n3. The presence of parking lots with cars parked in them.\n4. The presence of plants on"
+  },
+  "608.tif": {
+    "id": 607,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n1. The presence of runways: The input image is an aerial view of an airport, and runways are a common feature of airports. Therefore, the caption should mention the presence of runways.\n\n2. The presence of marking lines"
+  },
+  "609.tif": {
+    "id": 608,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n- The presence of a straight runway or runways, as this is a common feature in aerial images of airports or runways.\n- The presence of marking lines or mark lines, which are used to guide pilots and provide information about the runway"
+  },
+  "610.tif": {
+    "id": 609,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n- The presence of a river, which is a common feature in the similar captions.\n- The presence of runways, which is also a common feature in the similar captions.\n- The presence of white mark lines on the runways, which is a common"
+  },
+  "611.tif": {
+    "id": 610,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n1. The presence of a river: This is a common feature in the similar captions, and it is likely that the input image also contains a river.\n\n2. The presence of runways: This is another common feature in the similar captions, and it"
+  },
+  "612.tif": {
+    "id": 611,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n1. The presence of runways: The input image is likely to contain runways, and the caption should mention this fact.\n\n2. The presence of marking lines: The input image is likely to contain marking lines, and the caption should mention"
+  },
+  "613.tif": {
+    "id": 612,
+    "reasoning": "The features that should definitely be present in the caption that is to be generated are:\n\n- The presence of two straight runways that are parallel to each other.\n- The presence of some white marking lines on the runways.\n- The absence of any other objects or features in the image, such as buildings or trees, that could distract from"
+  }
+}

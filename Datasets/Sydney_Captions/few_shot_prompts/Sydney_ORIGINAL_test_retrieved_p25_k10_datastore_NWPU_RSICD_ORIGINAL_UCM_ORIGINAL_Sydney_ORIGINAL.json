@@ -1,0 +1,4485 @@
+{
+  "219.tif": {
+    "captions": {
+      "retrieved": [
+        "This is a town with many houses arranged neatly and some crossroads in this area .",
+        "Many houses arranged densely in this area with some roads go through .",
+        "This is a residential area with houses densely arranged and divided into rectangles by some roads .",
+        "A town with many houses arranged densely and some roads go across this area .",
+        "A town with many houses densely arranged and some crossroads in the middle .",
+        "A residential area with houses arranged densely and some crossroads in this area .",
+        "This is a residential area with houses densely arranged with some crossroads in the middle .",
+        "This is a town with many houses densely arranged and some roads go through .",
+        "There are lots of houses densely arranged and divided into rectangles by some roads .",
+        "Many houses are densely arranged and divided into rectangles by some roads ."
+      ],
+      "top_10": [
+        "This is a town with many houses arranged neatly and some crossroads in this area .",
+        "Many houses arranged densely in this area with some roads go through .",
+        "This is a residential area with houses densely arranged and divided into rectangles by some roads .",
+        "A town with many houses arranged densely and some roads go across this area .",
+        "A town with many houses densely arranged and some crossroads in the middle .",
+        "A residential area with houses arranged densely and some crossroads in this area .",
+        "This is a residential area with houses densely arranged with some crossroads in the middle .",
+        "This is a town with many houses densely arranged and some roads go through .",
+        "There are lots of houses densely arranged and divided into rectangles by some roads .",
+        "Many houses are densely arranged and divided into rectangles by some roads ."
+      ],
+      "scores": [
+        0.49814659357070923,
+        0.4926009476184845,
+        0.49253976345062256,
+        0.4906124472618103,
+        0.49003708362579346,
+        0.48902904987335205,
+        0.48531052470207214,
+        0.4852375388145447,
+        0.48426201939582825,
+        0.48413169384002686
+      ],
+      "gt": "There are many hosues with red and orange roofs densely arranged while a grassland in the upper right corner ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_106.tif",
+        "Sydney_ORIGINAL_115.tif",
+        "Sydney_ORIGINAL_190.tif",
+        "Sydney_ORIGINAL_107.tif",
+        "Sydney_ORIGINAL_74.tif",
+        "Sydney_ORIGINAL_108.tif",
+        "Sydney_ORIGINAL_126.tif",
+        "Sydney_ORIGINAL_116.tif",
+        "Sydney_ORIGINAL_132.tif",
+        "Sydney_ORIGINAL_73.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_106.tif",
+        "Sydney_ORIGINAL_115.tif",
+        "Sydney_ORIGINAL_190.tif",
+        "Sydney_ORIGINAL_107.tif",
+        "Sydney_ORIGINAL_74.tif",
+        "Sydney_ORIGINAL_108.tif",
+        "Sydney_ORIGINAL_126.tif",
+        "Sydney_ORIGINAL_116.tif",
+        "Sydney_ORIGINAL_132.tif",
+        "Sydney_ORIGINAL_73.tif"
+      ],
+      "scores": [
+        0.9011756181716919,
+        0.8534106016159058,
+        0.8405426144599915,
+        0.8373871445655823,
+        0.8323502540588379,
+        0.8313230872154236,
+        0.8300237059593201,
+        0.8282525539398193,
+        0.8236159086227417,
+        0.8215493559837341
+      ]
+    }
+  },
+  "220.tif": {
+    "captions": {
+      "retrieved": [
+        "A town with many houses densely arranged and some crossroads in the middle .",
+        "This is a residential area with houses densely arranged with some crossroads in the middle .",
+        "A residential area with houses arranged densely and some crossroads in this area .",
+        "A residential area with houses densely arranged and some crossroads in the middle .",
+        "This is a town with many houses arranged neatly and some crossroads in this area .",
+        "There are lots of houses densely arranged in the residential area .",
+        "This is a town with many houses arranged densely while some roads go through .",
+        "A town with many houses are densely arranged and divided by some roads .",
+        "A town with many houses densely arranged and devided by some roads .",
+        "A dense residential area with houses arranged neatly and some crossroads in this area ."
+      ],
+      "top_10": [
+        "A town with many houses densely arranged and some crossroads in the middle .",
+        "This is a residential area with houses densely arranged with some crossroads in the middle .",
+        "A residential area with houses arranged densely and some crossroads in this area .",
+        "A residential area with houses densely arranged and some crossroads in the middle .",
+        "This is a town with many houses arranged neatly and some crossroads in this area .",
+        "There are lots of houses densely arranged in the residential area .",
+        "This is a town with many houses arranged densely while some roads go through .",
+        "A town with many houses are densely arranged and divided by some roads .",
+        "A town with many houses densely arranged and devided by some roads .",
+        "A dense residential area with houses arranged neatly and some crossroads in this area ."
+      ],
+      "scores": [
+        0.5332708954811096,
+        0.5287926197052002,
+        0.5229442119598389,
+        0.5218015909194946,
+        0.5123542547225952,
+        0.5049609541893005,
+        0.5027161836624146,
+        0.5019899010658264,
+        0.5014810562133789,
+        0.5006904602050781
+      ],
+      "gt": "A residential area with many hosues arranged in lines and some roads go through this area ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_74.tif",
+        "Sydney_ORIGINAL_64.tif",
+        "Sydney_ORIGINAL_97.tif",
+        "Sydney_ORIGINAL_65.tif",
+        "Sydney_ORIGINAL_136.tif",
+        "Sydney_ORIGINAL_134.tif",
+        "Sydney_ORIGINAL_110.tif",
+        "Sydney_ORIGINAL_118.tif",
+        "Sydney_ORIGINAL_107.tif",
+        "Sydney_ORIGINAL_66.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_74.tif",
+        "Sydney_ORIGINAL_64.tif",
+        "Sydney_ORIGINAL_97.tif",
+        "Sydney_ORIGINAL_65.tif",
+        "Sydney_ORIGINAL_136.tif",
+        "Sydney_ORIGINAL_134.tif",
+        "Sydney_ORIGINAL_110.tif",
+        "Sydney_ORIGINAL_118.tif",
+        "Sydney_ORIGINAL_107.tif",
+        "Sydney_ORIGINAL_66.tif"
+      ],
+      "scores": [
+        0.8960657715797424,
+        0.8878617286682129,
+        0.8483864068984985,
+        0.8385708928108215,
+        0.8374530076980591,
+        0.833914041519165,
+        0.8326865434646606,
+        0.8289493322372437,
+        0.8143901228904724,
+        0.8141018152236938
+      ]
+    }
+  },
+  "221.tif": {
+    "captions": {
+      "retrieved": [
+        "Many houses arranged densely in this area with some roads go through .",
+        "A dense residential area with many houses densely arrange and some roads go through this area .",
+        "A residential area with lots of houses densely arranged and some roads go through this area .",
+        "A residential area with many houses arranged densely while some roads go across .",
+        "Many houses in the dense residential area with some roads go through this area .",
+        "This is a residential area with many houses and a main street in the middle .",
+        "A residential area with some roads go through .",
+        "Lots of houses are densely arranged and some roads go through this area .",
+        "This is a residential area with many houses densely arranged .",
+        "Lots of houses arranged densely with some roads go through this area ."
+      ],
+      "top_10": [
+        "Many houses arranged densely in this area with some roads go through .",
+        "A dense residential area with many houses densely arrange and some roads go through this area .",
+        "A residential area with lots of houses densely arranged and some roads go through this area .",
+        "A residential area with many houses arranged densely while some roads go across .",
+        "Many houses in the dense residential area with some roads go through this area .",
+        "This is a residential area with many houses and a main street in the middle .",
+        "A residential area with some roads go through .",
+        "Lots of houses are densely arranged and some roads go through this area .",
+        "This is a residential area with many houses densely arranged .",
+        "Lots of houses arranged densely with some roads go through this area ."
+      ],
+      "scores": [
+        0.5848764181137085,
+        0.581661581993103,
+        0.5714222192764282,
+        0.5706591010093689,
+        0.5677835941314697,
+        0.5631290674209595,
+        0.5609427690505981,
+        0.5571892261505127,
+        0.5570399165153503,
+        0.5551787614822388
+      ],
+      "gt": "Lots of houses with red and orange roofs arranged densely while a wide highway beside ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_12.tif",
+        "Sydney_ORIGINAL_123.tif",
+        "Sydney_ORIGINAL_162.tif",
+        "Sydney_ORIGINAL_135.tif",
+        "Sydney_ORIGINAL_34.tif",
+        "Sydney_ORIGINAL_164.tif",
+        "Sydney_ORIGINAL_143.tif",
+        "Sydney_ORIGINAL_175.tif",
+        "Sydney_ORIGINAL_178.tif",
+        "Sydney_ORIGINAL_182.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_12.tif",
+        "Sydney_ORIGINAL_123.tif",
+        "Sydney_ORIGINAL_162.tif",
+        "Sydney_ORIGINAL_135.tif",
+        "Sydney_ORIGINAL_34.tif",
+        "Sydney_ORIGINAL_164.tif",
+        "Sydney_ORIGINAL_143.tif",
+        "Sydney_ORIGINAL_175.tif",
+        "Sydney_ORIGINAL_178.tif",
+        "Sydney_ORIGINAL_182.tif"
+      ],
+      "scores": [
+        0.8274025321006775,
+        0.8105012774467468,
+        0.8058361411094666,
+        0.8044230937957764,
+        0.7984076738357544,
+        0.7968242168426514,
+        0.7952798008918762,
+        0.7951278686523438,
+        0.7945436835289001,
+        0.793876051902771
+      ]
+    }
+  },
+  "222.tif": {
+    "captions": {
+      "retrieved": [
+        "A town with many houses are densely arranged and divided by some roads .",
+        "This is a town with many houses arranged densely while some roads go through .",
+        "A town with many houses densely arranged and devided by some roads .",
+        "Houses with different colours of roofs are divided into rectangles by some roads .",
+        "There are lots of houses with different colours of roofs arranged densely .",
+        "Lots of houses with different colours of roofs arranged densely .",
+        "This is a town with many houses densely arranged and some roads go through .",
+        "A town with many houses arranged densely and separated by some roads .",
+        "This is a town with many houses arranged neatly and some crossroads in this area .",
+        "This is a residential area with houses are divided into rectangles by some roadse ."
+      ],
+      "top_10": [
+        "A town with many houses are densely arranged and divided by some roads .",
+        "This is a town with many houses arranged densely while some roads go through .",
+        "A town with many houses densely arranged and devided by some roads .",
+        "Houses with different colours of roofs are divided into rectangles by some roads .",
+        "There are lots of houses with different colours of roofs arranged densely .",
+        "Lots of houses with different colours of roofs arranged densely .",
+        "This is a town with many houses densely arranged and some roads go through .",
+        "A town with many houses arranged densely and separated by some roads .",
+        "This is a town with many houses arranged neatly and some crossroads in this area .",
+        "This is a residential area with houses are divided into rectangles by some roadse ."
+      ],
+      "scores": [
+        0.5266565084457397,
+        0.5235397815704346,
+        0.5174949169158936,
+        0.5171836018562317,
+        0.516438364982605,
+        0.515554666519165,
+        0.5154657959938049,
+        0.5130311250686646,
+        0.5119603276252747,
+        0.5102418661117554
+      ],
+      "gt": "A residential area with many hosues arranged densely and some roads go through this area ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_101.tif",
+        "Sydney_ORIGINAL_88.tif",
+        "Sydney_ORIGINAL_97.tif",
+        "Sydney_ORIGINAL_107.tif",
+        "Sydney_ORIGINAL_115.tif",
+        "Sydney_ORIGINAL_74.tif",
+        "Sydney_ORIGINAL_66.tif",
+        "Sydney_ORIGINAL_116.tif",
+        "Sydney_ORIGINAL_163.tif",
+        "Sydney_ORIGINAL_89.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_101.tif",
+        "Sydney_ORIGINAL_88.tif",
+        "Sydney_ORIGINAL_97.tif",
+        "Sydney_ORIGINAL_107.tif",
+        "Sydney_ORIGINAL_115.tif",
+        "Sydney_ORIGINAL_74.tif",
+        "Sydney_ORIGINAL_66.tif",
+        "Sydney_ORIGINAL_116.tif",
+        "Sydney_ORIGINAL_163.tif",
+        "Sydney_ORIGINAL_89.tif"
+      ],
+      "scores": [
+        0.8624764084815979,
+        0.8533685803413391,
+        0.8522723317146301,
+        0.8226950168609619,
+        0.8184065818786621,
+        0.8143080472946167,
+        0.8132619261741638,
+        0.8046244382858276,
+        0.8033932447433472,
+        0.8025781512260437
+      ]
+    }
+  },
+  "223.tif": {
+    "captions": {
+      "retrieved": [
+        "A residential area with houses densely arranged and devided by some roads .",
+        "This is a residential area with houses arranged neatly .",
+        "This is a residential area with houses arranged neatly and devided by some roads .",
+        "A town with many houses densely arranged and devided by some roads .",
+        "A residential area with houses arranged densely .",
+        "A residential area with houses neatly arranged .",
+        "A residential area with houses arranged neatly .",
+        "A residential area with houses arranged densely and divided by some roads .",
+        "A residential area with houses densely arranged .",
+        "A town with many houses arranged densely and separated by some roads ."
+      ],
+      "top_10": [
+        "A residential area with houses densely arranged and devided by some roads .",
+        "This is a residential area with houses arranged neatly .",
+        "This is a residential area with houses arranged neatly and devided by some roads .",
+        "A town with many houses densely arranged and devided by some roads .",
+        "A residential area with houses arranged densely .",
+        "A residential area with houses neatly arranged .",
+        "A residential area with houses arranged neatly .",
+        "A residential area with houses arranged densely and divided by some roads .",
+        "A residential area with houses densely arranged .",
+        "A town with many houses arranged densely and separated by some roads ."
+      ],
+      "scores": [
+        0.580967366695404,
+        0.5795572996139526,
+        0.5780344009399414,
+        0.5775651931762695,
+        0.5768505334854126,
+        0.5766435861587524,
+        0.5766152739524841,
+        0.5752658843994141,
+        0.5745113492012024,
+        0.5740606188774109
+      ],
+      "gt": "Many houses with red and orange roofs arranged densely in the residential area ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_136.tif",
+        "Sydney_ORIGINAL_88.tif",
+        "Sydney_ORIGINAL_74.tif",
+        "Sydney_ORIGINAL_54.tif",
+        "Sydney_ORIGINAL_44.tif",
+        "Sydney_ORIGINAL_97.tif",
+        "Sydney_ORIGINAL_46.tif",
+        "Sydney_ORIGINAL_57.tif",
+        "Sydney_ORIGINAL_87.tif",
+        "Sydney_ORIGINAL_123.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_136.tif",
+        "Sydney_ORIGINAL_88.tif",
+        "Sydney_ORIGINAL_74.tif",
+        "Sydney_ORIGINAL_54.tif",
+        "Sydney_ORIGINAL_44.tif",
+        "Sydney_ORIGINAL_97.tif",
+        "Sydney_ORIGINAL_46.tif",
+        "Sydney_ORIGINAL_57.tif",
+        "Sydney_ORIGINAL_87.tif",
+        "Sydney_ORIGINAL_123.tif"
+      ],
+      "scores": [
+        0.883570671081543,
+        0.8827850222587585,
+        0.8821055889129639,
+        0.87748122215271,
+        0.8729934692382812,
+        0.8700536489486694,
+        0.8692489266395569,
+        0.86705082654953,
+        0.8634289503097534,
+        0.854743242263794
+      ]
+    }
+  },
+  "224.tif": {
+    "captions": {
+      "retrieved": [
+        "A town with many houses arranged in lines while some cars on the roads .",
+        "A residential area with houses arranged very neatly while many plants on the roadside .",
+        "A residential area with houses arranged in lines while many plants on the roadside .",
+        "A residential area with houses arranged in lines while some roads go through this area .",
+        "A town with many houses arranged in lines some while roads go through this area .",
+        "A town with many houses arranged in lines while some roads go through this area .",
+        "A town with many houses arranged in lines while some roads go across this area .",
+        "A residential area with houses arranged in lines with some roads beside .",
+        "Many houses arranged in lines while many plants on the roadside .",
+        "A town with many houses arranged in lines and some roads go through this area ."
+      ],
+      "top_10": [
+        "A town with many houses arranged in lines while some cars on the roads .",
+        "A residential area with houses arranged very neatly while many plants on the roadside .",
+        "A residential area with houses arranged in lines while many plants on the roadside .",
+        "A residential area with houses arranged in lines while some roads go through this area .",
+        "A town with many houses arranged in lines some while roads go through this area .",
+        "A town with many houses arranged in lines while some roads go through this area .",
+        "A town with many houses arranged in lines while some roads go across this area .",
+        "A residential area with houses arranged in lines with some roads beside .",
+        "Many houses arranged in lines while many plants on the roadside .",
+        "A town with many houses arranged in lines and some roads go through this area ."
+      ],
+      "scores": [
+        0.616645336151123,
+        0.601919949054718,
+        0.5941402912139893,
+        0.5859231352806091,
+        0.5842523574829102,
+        0.5833920240402222,
+        0.5818541049957275,
+        0.5801053047180176,
+        0.5761844515800476,
+        0.5740625858306885
+      ],
+      "gt": "This is a residential area with lots of houses arranged in lines ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_53.tif",
+        "Sydney_ORIGINAL_98.tif",
+        "Sydney_ORIGINAL_131.tif",
+        "Sydney_ORIGINAL_52.tif",
+        "Sydney_ORIGINAL_99.tif",
+        "Sydney_ORIGINAL_130.tif",
+        "Sydney_ORIGINAL_140.tif",
+        "Sydney_ORIGINAL_95.tif",
+        "Sydney_ORIGINAL_100.tif",
+        "Sydney_ORIGINAL_85.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_53.tif",
+        "Sydney_ORIGINAL_98.tif",
+        "Sydney_ORIGINAL_131.tif",
+        "Sydney_ORIGINAL_52.tif",
+        "Sydney_ORIGINAL_99.tif",
+        "Sydney_ORIGINAL_130.tif",
+        "Sydney_ORIGINAL_140.tif",
+        "Sydney_ORIGINAL_95.tif",
+        "Sydney_ORIGINAL_100.tif",
+        "Sydney_ORIGINAL_85.tif"
+      ],
+      "scores": [
+        0.8041764497756958,
+        0.8003795146942139,
+        0.7937315702438354,
+        0.7872820496559143,
+        0.7840103507041931,
+        0.7815790772438049,
+        0.7766575813293457,
+        0.764070987701416,
+        0.7627759575843811,
+        0.760557234287262
+      ]
+    }
+  },
+  "225.tif": {
+    "captions": {
+      "retrieved": [
+        "This is a residential area with houses densely arranged .",
+        "A residential area with houses densely arranged .",
+        "A residential area with houses arranged densely .",
+        "A dense residential area with houses arranged neatly with some T-junctions in this area .",
+        "Lots of houses with red and orange roofs arranged very neatly .",
+        "A town with many houses arranged densely while some cars on the roads .",
+        "This is a residential area with houses arranged neatly .",
+        "Lots of houses with red and orange roofs are densely arranged .",
+        "This is a residential area with houses arranged densely while many plants on the roadside .",
+        "A residential area with houses arranged densely and many cars in the parking lot ."
+      ],
+      "top_10": [
+        "This is a residential area with houses densely arranged .",
+        "A residential area with houses densely arranged .",
+        "A residential area with houses arranged densely .",
+        "A dense residential area with houses arranged neatly with some T-junctions in this area .",
+        "Lots of houses with red and orange roofs arranged very neatly .",
+        "A town with many houses arranged densely while some cars on the roads .",
+        "This is a residential area with houses arranged neatly .",
+        "Lots of houses with red and orange roofs are densely arranged .",
+        "This is a residential area with houses arranged densely while many plants on the roadside .",
+        "A residential area with houses arranged densely and many cars in the parking lot ."
+      ],
+      "scores": [
+        0.519649863243103,
+        0.5127303600311279,
+        0.5122549533843994,
+        0.49501851201057434,
+        0.49005448818206787,
+        0.48886793851852417,
+        0.48799020051956177,
+        0.487682044506073,
+        0.48062586784362793,
+        0.48003050684928894
+      ],
+      "gt": "This is a residential area with lots of houses arranged in lines ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_135.tif",
+        "Sydney_ORIGINAL_48.tif",
+        "Sydney_ORIGINAL_44.tif",
+        "Sydney_ORIGINAL_61.tif",
+        "Sydney_ORIGINAL_62.tif",
+        "Sydney_ORIGINAL_11.tif",
+        "Sydney_ORIGINAL_146.tif",
+        "Sydney_ORIGINAL_25.tif",
+        "Sydney_ORIGINAL_34.tif",
+        "Sydney_ORIGINAL_65.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_135.tif",
+        "Sydney_ORIGINAL_48.tif",
+        "Sydney_ORIGINAL_44.tif",
+        "Sydney_ORIGINAL_61.tif",
+        "Sydney_ORIGINAL_62.tif",
+        "Sydney_ORIGINAL_11.tif",
+        "Sydney_ORIGINAL_146.tif",
+        "Sydney_ORIGINAL_25.tif",
+        "Sydney_ORIGINAL_34.tif",
+        "Sydney_ORIGINAL_65.tif"
+      ],
+      "scores": [
+        0.7521686553955078,
+        0.7136287093162537,
+        0.7084313631057739,
+        0.7070530652999878,
+        0.7037485837936401,
+        0.6857454776763916,
+        0.6831546425819397,
+        0.6788136959075928,
+        0.6787655353546143,
+        0.6755073070526123
+      ]
+    }
+  },
+  "226.tif": {
+    "captions": {
+      "retrieved": [
+        "Many houses arranged neatly and divided by some roads .",
+        "There are lots of houses densely arranged in the residential area .",
+        "There are many houses arranged neatly and divided by some roads .",
+        "A residential area with many houses arranged neatly and separated by some roads .",
+        "Lots of houses arranged neatly in the residential area and separated by some roads .",
+        "This is a residential area with many houses arranged neatly and divided by some roads .",
+        "A residential area with many houses arranged neatly and devided by some roads .",
+        "A residential area with many houses arranged neatly and divided by some roads .",
+        "Many houses arranged densely in the residential area .",
+        "A residential area with many houses densely arranged and separated by some roads ."
+      ],
+      "top_10": [
+        "Many houses arranged neatly and divided by some roads .",
+        "There are lots of houses densely arranged in the residential area .",
+        "There are many houses arranged neatly and divided by some roads .",
+        "A residential area with many houses arranged neatly and separated by some roads .",
+        "Lots of houses arranged neatly in the residential area and separated by some roads .",
+        "This is a residential area with many houses arranged neatly and divided by some roads .",
+        "A residential area with many houses arranged neatly and devided by some roads .",
+        "A residential area with many houses arranged neatly and divided by some roads .",
+        "Many houses arranged densely in the residential area .",
+        "A residential area with many houses densely arranged and separated by some roads ."
+      ],
+      "scores": [
+        0.533238410949707,
+        0.5313748121261597,
+        0.524441659450531,
+        0.5237792730331421,
+        0.5225189924240112,
+        0.5206241011619568,
+        0.5198761820793152,
+        0.5193192362785339,
+        0.5188205242156982,
+        0.5158728957176208
+      ],
+      "gt": "A residential area with many houses arranged in lines and some roads go across this area ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_80.tif",
+        "Sydney_ORIGINAL_77.tif",
+        "Sydney_ORIGINAL_174.tif",
+        "Sydney_ORIGINAL_83.tif",
+        "Sydney_ORIGINAL_181.tif",
+        "Sydney_ORIGINAL_82.tif",
+        "Sydney_ORIGINAL_113.tif",
+        "Sydney_ORIGINAL_97.tif",
+        "Sydney_ORIGINAL_76.tif",
+        "Sydney_ORIGINAL_169.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_80.tif",
+        "Sydney_ORIGINAL_77.tif",
+        "Sydney_ORIGINAL_174.tif",
+        "Sydney_ORIGINAL_83.tif",
+        "Sydney_ORIGINAL_181.tif",
+        "Sydney_ORIGINAL_82.tif",
+        "Sydney_ORIGINAL_113.tif",
+        "Sydney_ORIGINAL_97.tif",
+        "Sydney_ORIGINAL_76.tif",
+        "Sydney_ORIGINAL_169.tif"
+      ],
+      "scores": [
+        0.9121296405792236,
+        0.8808994889259338,
+        0.8615856170654297,
+        0.8479036688804626,
+        0.8242886066436768,
+        0.806246280670166,
+        0.8015091419219971,
+        0.8010735511779785,
+        0.7940673828125,
+        0.7927030920982361
+      ]
+    }
+  },
+  "227.tif": {
+    "captions": {
+      "retrieved": [
+        "A residential area with many houses arranged neatly and some roads go through this area .",
+        "Many house arranged neatly in the residential area while some roads go across this area .",
+        "A residential area with lots of houses densely arranged and some roads go through this area .",
+        "Many houses arranged neatly while many plants on the roadside .",
+        "Lots of houses arranged densely in the residential area and a piece of lawn in the lower right corner .",
+        "A residential area with some houses densely arranged and some roads go across this area .",
+        "Many houses arranged neatly in the residential area and some roads go through this area .",
+        "A residential area with houses densely arranged and some roads go through this area .",
+        "Many houses arranged neatly with a piece of lawn beside .",
+        "Lots of houses arranged neatly while some roads go across this area ."
+      ],
+      "top_10": [
+        "A residential area with many houses arranged neatly and some roads go through this area .",
+        "Many house arranged neatly in the residential area while some roads go across this area .",
+        "A residential area with lots of houses densely arranged and some roads go through this area .",
+        "Many houses arranged neatly while many plants on the roadside .",
+        "Lots of houses arranged densely in the residential area and a piece of lawn in the lower right corner .",
+        "A residential area with some houses densely arranged and some roads go across this area .",
+        "Many houses arranged neatly in the residential area and some roads go through this area .",
+        "A residential area with houses densely arranged and some roads go through this area .",
+        "Many houses arranged neatly with a piece of lawn beside .",
+        "Lots of houses arranged neatly while some roads go across this area ."
+      ],
+      "scores": [
+        0.5475654602050781,
+        0.5468748211860657,
+        0.5458006262779236,
+        0.5456967353820801,
+        0.54212486743927,
+        0.5420000553131104,
+        0.539664626121521,
+        0.5379561185836792,
+        0.5374953150749207,
+        0.5345540046691895
+      ],
+      "gt": "A dense residential area with lots of houses arranged in lines while some roads go across ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_143.tif",
+        "Sydney_ORIGINAL_123.tif",
+        "Sydney_ORIGINAL_174.tif",
+        "Sydney_ORIGINAL_169.tif",
+        "Sydney_ORIGINAL_181.tif",
+        "Sydney_ORIGINAL_170.tif",
+        "Sydney_ORIGINAL_83.tif",
+        "Sydney_ORIGINAL_173.tif",
+        "Sydney_ORIGINAL_80.tif",
+        "Sydney_ORIGINAL_145.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_143.tif",
+        "Sydney_ORIGINAL_123.tif",
+        "Sydney_ORIGINAL_174.tif",
+        "Sydney_ORIGINAL_169.tif",
+        "Sydney_ORIGINAL_181.tif",
+        "Sydney_ORIGINAL_170.tif",
+        "Sydney_ORIGINAL_83.tif",
+        "Sydney_ORIGINAL_173.tif",
+        "Sydney_ORIGINAL_80.tif",
+        "Sydney_ORIGINAL_145.tif"
+      ],
+      "scores": [
+        0.8551576137542725,
+        0.8515093326568604,
+        0.8497796654701233,
+        0.8426267504692078,
+        0.841392993927002,
+        0.8401226997375488,
+        0.837141752243042,
+        0.8369988203048706,
+        0.836302638053894,
+        0.8230853080749512
+      ]
+    }
+  },
+  "228.tif": {
+    "captions": {
+      "retrieved": [
+        "There are lots of houses with different colours of roofs arranged densely .",
+        "This is a residential area with houses arranged neatly and some roads go through .",
+        "Lots of houses with different colors of roofs arranged densely .",
+        "A town with many houses arranged neatly and divided by some roads .",
+        "Lots of houses with different colors of roofs are densely arranged .",
+        "A residential area with houses arranged neatly and divided by some roads .",
+        "Lots of houses with different colors of roofs arrange densely .",
+        "Lots of houses with different colours of roofs arranged densely .",
+        "This is a residential area with houses arranged neatly and devided by some roads .",
+        "A town with many houses densely arranged and devided by some roads ."
+      ],
+      "top_10": [
+        "There are lots of houses with different colours of roofs arranged densely .",
+        "This is a residential area with houses arranged neatly and some roads go through .",
+        "Lots of houses with different colors of roofs arranged densely .",
+        "A town with many houses arranged neatly and divided by some roads .",
+        "Lots of houses with different colors of roofs are densely arranged .",
+        "A residential area with houses arranged neatly and divided by some roads .",
+        "Lots of houses with different colors of roofs arrange densely .",
+        "Lots of houses with different colours of roofs arranged densely .",
+        "This is a residential area with houses arranged neatly and devided by some roads .",
+        "A town with many houses densely arranged and devided by some roads ."
+      ],
+      "scores": [
+        0.5518816709518433,
+        0.5497113466262817,
+        0.5487465262413025,
+        0.5474944114685059,
+        0.545832633972168,
+        0.5457614064216614,
+        0.5456239581108093,
+        0.5449761152267456,
+        0.5431210994720459,
+        0.5420603156089783
+      ],
+      "gt": "Lots of houses arranged neatly in the residential area and divided into rectangles by some roads ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_74.tif",
+        "Sydney_ORIGINAL_81.tif",
+        "Sydney_ORIGINAL_97.tif",
+        "Sydney_ORIGINAL_88.tif",
+        "Sydney_ORIGINAL_83.tif",
+        "Sydney_ORIGINAL_29.tif",
+        "Sydney_ORIGINAL_62.tif",
+        "Sydney_ORIGINAL_14.tif",
+        "Sydney_ORIGINAL_101.tif",
+        "Sydney_ORIGINAL_46.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_74.tif",
+        "Sydney_ORIGINAL_81.tif",
+        "Sydney_ORIGINAL_97.tif",
+        "Sydney_ORIGINAL_88.tif",
+        "Sydney_ORIGINAL_83.tif",
+        "Sydney_ORIGINAL_29.tif",
+        "Sydney_ORIGINAL_62.tif",
+        "Sydney_ORIGINAL_14.tif",
+        "Sydney_ORIGINAL_101.tif",
+        "Sydney_ORIGINAL_46.tif"
+      ],
+      "scores": [
+        0.8819369673728943,
+        0.8582296371459961,
+        0.8581005930900574,
+        0.856468677520752,
+        0.8518189191818237,
+        0.8443175554275513,
+        0.8411194682121277,
+        0.8402087688446045,
+        0.8333362936973572,
+        0.8302964568138123
+      ]
+    }
+  },
+  "229.tif": {
+    "captions": {
+      "retrieved": [
+        "This is a residential area with houses densely arranged .",
+        "This is a residential area with houses arranged neatly .",
+        "This is a residential area with houses desnsely arranged .",
+        "A town with many houses are densely arranged and divided by some roads .",
+        "This is a residential area with houses arranged neatly and devided by some roads .",
+        "A residential area with houses densely arranged .",
+        "A residential area with houses arranged densely .",
+        "A town with many houses densely arranged with some raods go through this area .",
+        "A town with many houses arranged densely and separated by some roads .",
+        "A town with many houses densely arranged and devided by some roads ."
+      ],
+      "top_10": [
+        "This is a residential area with houses densely arranged .",
+        "This is a residential area with houses arranged neatly .",
+        "This is a residential area with houses desnsely arranged .",
+        "A town with many houses are densely arranged and divided by some roads .",
+        "This is a residential area with houses arranged neatly and devided by some roads .",
+        "A residential area with houses densely arranged .",
+        "A residential area with houses arranged densely .",
+        "A town with many houses densely arranged with some raods go through this area .",
+        "A town with many houses arranged densely and separated by some roads .",
+        "A town with many houses densely arranged and devided by some roads ."
+      ],
+      "scores": [
+        0.5735141634941101,
+        0.5685850381851196,
+        0.5587632656097412,
+        0.5525549650192261,
+        0.552395761013031,
+        0.5520427227020264,
+        0.5518560409545898,
+        0.5518136024475098,
+        0.5502376556396484,
+        0.5496529340744019
+      ],
+      "gt": "There are lots of houses arranged densely and divided into rectangles by some roads ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_48.tif",
+        "Sydney_ORIGINAL_57.tif",
+        "Sydney_ORIGINAL_61.tif",
+        "Sydney_ORIGINAL_65.tif",
+        "Sydney_ORIGINAL_146.tif",
+        "Sydney_ORIGINAL_74.tif",
+        "Sydney_ORIGINAL_62.tif",
+        "Sydney_ORIGINAL_34.tif",
+        "Sydney_ORIGINAL_56.tif",
+        "Sydney_ORIGINAL_110.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_48.tif",
+        "Sydney_ORIGINAL_57.tif",
+        "Sydney_ORIGINAL_61.tif",
+        "Sydney_ORIGINAL_65.tif",
+        "Sydney_ORIGINAL_146.tif",
+        "Sydney_ORIGINAL_74.tif",
+        "Sydney_ORIGINAL_62.tif",
+        "Sydney_ORIGINAL_34.tif",
+        "Sydney_ORIGINAL_56.tif",
+        "Sydney_ORIGINAL_110.tif"
+      ],
+      "scores": [
+        0.8594927787780762,
+        0.8444290161132812,
+        0.8424426317214966,
+        0.8406206369400024,
+        0.8386167287826538,
+        0.8312216401100159,
+        0.8187812566757202,
+        0.8134466409683228,
+        0.8092517852783203,
+        0.801488995552063
+      ]
+    }
+  },
+  "230.tif": {
+    "captions": {
+      "retrieved": [
+        "Many houses arranged neatly and a warehouse district are separated by a road .",
+        "Lots of houses with different colors of roofs arranged densely .",
+        "Lots of houses with different colors of roofs arrange densely .",
+        "Lots of houses with different colours of roofs are densely arranged while some roads fo through this area .",
+        "Lots of houses with different colors of roofs are densely arranged .",
+        "Many houses with different colours of roofs are densely arranged while some roads go across this area .",
+        "A residential area and a warehouse district are separated by a road .",
+        "Many houses densely arranged while a wide highway passed by .",
+        "Lots of houses with different colours of roofs arranged densely .",
+        "There are many houses densely arranged and a wide highway beside ."
+      ],
+      "top_10": [
+        "Many houses arranged neatly and a warehouse district are separated by a road .",
+        "Lots of houses with different colors of roofs arranged densely .",
+        "Lots of houses with different colors of roofs arrange densely .",
+        "Lots of houses with different colours of roofs are densely arranged while some roads fo through this area .",
+        "Lots of houses with different colors of roofs are densely arranged .",
+        "Many houses with different colours of roofs are densely arranged while some roads go across this area .",
+        "A residential area and a warehouse district are separated by a road .",
+        "Many houses densely arranged while a wide highway passed by .",
+        "Lots of houses with different colours of roofs arranged densely .",
+        "There are many houses densely arranged and a wide highway beside ."
+      ],
+      "scores": [
+        0.4895336627960205,
+        0.4849925935268402,
+        0.48442304134368896,
+        0.4841691851615906,
+        0.48328572511672974,
+        0.48199301958084106,
+        0.4784477651119232,
+        0.4774008095264435,
+        0.4772191345691681,
+        0.4734305143356323
+      ],
+      "gt": "Many houses arranged neatly and divided into rectangles by some roads ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_24.tif",
+        "Sydney_ORIGINAL_21.tif",
+        "Sydney_ORIGINAL_72.tif",
+        "Sydney_ORIGINAL_63.tif",
+        "Sydney_ORIGINAL_101.tif",
+        "Sydney_ORIGINAL_135.tif",
+        "Sydney_ORIGINAL_190.tif",
+        "Sydney_ORIGINAL_23.tif",
+        "Sydney_ORIGINAL_88.tif",
+        "Sydney_ORIGINAL_39.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_24.tif",
+        "Sydney_ORIGINAL_21.tif",
+        "Sydney_ORIGINAL_72.tif",
+        "Sydney_ORIGINAL_63.tif",
+        "Sydney_ORIGINAL_101.tif",
+        "Sydney_ORIGINAL_135.tif",
+        "Sydney_ORIGINAL_190.tif",
+        "Sydney_ORIGINAL_23.tif",
+        "Sydney_ORIGINAL_88.tif",
+        "Sydney_ORIGINAL_39.tif"
+      ],
+      "scores": [
+        0.6624594926834106,
+        0.6399174928665161,
+        0.628284215927124,
+        0.618600606918335,
+        0.6173712015151978,
+        0.6169955730438232,
+        0.613348126411438,
+        0.6043663620948792,
+        0.6022593975067139,
+        0.5983231663703918
+      ]
+    }
+  },
+  "231.tif": {
+    "captions": {
+      "retrieved": [
+        "Lots of houses arranged densely in the residential area and a piece of lawn in the lower right corner .",
+        "Many houses arranged densely with a piece of lawn beside .",
+        "Many houses are densely arranged while a piece of lawn beside .",
+        "A residential area with many houses densely arranged and a piece of lawn beside .",
+        "A residential area with many houses densely arranged and a grassland in the lower right corner .",
+        "Many houses arranged densely with a piece of lawn in the lower right corner .",
+        "A dense residential area with lots of houses arranged densely and a piece of lawn beside .",
+        "This is a residential area with many houses densely arranged and a piece of lawn beside .",
+        "Many houses arranged neatly with a piece of lawn beside .",
+        "Lots of houses arranged neatly and a piece of lawn in the lower left corner ."
+      ],
+      "top_10": [
+        "Lots of houses arranged densely in the residential area and a piece of lawn in the lower right corner .",
+        "Many houses arranged densely with a piece of lawn beside .",
+        "Many houses are densely arranged while a piece of lawn beside .",
+        "A residential area with many houses densely arranged and a piece of lawn beside .",
+        "A residential area with many houses densely arranged and a grassland in the lower right corner .",
+        "Many houses arranged densely with a piece of lawn in the lower right corner .",
+        "A dense residential area with lots of houses arranged densely and a piece of lawn beside .",
+        "This is a residential area with many houses densely arranged and a piece of lawn beside .",
+        "Many houses arranged neatly with a piece of lawn beside .",
+        "Lots of houses arranged neatly and a piece of lawn in the lower left corner ."
+      ],
+      "scores": [
+        0.6435970067977905,
+        0.6412681341171265,
+        0.6346659064292908,
+        0.6285505294799805,
+        0.6258053779602051,
+        0.6196714043617249,
+        0.616965115070343,
+        0.6131729483604431,
+        0.6077435612678528,
+        0.6002144813537598
+      ],
+      "gt": "A dense residential area with many houses arranged neatly ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_145.tif",
+        "Sydney_ORIGINAL_170.tif",
+        "Sydney_ORIGINAL_153.tif",
+        "Sydney_ORIGINAL_155.tif",
+        "Sydney_ORIGINAL_147.tif",
+        "Sydney_ORIGINAL_169.tif",
+        "Sydney_ORIGINAL_144.tif",
+        "Sydney_ORIGINAL_171.tif",
+        "Sydney_ORIGINAL_143.tif",
+        "Sydney_ORIGINAL_41.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_145.tif",
+        "Sydney_ORIGINAL_170.tif",
+        "Sydney_ORIGINAL_153.tif",
+        "Sydney_ORIGINAL_155.tif",
+        "Sydney_ORIGINAL_147.tif",
+        "Sydney_ORIGINAL_169.tif",
+        "Sydney_ORIGINAL_144.tif",
+        "Sydney_ORIGINAL_171.tif",
+        "Sydney_ORIGINAL_143.tif",
+        "Sydney_ORIGINAL_41.tif"
+      ],
+      "scores": [
+        0.8889694213867188,
+        0.8773507475852966,
+        0.8713352680206299,
+        0.8622298240661621,
+        0.8251477479934692,
+        0.8245259523391724,
+        0.8033211827278137,
+        0.8006433248519897,
+        0.7911725044250488,
+        0.7713114023208618
+      ]
+    }
+  },
+  "232.tif": {
+    "captions": {
+      "retrieved": [
+        "A residential area with many houses arranged neatly and divided into ractangles by some roads .",
+        "This is a residential area with many houses arranged neatly and divided by some roads .",
+        "This is a residential area with houses are divided into rectangles by some roadse .",
+        "This is a residential area with houses densely arranged and divided into rectangles by some roads .",
+        "A residential area with many houses arranged neatly and divided by some roads .",
+        "This is a residential area with many houses divided into rectangles by some roads .",
+        "Houses with different colours of roofs are divided into rectangles by some roads .",
+        "Many houses arranged neatly and divided by into rectangles by some roads .",
+        "Many houses arranged neatly and divided into rectangles by some roads .",
+        "A residential area with houses houses are divided into rectangles by some roads ."
+      ],
+      "top_10": [
+        "A residential area with many houses arranged neatly and divided into ractangles by some roads .",
+        "This is a residential area with many houses arranged neatly and divided by some roads .",
+        "This is a residential area with houses are divided into rectangles by some roadse .",
+        "This is a residential area with houses densely arranged and divided into rectangles by some roads .",
+        "A residential area with many houses arranged neatly and divided by some roads .",
+        "This is a residential area with many houses divided into rectangles by some roads .",
+        "Houses with different colours of roofs are divided into rectangles by some roads .",
+        "Many houses arranged neatly and divided by into rectangles by some roads .",
+        "Many houses arranged neatly and divided into rectangles by some roads .",
+        "A residential area with houses houses are divided into rectangles by some roads ."
+      ],
+      "scores": [
+        0.5512343645095825,
+        0.5503590106964111,
+        0.5488806962966919,
+        0.5403072237968445,
+        0.5383490324020386,
+        0.5333070158958435,
+        0.533251166343689,
+        0.5329726338386536,
+        0.5327759385108948,
+        0.5311633348464966
+      ],
+      "gt": "A residential area with many houses arranged in lines ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_163.tif",
+        "Sydney_ORIGINAL_174.tif",
+        "Sydney_ORIGINAL_119.tif",
+        "Sydney_ORIGINAL_184.tif",
+        "Sydney_ORIGINAL_83.tif",
+        "Sydney_ORIGINAL_105.tif",
+        "Sydney_ORIGINAL_134.tif",
+        "Sydney_ORIGINAL_81.tif",
+        "Sydney_ORIGINAL_114.tif",
+        "Sydney_ORIGINAL_181.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_163.tif",
+        "Sydney_ORIGINAL_174.tif",
+        "Sydney_ORIGINAL_119.tif",
+        "Sydney_ORIGINAL_184.tif",
+        "Sydney_ORIGINAL_83.tif",
+        "Sydney_ORIGINAL_105.tif",
+        "Sydney_ORIGINAL_134.tif",
+        "Sydney_ORIGINAL_81.tif",
+        "Sydney_ORIGINAL_114.tif",
+        "Sydney_ORIGINAL_181.tif"
+      ],
+      "scores": [
+        0.8603874444961548,
+        0.8579387664794922,
+        0.8226551413536072,
+        0.8206409215927124,
+        0.8136230707168579,
+        0.8120155334472656,
+        0.8034048080444336,
+        0.796278715133667,
+        0.7956791520118713,
+        0.791894257068634
+      ]
+    }
+  },
+  "233.tif": {
+    "captions": {
+      "retrieved": [
+        "Some roads go through the residential area with many houses arranged neatly .",
+        "Lots of houses arranged neatly in the residential area .",
+        "Many houses arranged neatly in the residential area .",
+        "A residential area with many houses arranged neatly and divided by some roads .",
+        "Many houses arranged nratly with some roads go through this area .",
+        "Many houses arranged neatly and divided by some roads .",
+        "Lots of houses arranged neatly in the residential area and separated by some roads .",
+        "A residential area with many houses arranged neatly and devided by some roads .",
+        "There are many houses arranged neatly and divided by some roads .",
+        "A residential area with many houses arranged neatly and separated by some roads ."
+      ],
+      "top_10": [
+        "Some roads go through the residential area with many houses arranged neatly .",
+        "Lots of houses arranged neatly in the residential area .",
+        "Many houses arranged neatly in the residential area .",
+        "A residential area with many houses arranged neatly and divided by some roads .",
+        "Many houses arranged nratly with some roads go through this area .",
+        "Many houses arranged neatly and divided by some roads .",
+        "Lots of houses arranged neatly in the residential area and separated by some roads .",
+        "A residential area with many houses arranged neatly and devided by some roads .",
+        "There are many houses arranged neatly and divided by some roads .",
+        "A residential area with many houses arranged neatly and separated by some roads ."
+      ],
+      "scores": [
+        0.5525709390640259,
+        0.550573468208313,
+        0.5476059317588806,
+        0.5416717529296875,
+        0.5402137041091919,
+        0.5360581874847412,
+        0.5360528230667114,
+        0.535259485244751,
+        0.5342272520065308,
+        0.5332874655723572
+      ],
+      "gt": "Many houses arranged densely and divided into rectangles by some roads ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_80.tif",
+        "Sydney_ORIGINAL_157.tif",
+        "Sydney_ORIGINAL_179.tif",
+        "Sydney_ORIGINAL_193.tif",
+        "Sydney_ORIGINAL_133.tif",
+        "Sydney_ORIGINAL_141.tif",
+        "Sydney_ORIGINAL_82.tif",
+        "Sydney_ORIGINAL_132.tif",
+        "Sydney_ORIGINAL_192.tif",
+        "Sydney_ORIGINAL_184.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_80.tif",
+        "Sydney_ORIGINAL_157.tif",
+        "Sydney_ORIGINAL_179.tif",
+        "Sydney_ORIGINAL_193.tif",
+        "Sydney_ORIGINAL_133.tif",
+        "Sydney_ORIGINAL_141.tif",
+        "Sydney_ORIGINAL_82.tif",
+        "Sydney_ORIGINAL_132.tif",
+        "Sydney_ORIGINAL_192.tif",
+        "Sydney_ORIGINAL_184.tif"
+      ],
+      "scores": [
+        0.8498157262802124,
+        0.8471499681472778,
+        0.8336408138275146,
+        0.8322638273239136,
+        0.8168413639068604,
+        0.8134814500808716,
+        0.8025455474853516,
+        0.8008543848991394,
+        0.7973935008049011,
+        0.7918192148208618
+      ]
+    }
+  },
+  "234.tif": {
+    "captions": {
+      "retrieved": [
+        "Some roads go through the residential area with many houses arranged neatly .",
+        "Many houses arranged neatly in the residential area .",
+        "Lots of houses arranged neatly in the residential area .",
+        "This is a residential area with many houses arranged neatly and divided by some roads .",
+        "Many houses arranged neatly in the dense residential area .",
+        "There are lots of houses arranged neatly in the dense residential area .",
+        "Many houses arranged neatly in the residential area and some roads go through this area .",
+        "Lots of houses arranged neatly in the residential area and separated by some roads .",
+        "A residential area with many houses arranged neatly .",
+        "A residential area with lots of houses arranged neatly ."
+      ],
+      "top_10": [
+        "Some roads go through the residential area with many houses arranged neatly .",
+        "Many houses arranged neatly in the residential area .",
+        "Lots of houses arranged neatly in the residential area .",
+        "This is a residential area with many houses arranged neatly and divided by some roads .",
+        "Many houses arranged neatly in the dense residential area .",
+        "There are lots of houses arranged neatly in the dense residential area .",
+        "Many houses arranged neatly in the residential area and some roads go through this area .",
+        "Lots of houses arranged neatly in the residential area and separated by some roads .",
+        "A residential area with many houses arranged neatly .",
+        "A residential area with lots of houses arranged neatly ."
+      ],
+      "scores": [
+        0.5760111212730408,
+        0.5601568222045898,
+        0.5555122494697571,
+        0.5466805696487427,
+        0.5445365309715271,
+        0.5420604944229126,
+        0.5415069460868835,
+        0.5373097658157349,
+        0.5366939306259155,
+        0.533657968044281
+      ],
+      "gt": "This is a residential area with many houses neatly arranged and divided into rectangles by some roads ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_132.tif",
+        "Sydney_ORIGINAL_133.tif",
+        "Sydney_ORIGINAL_184.tif",
+        "Sydney_ORIGINAL_109.tif",
+        "Sydney_ORIGINAL_107.tif",
+        "Sydney_ORIGINAL_179.tif",
+        "Sydney_ORIGINAL_193.tif",
+        "Sydney_ORIGINAL_117.tif",
+        "Sydney_ORIGINAL_114.tif",
+        "Sydney_ORIGINAL_116.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_132.tif",
+        "Sydney_ORIGINAL_133.tif",
+        "Sydney_ORIGINAL_184.tif",
+        "Sydney_ORIGINAL_109.tif",
+        "Sydney_ORIGINAL_107.tif",
+        "Sydney_ORIGINAL_179.tif",
+        "Sydney_ORIGINAL_193.tif",
+        "Sydney_ORIGINAL_117.tif",
+        "Sydney_ORIGINAL_114.tif",
+        "Sydney_ORIGINAL_116.tif"
+      ],
+      "scores": [
+        0.9227432608604431,
+        0.9209564924240112,
+        0.9111834168434143,
+        0.9063334465026855,
+        0.9059434533119202,
+        0.9055851101875305,
+        0.8980722427368164,
+        0.8975402116775513,
+        0.8933203816413879,
+        0.8833348751068115
+      ]
+    }
+  },
+  "235.tif": {
+    "captions": {
+      "retrieved": [
+        "This is a residential area with houses densely arranged and divided into rectangles by some roads .",
+        "There are lots of houses with different colours of roofs arranged densely .",
+        "This is a town with many houses arranged densely while some roads go through .",
+        "A town with many houses arranged densely and some roads go across this area .",
+        "This is a town with many houses densely arranged and some roads go through .",
+        "A town with many houses are densely arranged and divided by some roads .",
+        "Lots of houses with different colours of roofs arranged densely .",
+        "Houses with different colours of roofs are divided into rectangles by some roads .",
+        "A town with many houses densely arranged and devided by some roads .",
+        "A town with many houses arranged densely while some roads go through this area ."
+      ],
+      "top_10": [
+        "This is a residential area with houses densely arranged and divided into rectangles by some roads .",
+        "There are lots of houses with different colours of roofs arranged densely .",
+        "This is a town with many houses arranged densely while some roads go through .",
+        "A town with many houses arranged densely and some roads go across this area .",
+        "This is a town with many houses densely arranged and some roads go through .",
+        "A town with many houses are densely arranged and divided by some roads .",
+        "Lots of houses with different colours of roofs arranged densely .",
+        "Houses with different colours of roofs are divided into rectangles by some roads .",
+        "A town with many houses densely arranged and devided by some roads .",
+        "A town with many houses arranged densely while some roads go through this area ."
+      ],
+      "scores": [
+        0.5791515111923218,
+        0.5780763030052185,
+        0.5748946070671082,
+        0.5721617937088013,
+        0.571750283241272,
+        0.571729302406311,
+        0.5696812272071838,
+        0.5673361420631409,
+        0.5647855997085571,
+        0.5633938312530518
+      ],
+      "gt": "Many houses arranged densely and divided into rectangles by some roads ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_74.tif",
+        "Sydney_ORIGINAL_107.tif",
+        "Sydney_ORIGINAL_116.tif",
+        "Sydney_ORIGINAL_134.tif",
+        "Sydney_ORIGINAL_163.tif",
+        "Sydney_ORIGINAL_115.tif",
+        "Sydney_ORIGINAL_83.tif",
+        "Sydney_ORIGINAL_81.tif",
+        "Sydney_ORIGINAL_117.tif",
+        "Sydney_ORIGINAL_119.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_74.tif",
+        "Sydney_ORIGINAL_107.tif",
+        "Sydney_ORIGINAL_116.tif",
+        "Sydney_ORIGINAL_134.tif",
+        "Sydney_ORIGINAL_163.tif",
+        "Sydney_ORIGINAL_115.tif",
+        "Sydney_ORIGINAL_83.tif",
+        "Sydney_ORIGINAL_81.tif",
+        "Sydney_ORIGINAL_117.tif",
+        "Sydney_ORIGINAL_119.tif"
+      ],
+      "scores": [
+        0.9441185593605042,
+        0.9396958351135254,
+        0.9266625046730042,
+        0.9157059192657471,
+        0.9101229310035706,
+        0.9097654819488525,
+        0.907832682132721,
+        0.9012247920036316,
+        0.9011358618736267,
+        0.8978981375694275
+      ]
+    }
+  },
+  "236.tif": {
+    "captions": {
+      "retrieved": [
+        "A town with many houses arranged in lines while some straight roads go through this area .",
+        "This is a town with many houses arranged in lines and some road go through .",
+        "A town with many houses arranged in lines while some roads go across this area .",
+        "A town with many houses arranged in lines and some roads go through this area .",
+        "A town with many houses arranged in lines while some roads go through this area .",
+        "A town with many houses arranged in lines some while roads go through this area .",
+        "A residential area with houses neatly arranged and some straight roads go through .",
+        "Many houses arranged in lines while roads go through this area .",
+        "Many houses arranged in lines in a residential area .",
+        "A town with many houses arranged densely and divided into rectangles by some roads ."
+      ],
+      "top_10": [
+        "A town with many houses arranged in lines while some straight roads go through this area .",
+        "This is a town with many houses arranged in lines and some road go through .",
+        "A town with many houses arranged in lines while some roads go across this area .",
+        "A town with many houses arranged in lines and some roads go through this area .",
+        "A town with many houses arranged in lines while some roads go through this area .",
+        "A town with many houses arranged in lines some while roads go through this area .",
+        "A residential area with houses neatly arranged and some straight roads go through .",
+        "Many houses arranged in lines while roads go through this area .",
+        "Many houses arranged in lines in a residential area .",
+        "A town with many houses arranged densely and divided into rectangles by some roads ."
+      ],
+      "scores": [
+        0.5784898996353149,
+        0.5737335681915283,
+        0.5627173781394958,
+        0.5620054006576538,
+        0.5597832798957825,
+        0.5597203969955444,
+        0.5573773384094238,
+        0.5483443140983582,
+        0.5461500287055969,
+        0.5458715558052063
+      ],
+      "gt": "A residential area with many houses arranged neatly ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_100.tif",
+        "Sydney_ORIGINAL_99.tif",
+        "Sydney_ORIGINAL_141.tif",
+        "Sydney_ORIGINAL_131.tif",
+        "Sydney_ORIGINAL_98.tif",
+        "Sydney_ORIGINAL_132.tif",
+        "Sydney_ORIGINAL_116.tif",
+        "Sydney_ORIGINAL_110.tif",
+        "Sydney_ORIGINAL_134.tif",
+        "Sydney_ORIGINAL_119.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_100.tif",
+        "Sydney_ORIGINAL_99.tif",
+        "Sydney_ORIGINAL_141.tif",
+        "Sydney_ORIGINAL_131.tif",
+        "Sydney_ORIGINAL_98.tif",
+        "Sydney_ORIGINAL_132.tif",
+        "Sydney_ORIGINAL_116.tif",
+        "Sydney_ORIGINAL_110.tif",
+        "Sydney_ORIGINAL_134.tif",
+        "Sydney_ORIGINAL_119.tif"
+      ],
+      "scores": [
+        0.9010804891586304,
+        0.8843563199043274,
+        0.8768688440322876,
+        0.8695602416992188,
+        0.8694100975990295,
+        0.8649131059646606,
+        0.8594682216644287,
+        0.8519100546836853,
+        0.8440552949905396,
+        0.8406542539596558
+      ]
+    }
+  },
+  "237.tif": {
+    "captions": {
+      "retrieved": [
+        "Many houses arranged neatly and divided by some roads .",
+        "Lots of houses arranged neatly in the residential area and separated by some roads .",
+        "There are many houses arranged neatly and divided by some roads .",
+        "A residential area with many houses arranged neatly and devided by some roads .",
+        "A residential area with many houses arranged neatly and divided by some roads .",
+        "Some roads go through the residential area with many houses arranged neatly .",
+        "A residential area with many houses arranged neatly and separated by some roads .",
+        "This is a residential area with many houses arranged neatly and divided by some roads .",
+        "Many houses arranged neatly in the residential area and some roads go through this area .",
+        "There are many houses arranged neatly and separated by some roads ."
+      ],
+      "top_10": [
+        "Many houses arranged neatly and divided by some roads .",
+        "Lots of houses arranged neatly in the residential area and separated by some roads .",
+        "There are many houses arranged neatly and divided by some roads .",
+        "A residential area with many houses arranged neatly and devided by some roads .",
+        "A residential area with many houses arranged neatly and divided by some roads .",
+        "Some roads go through the residential area with many houses arranged neatly .",
+        "A residential area with many houses arranged neatly and separated by some roads .",
+        "This is a residential area with many houses arranged neatly and divided by some roads .",
+        "Many houses arranged neatly in the residential area and some roads go through this area .",
+        "There are many houses arranged neatly and separated by some roads ."
+      ],
+      "scores": [
+        0.5670645236968994,
+        0.5669347643852234,
+        0.5650869011878967,
+        0.5602619647979736,
+        0.5571826696395874,
+        0.5569239854812622,
+        0.5549290180206299,
+        0.5526689291000366,
+        0.5511225461959839,
+        0.5433510541915894
+      ],
+      "gt": "This is a residential area with many houses neatly arranged and divided into rectangles by some roads ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_83.tif",
+        "Sydney_ORIGINAL_184.tif",
+        "Sydney_ORIGINAL_80.tif",
+        "Sydney_ORIGINAL_174.tif",
+        "Sydney_ORIGINAL_193.tif",
+        "Sydney_ORIGINAL_167.tif",
+        "Sydney_ORIGINAL_82.tif",
+        "Sydney_ORIGINAL_179.tif",
+        "Sydney_ORIGINAL_132.tif",
+        "Sydney_ORIGINAL_163.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_83.tif",
+        "Sydney_ORIGINAL_184.tif",
+        "Sydney_ORIGINAL_80.tif",
+        "Sydney_ORIGINAL_174.tif",
+        "Sydney_ORIGINAL_193.tif",
+        "Sydney_ORIGINAL_167.tif",
+        "Sydney_ORIGINAL_82.tif",
+        "Sydney_ORIGINAL_179.tif",
+        "Sydney_ORIGINAL_132.tif",
+        "Sydney_ORIGINAL_163.tif"
+      ],
+      "scores": [
+        0.8752396106719971,
+        0.8624463081359863,
+        0.8581039309501648,
+        0.856460452079773,
+        0.8484472632408142,
+        0.8386654853820801,
+        0.8322861194610596,
+        0.8309249877929688,
+        0.8295220136642456,
+        0.8293761014938354
+      ]
+    }
+  },
+  "238.tif": {
+    "captions": {
+      "retrieved": [
+        "There are lots of houses with different colours of roofs arranged densely .",
+        "Lots of houses with different colours of roofs arranged densely .",
+        "Lots of houses with different colors of roofs arranged densely .",
+        "Lots of houses with different colors of roofs are densely arranged .",
+        "Lots of houses with different colors of roofs arrange densely .",
+        "A town with many houses arranged neatly and divided by some roads .",
+        "This is a town with many houses arranged neatly and some crossroads in this area .",
+        "A town with many houses are densely arranged and divided by some roads .",
+        "This is a residential area with houses arranged neatly and devided by some roads .",
+        "A residential area with houses arranged neatly and divided by some roads ."
+      ],
+      "top_10": [
+        "There are lots of houses with different colours of roofs arranged densely .",
+        "Lots of houses with different colours of roofs arranged densely .",
+        "Lots of houses with different colors of roofs arranged densely .",
+        "Lots of houses with different colors of roofs are densely arranged .",
+        "Lots of houses with different colors of roofs arrange densely .",
+        "A town with many houses arranged neatly and divided by some roads .",
+        "This is a town with many houses arranged neatly and some crossroads in this area .",
+        "A town with many houses are densely arranged and divided by some roads .",
+        "This is a residential area with houses arranged neatly and devided by some roads .",
+        "A residential area with houses arranged neatly and divided by some roads ."
+      ],
+      "scores": [
+        0.5807737112045288,
+        0.5755357146263123,
+        0.566922664642334,
+        0.5668866634368896,
+        0.5668714642524719,
+        0.5633706450462341,
+        0.5582150220870972,
+        0.5479863286018372,
+        0.5479140281677246,
+        0.547833263874054
+      ],
+      "gt": "Lots of houses arranged in lines with some roads go through this area ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_88.tif",
+        "Sydney_ORIGINAL_74.tif",
+        "Sydney_ORIGINAL_81.tif",
+        "Sydney_ORIGINAL_66.tif",
+        "Sydney_ORIGINAL_83.tif",
+        "Sydney_ORIGINAL_61.tif",
+        "Sydney_ORIGINAL_14.tif",
+        "Sydney_ORIGINAL_107.tif",
+        "Sydney_ORIGINAL_101.tif",
+        "Sydney_ORIGINAL_116.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_88.tif",
+        "Sydney_ORIGINAL_74.tif",
+        "Sydney_ORIGINAL_81.tif",
+        "Sydney_ORIGINAL_66.tif",
+        "Sydney_ORIGINAL_83.tif",
+        "Sydney_ORIGINAL_61.tif",
+        "Sydney_ORIGINAL_14.tif",
+        "Sydney_ORIGINAL_107.tif",
+        "Sydney_ORIGINAL_101.tif",
+        "Sydney_ORIGINAL_116.tif"
+      ],
+      "scores": [
+        0.9313546419143677,
+        0.931209146976471,
+        0.9231886863708496,
+        0.9025208950042725,
+        0.8915885090827942,
+        0.8877000212669373,
+        0.8876903653144836,
+        0.8859446048736572,
+        0.8850741386413574,
+        0.8819558620452881
+      ]
+    }
+  },
+  "239.tif": {
+    "captions": {
+      "retrieved": [
+        "There are lots of houses with different colours of roofs arranged densely .",
+        "Lots of houses with different colours of roofs arranged densely .",
+        "Lots of houses with different colors of roofs are densely arranged .",
+        "Lots of houses with different colors of roofs are divided into rectangles by some roads .",
+        "Lots of houses with different colors of roofs arranged densely .",
+        "Lots of houses with different colors of roofs arrange densely .",
+        "Lots of houses arranged neatly in the residential area and separated by some roads .",
+        "Houses with different colours of roofs are divided into rectangles by some roads .",
+        "There are lots of houses densely arranged in the residential area .",
+        "This is a residential area with houses arranged neatly and a piece of lawn beside ."
+      ],
+      "top_10": [
+        "There are lots of houses with different colours of roofs arranged densely .",
+        "Lots of houses with different colours of roofs arranged densely .",
+        "Lots of houses with different colors of roofs are densely arranged .",
+        "Lots of houses with different colors of roofs are divided into rectangles by some roads .",
+        "Lots of houses with different colors of roofs arranged densely .",
+        "Lots of houses with different colors of roofs arrange densely .",
+        "Lots of houses arranged neatly in the residential area and separated by some roads .",
+        "Houses with different colours of roofs are divided into rectangles by some roads .",
+        "There are lots of houses densely arranged in the residential area .",
+        "This is a residential area with houses arranged neatly and a piece of lawn beside ."
+      ],
+      "scores": [
+        0.5053346753120422,
+        0.5043912529945374,
+        0.49520111083984375,
+        0.49489933252334595,
+        0.4934612810611725,
+        0.49133819341659546,
+        0.48616287112236023,
+        0.4820703864097595,
+        0.47892850637435913,
+        0.47662997245788574
+      ],
+      "gt": "Many houses arranged in lines in the dense residential area ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_106.tif",
+        "Sydney_ORIGINAL_190.tif",
+        "Sydney_ORIGINAL_77.tif",
+        "Sydney_ORIGINAL_113.tif",
+        "Sydney_ORIGINAL_80.tif",
+        "Sydney_ORIGINAL_79.tif",
+        "Sydney_ORIGINAL_108.tif",
+        "Sydney_ORIGINAL_112.tif",
+        "Sydney_ORIGINAL_83.tif",
+        "Sydney_ORIGINAL_66.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_106.tif",
+        "Sydney_ORIGINAL_190.tif",
+        "Sydney_ORIGINAL_77.tif",
+        "Sydney_ORIGINAL_113.tif",
+        "Sydney_ORIGINAL_80.tif",
+        "Sydney_ORIGINAL_79.tif",
+        "Sydney_ORIGINAL_108.tif",
+        "Sydney_ORIGINAL_112.tif",
+        "Sydney_ORIGINAL_83.tif",
+        "Sydney_ORIGINAL_66.tif"
+      ],
+      "scores": [
+        0.8061415553092957,
+        0.8049306273460388,
+        0.797453761100769,
+        0.7962558269500732,
+        0.7725002765655518,
+        0.7691866159439087,
+        0.7640447616577148,
+        0.7502008080482483,
+        0.746732234954834,
+        0.7332066893577576
+      ]
+    }
+  },
+  "240.tif": {
+    "captions": {
+      "retrieved": [
+        "This is a residential area with houses densely arranged and divided into rectangles by some roads .",
+        "A town with many houses arranged densely and some roads go across this area .",
+        "There are lots of houses with different colours of roofs arranged densely .",
+        "A town with many houses arranged densely while some roads go through this area .",
+        "There are many houses densely arranged and divided into rectangles by some roads .",
+        "Lots of houses with different colours of roofs arranged densely .",
+        "There are lots of houses densely arranged and divided into rectangles by some roads .",
+        "A town with many houses arranged densely and divided into rectangles by some roads .",
+        "Lots of houses with different colors of roofs arranged densely .",
+        "Lots of houses with different colors of roofs arrange densely ."
+      ],
+      "top_10": [
+        "This is a residential area with houses densely arranged and divided into rectangles by some roads .",
+        "A town with many houses arranged densely and some roads go across this area .",
+        "There are lots of houses with different colours of roofs arranged densely .",
+        "A town with many houses arranged densely while some roads go through this area .",
+        "There are many houses densely arranged and divided into rectangles by some roads .",
+        "Lots of houses with different colours of roofs arranged densely .",
+        "There are lots of houses densely arranged and divided into rectangles by some roads .",
+        "A town with many houses arranged densely and divided into rectangles by some roads .",
+        "Lots of houses with different colors of roofs arranged densely .",
+        "Lots of houses with different colors of roofs arrange densely ."
+      ],
+      "scores": [
+        0.543769359588623,
+        0.5352344512939453,
+        0.5321754217147827,
+        0.5304415225982666,
+        0.5295119285583496,
+        0.5288710594177246,
+        0.5285220146179199,
+        0.523076057434082,
+        0.5195825099945068,
+        0.5171372890472412
+      ],
+      "gt": "A residential area with some houses of orange roofs arranged neatly ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_106.tif",
+        "Sydney_ORIGINAL_116.tif",
+        "Sydney_ORIGINAL_100.tif",
+        "Sydney_ORIGINAL_107.tif",
+        "Sydney_ORIGINAL_141.tif",
+        "Sydney_ORIGINAL_132.tif",
+        "Sydney_ORIGINAL_83.tif",
+        "Sydney_ORIGINAL_74.tif",
+        "Sydney_ORIGINAL_114.tif",
+        "Sydney_ORIGINAL_134.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_106.tif",
+        "Sydney_ORIGINAL_116.tif",
+        "Sydney_ORIGINAL_100.tif",
+        "Sydney_ORIGINAL_107.tif",
+        "Sydney_ORIGINAL_141.tif",
+        "Sydney_ORIGINAL_132.tif",
+        "Sydney_ORIGINAL_83.tif",
+        "Sydney_ORIGINAL_74.tif",
+        "Sydney_ORIGINAL_114.tif",
+        "Sydney_ORIGINAL_134.tif"
+      ],
+      "scores": [
+        0.8720180988311768,
+        0.8649539947509766,
+        0.8640060424804688,
+        0.8567385673522949,
+        0.8517493009567261,
+        0.8500816822052002,
+        0.8454992771148682,
+        0.8444362878799438,
+        0.843665361404419,
+        0.8374658823013306
+      ]
+    }
+  },
+  "241.tif": {
+    "captions": {
+      "retrieved": [
+        "This is a residential area with houses densely arranged and divided into rectangles by some roads .",
+        "A town with many houses arranged densely and divided into rectangles by some roads .",
+        "This is a town with many houses arranged neatly and some crossroads in this area .",
+        "A residential area with houses arranged neatly and divided into rectangles by some roads .",
+        "This is a residential area with many houses divided into rectangles by some roads .",
+        "This is a residential area with houses are divided into rectangles by some roadse .",
+        "A town with many houses are divided into rectangles by some roads .",
+        "A residential area with many houses arranged neatly and divided into ractangles by some roads .",
+        "Many houses arranged neatly and divided by into rectangles by some roads .",
+        "Many houses arranged neatly and divided into rectangles by some roads ."
+      ],
+      "top_10": [
+        "This is a residential area with houses densely arranged and divided into rectangles by some roads .",
+        "A town with many houses arranged densely and divided into rectangles by some roads .",
+        "This is a town with many houses arranged neatly and some crossroads in this area .",
+        "A residential area with houses arranged neatly and divided into rectangles by some roads .",
+        "This is a residential area with many houses divided into rectangles by some roads .",
+        "This is a residential area with houses are divided into rectangles by some roadse .",
+        "A town with many houses are divided into rectangles by some roads .",
+        "A residential area with many houses arranged neatly and divided into ractangles by some roads .",
+        "Many houses arranged neatly and divided by into rectangles by some roads .",
+        "Many houses arranged neatly and divided into rectangles by some roads ."
+      ],
+      "scores": [
+        0.5748225450515747,
+        0.5694735050201416,
+        0.561891496181488,
+        0.5615630149841309,
+        0.5591549277305603,
+        0.5559022426605225,
+        0.5546698570251465,
+        0.5516773462295532,
+        0.5507028698921204,
+        0.5506395697593689
+      ],
+      "gt": "A residential area with many houses of red and orange roofs arranged neatly ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_116.tif",
+        "Sydney_ORIGINAL_132.tif",
+        "Sydney_ORIGINAL_74.tif",
+        "Sydney_ORIGINAL_107.tif",
+        "Sydney_ORIGINAL_117.tif",
+        "Sydney_ORIGINAL_119.tif",
+        "Sydney_ORIGINAL_134.tif",
+        "Sydney_ORIGINAL_81.tif",
+        "Sydney_ORIGINAL_66.tif",
+        "Sydney_ORIGINAL_109.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_116.tif",
+        "Sydney_ORIGINAL_132.tif",
+        "Sydney_ORIGINAL_74.tif",
+        "Sydney_ORIGINAL_107.tif",
+        "Sydney_ORIGINAL_117.tif",
+        "Sydney_ORIGINAL_119.tif",
+        "Sydney_ORIGINAL_134.tif",
+        "Sydney_ORIGINAL_81.tif",
+        "Sydney_ORIGINAL_66.tif",
+        "Sydney_ORIGINAL_109.tif"
+      ],
+      "scores": [
+        0.9261330962181091,
+        0.9217368960380554,
+        0.9125602841377258,
+        0.9072592258453369,
+        0.9070518612861633,
+        0.9008732438087463,
+        0.8987136483192444,
+        0.897074282169342,
+        0.8967273831367493,
+        0.8954880237579346
+      ]
+    }
+  },
+  "242.tif": {
+    "captions": {
+      "retrieved": [
+        "This is a town with many houses arranged neatly and some crossroads in this area .",
+        "This is a residential area with many houses separated by some roads .",
+        "There are lots of houses with different colours of roofs arranged densely .",
+        "Lots of houses with different colors of roofs arranged in the residential area .",
+        "This is a town with many houses densely arranged and some roads go through .",
+        "A town with many houses arranged neatly and divided by some roads .",
+        "Lots of houses with different colors of roofs arranged densely .",
+        "Lots of houses with different colours of roofs arranged densely .",
+        "This is a town with many houses arranged densely while some roads go through .",
+        "A residential area with houses arranged neatly and a crossroad in the middle of this area ."
+      ],
+      "top_10": [
+        "This is a town with many houses arranged neatly and some crossroads in this area .",
+        "This is a residential area with many houses separated by some roads .",
+        "There are lots of houses with different colours of roofs arranged densely .",
+        "Lots of houses with different colors of roofs arranged in the residential area .",
+        "This is a town with many houses densely arranged and some roads go through .",
+        "A town with many houses arranged neatly and divided by some roads .",
+        "Lots of houses with different colors of roofs arranged densely .",
+        "Lots of houses with different colours of roofs arranged densely .",
+        "This is a town with many houses arranged densely while some roads go through .",
+        "A residential area with houses arranged neatly and a crossroad in the middle of this area ."
+      ],
+      "scores": [
+        0.5287460684776306,
+        0.5037164092063904,
+        0.5023320317268372,
+        0.4984833002090454,
+        0.49787744879722595,
+        0.4972306191921234,
+        0.49689602851867676,
+        0.4966783821582794,
+        0.4958021640777588,
+        0.4956693649291992
+      ],
+      "gt": "A residential area with many houses arranged neatly and a highway passed by ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_97.tif",
+        "Sydney_ORIGINAL_101.tif",
+        "Sydney_ORIGINAL_73.tif",
+        "Sydney_ORIGINAL_88.tif",
+        "Sydney_ORIGINAL_74.tif",
+        "Sydney_ORIGINAL_115.tif",
+        "Sydney_ORIGINAL_122.tif",
+        "Sydney_ORIGINAL_181.tif",
+        "Sydney_ORIGINAL_42.tif",
+        "Sydney_ORIGINAL_168.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_97.tif",
+        "Sydney_ORIGINAL_101.tif",
+        "Sydney_ORIGINAL_73.tif",
+        "Sydney_ORIGINAL_88.tif",
+        "Sydney_ORIGINAL_74.tif",
+        "Sydney_ORIGINAL_115.tif",
+        "Sydney_ORIGINAL_122.tif",
+        "Sydney_ORIGINAL_181.tif",
+        "Sydney_ORIGINAL_42.tif",
+        "Sydney_ORIGINAL_168.tif"
+      ],
+      "scores": [
+        0.8030571341514587,
+        0.794278621673584,
+        0.7938600182533264,
+        0.7784897685050964,
+        0.7710540890693665,
+        0.7615249156951904,
+        0.7612993717193604,
+        0.7570692300796509,
+        0.7566385269165039,
+        0.7536603808403015
+      ]
+    }
+  },
+  "264.tif": {
+    "captions": {
+      "retrieved": [
+        "There is an airplane parked on the airport with a runway beside .",
+        "There is a white airplane parked on the airport with a runway beside .",
+        "An white airplane parked on the airport with a runway beside .",
+        "An airplane parked on the airport with a runway beside .",
+        "This is a runway with many marking lines on it while a lawn beside .",
+        "Some white ariplanes parked in the airport with some curving runways beside .",
+        "This is a runway with many marking lines on it while some lawns beside .",
+        "There is an airplane parked on the airport with a highway passed by .",
+        "A runway with many marking lines on it while a lawn beside .",
+        "A big airport with only a white airport parked on ."
+      ],
+      "top_10": [
+        "There is an airplane parked on the airport with a runway beside .",
+        "There is a white airplane parked on the airport with a runway beside .",
+        "An white airplane parked on the airport with a runway beside .",
+        "An airplane parked on the airport with a runway beside .",
+        "This is a runway with many marking lines on it while a lawn beside .",
+        "Some white ariplanes parked in the airport with some curving runways beside .",
+        "This is a runway with many marking lines on it while some lawns beside .",
+        "There is an airplane parked on the airport with a highway passed by .",
+        "A runway with many marking lines on it while a lawn beside .",
+        "A big airport with only a white airport parked on ."
+      ],
+      "scores": [
+        0.578133761882782,
+        0.555446982383728,
+        0.5553283095359802,
+        0.5282528400421143,
+        0.5114924311637878,
+        0.5065385103225708,
+        0.49823251366615295,
+        0.4947555363178253,
+        0.49355489015579224,
+        0.4853530526161194
+      ],
+      "gt": "There is a big airport with a white airplane parked on ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_262.tif",
+        "Sydney_ORIGINAL_257.tif",
+        "Sydney_ORIGINAL_552.tif",
+        "Sydney_ORIGINAL_558.tif",
+        "Sydney_ORIGINAL_580.tif",
+        "Sydney_ORIGINAL_567.tif",
+        "Sydney_ORIGINAL_554.tif",
+        "Sydney_ORIGINAL_245.tif",
+        "Sydney_ORIGINAL_563.tif",
+        "Sydney_ORIGINAL_555.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_262.tif",
+        "Sydney_ORIGINAL_257.tif",
+        "Sydney_ORIGINAL_552.tif",
+        "Sydney_ORIGINAL_558.tif",
+        "Sydney_ORIGINAL_580.tif",
+        "Sydney_ORIGINAL_567.tif",
+        "Sydney_ORIGINAL_554.tif",
+        "Sydney_ORIGINAL_245.tif",
+        "Sydney_ORIGINAL_563.tif",
+        "Sydney_ORIGINAL_555.tif"
+      ],
+      "scores": [
+        0.86195969581604,
+        0.8404003381729126,
+        0.8123882412910461,
+        0.8105697631835938,
+        0.8024135828018188,
+        0.7979478240013123,
+        0.7952796220779419,
+        0.7889110445976257,
+        0.7638211250305176,
+        0.7616919875144958
+      ]
+    }
+  },
+  "310.tif": {
+    "captions": {
+      "retrieved": [],
+      "top_10": [
+        "some green trees and three roads are around a square bareland .",
+        "The green lawn is surrounded by a rectangular road with several trees on the lawn .",
+        "four roads and many green trees are around a rectangular square .",
+        "several buildings are around a rectangular square with some sparse small trees .",
+        "many planes are parked in an airport near several runways and some green trees .",
+        "A few dirt roads lie in the chaparral .",
+        "A few roads are in the chaparral .",
+        "four roads are around a square square with some green trees .",
+        "some red buildings are around a rectangle square with some green trees scattered .",
+        "The chaparral is on the desert with some roads pass by ."
+      ],
+      "scores": [
+        0.4356270432472229,
+        0.4298938512802124,
+        0.4289717376232147,
+        0.4013414978981018,
+        0.4010447859764099,
+        0.39744460582733154,
+        0.3914949297904968,
+        0.3877388834953308,
+        0.38770025968551636,
+        0.38596510887145996
+      ],
+      "gt": "Some green bushes and paths on the meadow with some houses beside ."
+    },
+    "images": {
+      "retrieved": [
+        "RSICD_ORIGINAL_bareland_124.jpg"
+      ],
+      "top_10": [
+        "RSICD_ORIGINAL_bareland_124.jpg",
+        "RSICD_ORIGINAL_square_183.jpg",
+        "RSICD_ORIGINAL_square_289.jpg",
+        "RSICD_ORIGINAL_square_299.jpg",
+        "RSICD_ORIGINAL_square_270.jpg",
+        "RSICD_ORIGINAL_square_163.jpg",
+        "RSICD_ORIGINAL_square_242.jpg",
+        "RSICD_ORIGINAL_square_228.jpg",
+        "RSICD_ORIGINAL_airport_114.jpg",
+        "NWPU_meadow_132.jpg"
+      ],
+      "scores": [
+        0.497665673494339,
+        0.41123515367507935,
+        0.39269039034843445,
+        0.39194801449775696,
+        0.38937413692474365,
+        0.38868504762649536,
+        0.38828134536743164,
+        0.3843636214733124,
+        0.37843266129493713,
+        0.3772968649864197
+      ]
+    }
+  },
+  "311.tif": {
+    "captions": {
+      "retrieved": [
+        "the simple, small airport with crowded planes stands in front of a large area of open space ."
+      ],
+      "top_10": [
+        "the simple, small airport with crowded planes stands in front of a large area of open space .",
+        "four roads and many green trees are around a rectangular square .",
+        "a square is between two parallel road with many green trees .",
+        "many green trees and a small pond are around a square .",
+        "some green trees and three roads are around a square bareland .",
+        "a square with many green trees is between two parallel roads .",
+        "several buildings are near a square surrounded by many green trees .",
+        "some buildings and green trees are near a square surrounded by many green trees .",
+        "a square is near several buildings and many green trees .",
+        "the square surrounded by trees is divided into many parts ."
+      ],
+      "scores": [
+        0.4578014016151428,
+        0.44339776039123535,
+        0.4370405972003937,
+        0.4270055592060089,
+        0.4115527272224426,
+        0.4109458029270172,
+        0.405073344707489,
+        0.40240365266799927,
+        0.3991878628730774,
+        0.3988182544708252
+      ],
+      "gt": "A meadow with some green bushes on it while some roads passed by ."
+    },
+    "images": {
+      "retrieved": [
+        "RSICD_ORIGINAL_square_289.jpg"
+      ],
+      "top_10": [
+        "RSICD_ORIGINAL_square_289.jpg",
+        "RSICD_ORIGINAL_square_172.jpg",
+        "RSICD_ORIGINAL_square_131.jpg",
+        "RSICD_ORIGINAL_square_18.jpg",
+        "RSICD_ORIGINAL_square_292.jpg",
+        "RSICD_ORIGINAL_square_303.jpg",
+        "RSICD_ORIGINAL_square_326.jpg",
+        "RSICD_ORIGINAL_square_299.jpg",
+        "RSICD_ORIGINAL_airport_129.jpg",
+        "RSICD_ORIGINAL_square_242.jpg"
+      ],
+      "scores": [
+        0.5152216553688049,
+        0.43427568674087524,
+        0.43355098366737366,
+        0.4269660711288452,
+        0.42040908336639404,
+        0.41956594586372375,
+        0.4155079126358032,
+        0.411210834980011,
+        0.40547022223472595,
+        0.4026855230331421
+      ]
+    }
+  },
+  "312.tif": {
+    "captions": {
+      "retrieved": [],
+      "top_10": [
+        "many buildings and many small green trees are in an industrial area .",
+        "many buildings in an industrial area are near a road with many green trees .",
+        "A small river with dense plants on both banks .",
+        "many planes are in an airport near many green trees .",
+        "many buildings and sparse green trees are in an industrial area .",
+        "A small river goes through the dense plants with some houses beside .",
+        "many buildings are in an industriala area near some green trees .",
+        "many planes are parked in an airport surrounded by green trees .",
+        "This is a small river go through dense plants .",
+        "A small river goes through the dense plants with some houses some distance away ."
+      ],
+      "scores": [
+        0.4198073446750641,
+        0.40666601061820984,
+        0.39133748412132263,
+        0.3897397518157959,
+        0.38830238580703735,
+        0.3862634301185608,
+        0.3755556046962738,
+        0.3650951683521271,
+        0.36226746439933777,
+        0.3599082827568054
+      ],
+      "gt": "A meadow with bushes and roads on it while some houses beside ."
+    },
+    "images": {
+      "retrieved": [],
+      "top_10": [
+        "RSICD_ORIGINAL_industrial_259.jpg",
+        "RSICD_ORIGINAL_industrial_291.jpg",
+        "RSICD_ORIGINAL_industrial_103.jpg",
+        "RSICD_ORIGINAL_industrial_115.jpg",
+        "RSICD_ORIGINAL_industrial_178.jpg",
+        "RSICD_ORIGINAL_industrial_284.jpg",
+        "RSICD_ORIGINAL_industrial_130.jpg",
+        "RSICD_ORIGINAL_stadium_143.jpg",
+        "RSICD_ORIGINAL_industrial_264.jpg",
+        "Sydney_ORIGINAL_301.tif"
+      ],
+      "scores": [
+        0.44734248518943787,
+        0.43948543071746826,
+        0.43613535165786743,
+        0.41431981325149536,
+        0.41287463903427124,
+        0.4008711576461792,
+        0.39664486050605774,
+        0.3830684721469879,
+        0.38287776708602905,
+        0.37359631061553955
+      ]
+    }
+  },
+  "313.tif": {
+    "captions": {
+      "retrieved": [
+        "There are some green bushes on the meadow with some roads go through this area .",
+        "There are some green bushes on the meadow while some roads go through this area .",
+        "Some green bushes on the meadow with roads go through this area .",
+        "Some green bushes and small bunkers on the meadow while some curved paths go through this area .",
+        "Some green bushes and small bunkers on the meadow while a few curved paths go across this area .",
+        "A meadow with some green bushes and small bunkers on it while some curved paths go across it .",
+        "There are some white bunkers and green bushes on the meadow with some curved paths passed by .",
+        "Some green bushes and bunkers on the meadow with a highway passed by .",
+        "There is a meadow with some green bushes and small bunkers on it while soem curved paths go through it .",
+        "Some curved paths and green bushes are on the meadow ."
+      ],
+      "top_10": [
+        "There are some green bushes on the meadow with some roads go through this area .",
+        "There are some green bushes on the meadow while some roads go through this area .",
+        "Some green bushes on the meadow with roads go through this area .",
+        "Some green bushes and small bunkers on the meadow while some curved paths go through this area .",
+        "Some green bushes and small bunkers on the meadow while a few curved paths go across this area .",
+        "A meadow with some green bushes and small bunkers on it while some curved paths go across it .",
+        "There are some white bunkers and green bushes on the meadow with some curved paths passed by .",
+        "Some green bushes and bunkers on the meadow with a highway passed by .",
+        "There is a meadow with some green bushes and small bunkers on it while soem curved paths go through it .",
+        "Some curved paths and green bushes are on the meadow ."
+      ],
+      "scores": [
+        0.5020515322685242,
+        0.4969269037246704,
+        0.49283072352409363,
+        0.4865027666091919,
+        0.48171353340148926,
+        0.4733812212944031,
+        0.4648289382457733,
+        0.46397462487220764,
+        0.4539669156074524,
+        0.4526056945323944
+      ],
+      "gt": "There is a meadow with scattered bushes and some houses on it ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_280.tif",
+        "Sydney_ORIGINAL_292.tif",
+        "Sydney_ORIGINAL_297.tif",
+        "Sydney_ORIGINAL_303.tif",
+        "Sydney_ORIGINAL_302.tif",
+        "Sydney_ORIGINAL_279.tif",
+        "Sydney_ORIGINAL_300.tif",
+        "Sydney_ORIGINAL_298.tif",
+        "Sydney_ORIGINAL_291.tif",
+        "Sydney_ORIGINAL_293.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_280.tif",
+        "Sydney_ORIGINAL_292.tif",
+        "Sydney_ORIGINAL_297.tif",
+        "Sydney_ORIGINAL_303.tif",
+        "Sydney_ORIGINAL_302.tif",
+        "Sydney_ORIGINAL_279.tif",
+        "Sydney_ORIGINAL_300.tif",
+        "Sydney_ORIGINAL_298.tif",
+        "Sydney_ORIGINAL_291.tif",
+        "Sydney_ORIGINAL_293.tif"
+      ],
+      "scores": [
+        0.722022294998169,
+        0.6434473991394043,
+        0.6145519018173218,
+        0.5910441279411316,
+        0.5847382545471191,
+        0.5797654986381531,
+        0.5683614015579224,
+        0.5595500469207764,
+        0.537998378276825,
+        0.5336748361587524
+      ]
+    }
+  },
+  "314.tif": {
+    "captions": {
+      "retrieved": [
+        "There are some green bushes on the meadow and a residential area beside .",
+        "There are some green bushes on the meadow with a residential area beside .",
+        "Some green bushes on the meadow with a residential area beside .",
+        "Some green bushes on the big meadow with some red houses beside .",
+        "There are some green bushes on a big lawn and a highway passed by .",
+        "Some green bushes and bunkers on the meadow with a highway passed by .",
+        "A big meadow with some pieces of green bushes and a small red house on it .",
+        "There are some green bushes on a big lawn with a highway passed by .",
+        "A big meadow with some pieces of green bushes on it and a highway passed by .",
+        "Some green bushes and white bunkers on the meadow with some houses beside ."
+      ],
+      "top_10": [
+        "There are some green bushes on the meadow and a residential area beside .",
+        "There are some green bushes on the meadow with a residential area beside .",
+        "Some green bushes on the meadow with a residential area beside .",
+        "Some green bushes on the big meadow with some red houses beside .",
+        "There are some green bushes on a big lawn and a highway passed by .",
+        "Some green bushes and bunkers on the meadow with a highway passed by .",
+        "A big meadow with some pieces of green bushes and a small red house on it .",
+        "There are some green bushes on a big lawn with a highway passed by .",
+        "A big meadow with some pieces of green bushes on it and a highway passed by .",
+        "Some green bushes and white bunkers on the meadow with some houses beside ."
+      ],
+      "scores": [
+        0.5884010791778564,
+        0.5725917816162109,
+        0.5723874568939209,
+        0.5619155168533325,
+        0.5423903465270996,
+        0.5371700525283813,
+        0.5370111465454102,
+        0.5350351929664612,
+        0.5337231159210205,
+        0.5317354202270508
+      ],
+      "gt": "A meadow with some green bushes on it while some houses beside ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_268.tif",
+        "Sydney_ORIGINAL_292.tif",
+        "Sydney_ORIGINAL_301.tif",
+        "Sydney_ORIGINAL_304.tif",
+        "Sydney_ORIGINAL_266.tif",
+        "Sydney_ORIGINAL_283.tif",
+        "Sydney_ORIGINAL_293.tif",
+        "Sydney_ORIGINAL_303.tif",
+        "Sydney_ORIGINAL_284.tif",
+        "Sydney_ORIGINAL_291.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_268.tif",
+        "Sydney_ORIGINAL_292.tif",
+        "Sydney_ORIGINAL_301.tif",
+        "Sydney_ORIGINAL_304.tif",
+        "Sydney_ORIGINAL_266.tif",
+        "Sydney_ORIGINAL_283.tif",
+        "Sydney_ORIGINAL_293.tif",
+        "Sydney_ORIGINAL_303.tif",
+        "Sydney_ORIGINAL_284.tif",
+        "Sydney_ORIGINAL_291.tif"
+      ],
+      "scores": [
+        0.7578710317611694,
+        0.7336530685424805,
+        0.7018648386001587,
+        0.6990469694137573,
+        0.6982119083404541,
+        0.6928958892822266,
+        0.6862465739250183,
+        0.6775858402252197,
+        0.6745564341545105,
+        0.6721585392951965
+      ]
+    }
+  },
+  "356.tif": {
+    "captions": {
+      "retrieved": [
+        "Many white boats on the wide river with a highway beside .",
+        "There are many white boats on the wide river while a highway passed by .",
+        "A highway bridge across the wide river with a parking lot at the river bank .",
+        "A very wide river with many white boats on it while a highway passed by .",
+        "A highway bridge across the wide river with a parking lot ar the river bank .",
+        "There is a highway bridge across the waters with a parking lot at the river bank .",
+        "There is a highway bridge across the waters with a parking lot at the bank ."
+      ],
+      "top_10": [
+        "Many white boats on the wide river with a highway beside .",
+        "There are many white boats on the wide river while a highway passed by .",
+        "A highway bridge across the wide river with a parking lot at the river bank .",
+        "A very wide river with many white boats on it while a highway passed by .",
+        "A highway bridge across the wide river with a parking lot ar the river bank .",
+        "There is a highway bridge across the waters with a parking lot at the river bank .",
+        "There is a highway bridge across the waters with a parking lot at the bank .",
+        "A very wide river with many boats on it and a highway beside .",
+        "A highway bridge across the wide river with some cars parked at the river bank .",
+        "Some cargo ships are docked at the dock ."
+      ],
+      "scores": [
+        0.4895578920841217,
+        0.4850618243217468,
+        0.46675199270248413,
+        0.46585434675216675,
+        0.46429938077926636,
+        0.457550048828125,
+        0.45382997393608093,
+        0.43746742606163025,
+        0.4321841597557068,
+        0.4305693209171295
+      ],
+      "gt": "A wide river with deep green waters and some boats on it ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_344.tif",
+        "Sydney_ORIGINAL_337.tif",
+        "Sydney_ORIGINAL_347.tif",
+        "Sydney_ORIGINAL_345.tif",
+        "Sydney_ORIGINAL_335.tif",
+        "Sydney_ORIGINAL_573.tif",
+        "Sydney_ORIGINAL_340.tif",
+        "Sydney_ORIGINAL_341.tif",
+        "Sydney_ORIGINAL_338.tif",
+        "Sydney_ORIGINAL_351.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_344.tif",
+        "Sydney_ORIGINAL_337.tif",
+        "Sydney_ORIGINAL_347.tif",
+        "Sydney_ORIGINAL_345.tif",
+        "Sydney_ORIGINAL_335.tif",
+        "Sydney_ORIGINAL_573.tif",
+        "Sydney_ORIGINAL_340.tif",
+        "Sydney_ORIGINAL_341.tif",
+        "Sydney_ORIGINAL_338.tif",
+        "Sydney_ORIGINAL_351.tif"
+      ],
+      "scores": [
+        0.6487816572189331,
+        0.6323913335800171,
+        0.6007438898086548,
+        0.5998717546463013,
+        0.5923542976379395,
+        0.5858058929443359,
+        0.5833677649497986,
+        0.5427162647247314,
+        0.532027542591095,
+        0.5276200175285339
+      ]
+    }
+  },
+  "357.tif": {
+    "captions": {
+      "retrieved": [
+        "A small river with a grassland on one side and some buildings on the other .",
+        "There is a small river with a grassland on one side and some buildings on the other .",
+        "This is a small river go through dense plants .",
+        "This is a wide river with many boats on it while a highway passed by ."
+      ],
+      "top_10": [
+        "A small river with a grassland on one side and some buildings on the other .",
+        "There is a small river with a grassland on one side and some buildings on the other .",
+        "This is a small river go through dense plants .",
+        "This is a wide river with many boats on it while a highway passed by .",
+        "A very wide river with many boats on it and a highway beside .",
+        "A grassland on one side of a river while some buildings on the other .",
+        "There is a wide river with dark waters go through a meadow .",
+        "There are many buildings on the banks of the curved river .",
+        "A wide river with dark green waters with some plants an lawn beside .",
+        "A small river with dark green waters is surrounded by dense plants ."
+      ],
+      "scores": [
+        0.4865555465221405,
+        0.47412532567977905,
+        0.45362478494644165,
+        0.4519120454788208,
+        0.44502660632133484,
+        0.441837340593338,
+        0.44165945053100586,
+        0.43892306089401245,
+        0.4382384419441223,
+        0.4324395954608917
+      ],
+      "gt": "There are some white boats on the river with some houses on the bank ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_346.tif",
+        "Sydney_ORIGINAL_348.tif",
+        "Sydney_ORIGINAL_315.tif",
+        "Sydney_ORIGINAL_317.tif",
+        "Sydney_ORIGINAL_350.tif",
+        "Sydney_ORIGINAL_290.tif",
+        "Sydney_ORIGINAL_325.tif",
+        "Sydney_ORIGINAL_332.tif",
+        "Sydney_ORIGINAL_330.tif",
+        "Sydney_ORIGINAL_301.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_346.tif",
+        "Sydney_ORIGINAL_348.tif",
+        "Sydney_ORIGINAL_315.tif",
+        "Sydney_ORIGINAL_317.tif",
+        "Sydney_ORIGINAL_350.tif",
+        "Sydney_ORIGINAL_290.tif",
+        "Sydney_ORIGINAL_325.tif",
+        "Sydney_ORIGINAL_332.tif",
+        "Sydney_ORIGINAL_330.tif",
+        "Sydney_ORIGINAL_301.tif"
+      ],
+      "scores": [
+        0.6502827405929565,
+        0.6311667561531067,
+        0.6301394701004028,
+        0.61189204454422,
+        0.6116377115249634,
+        0.6066669821739197,
+        0.6066363453865051,
+        0.6016272902488708,
+        0.595712423324585,
+        0.5916202068328857
+      ]
+    }
+  },
+  "358.tif": {
+    "captions": {
+      "retrieved": [
+        "Some green plants on the lawn with a river beside .",
+        "A big meadow with some green bushes and white bunkers on it while a curved river go across this area .",
+        "A curved river with dark green waters go through the meadow while some plants on the bankes of the river .",
+        "Some green bushes on the big meadow with some red houses beside .",
+        "There are some white bunkers and green bushes on the meadow with a curved river go through this area .",
+        "There are some green bushes on a big lawn and a highway passed by .",
+        "This is a small river go through dense plants .",
+        "There are some dense plants on both sides of a curved river .",
+        "A curved river go through the meadow .",
+        "A small curved river flows through the dense woods ."
+      ],
+      "top_10": [
+        "Some green plants on the lawn with a river beside .",
+        "A big meadow with some green bushes and white bunkers on it while a curved river go across this area .",
+        "A curved river with dark green waters go through the meadow while some plants on the bankes of the river .",
+        "Some green bushes on the big meadow with some red houses beside .",
+        "There are some white bunkers and green bushes on the meadow with a curved river go through this area .",
+        "There are some green bushes on a big lawn and a highway passed by .",
+        "This is a small river go through dense plants .",
+        "There are some dense plants on both sides of a curved river .",
+        "A curved river go through the meadow .",
+        "A small curved river flows through the dense woods ."
+      ],
+      "scores": [
+        0.5451158285140991,
+        0.5258756875991821,
+        0.520760178565979,
+        0.5200190544128418,
+        0.5191869735717773,
+        0.51756751537323,
+        0.5169035196304321,
+        0.5101706981658936,
+        0.509143054485321,
+        0.508976936340332
+      ],
+      "gt": "There are some algae on the river with some plants and lawn beside ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_290.tif",
+        "Sydney_ORIGINAL_284.tif",
+        "Sydney_ORIGINAL_348.tif",
+        "Sydney_ORIGINAL_266.tif",
+        "Sydney_ORIGINAL_332.tif",
+        "Sydney_ORIGINAL_350.tif",
+        "Sydney_ORIGINAL_268.tif",
+        "Sydney_ORIGINAL_299.tif",
+        "Sydney_ORIGINAL_315.tif",
+        "Sydney_ORIGINAL_273.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_290.tif",
+        "Sydney_ORIGINAL_284.tif",
+        "Sydney_ORIGINAL_348.tif",
+        "Sydney_ORIGINAL_266.tif",
+        "Sydney_ORIGINAL_332.tif",
+        "Sydney_ORIGINAL_350.tif",
+        "Sydney_ORIGINAL_268.tif",
+        "Sydney_ORIGINAL_299.tif",
+        "Sydney_ORIGINAL_315.tif",
+        "Sydney_ORIGINAL_273.tif"
+      ],
+      "scores": [
+        0.8200295567512512,
+        0.8092693090438843,
+        0.7985645532608032,
+        0.7937602996826172,
+        0.7861541509628296,
+        0.7804628014564514,
+        0.7778142690658569,
+        0.7769395709037781,
+        0.7763136625289917,
+        0.7729804515838623
+      ]
+    }
+  },
+  "359.tif": {
+    "captions": {
+      "retrieved": [
+        "This is an industrial area with some different white buildings and a river passed by .",
+        "There are some white buildings in the industrial area with a river passed by .",
+        "An industrial area with many white buildings  while a river passed by .",
+        "A river goes through a industrial area with many white buildings on the banks of the river .",
+        "There are many white buildings on the banks of a river while a bridge across the river .",
+        "An industrial area with many white buildings and a river passed by .",
+        "Lots of white buildings are on the bankes of a curved river .",
+        "A river is passed by the industrial area .",
+        "Lots of white buildings are on the bankes of a curved river while a bridge across the river .",
+        "A river with dark green waters goes through the industrial area with white bulidings on both banks ."
+      ],
+      "top_10": [
+        "This is an industrial area with some different white buildings and a river passed by .",
+        "There are some white buildings in the industrial area with a river passed by .",
+        "An industrial area with many white buildings  while a river passed by .",
+        "A river goes through a industrial area with many white buildings on the banks of the river .",
+        "There are many white buildings on the banks of a river while a bridge across the river .",
+        "An industrial area with many white buildings and a river passed by .",
+        "Lots of white buildings are on the bankes of a curved river .",
+        "A river is passed by the industrial area .",
+        "Lots of white buildings are on the bankes of a curved river while a bridge across the river .",
+        "A river with dark green waters goes through the industrial area with white bulidings on both banks ."
+      ],
+      "scores": [
+        0.5106518268585205,
+        0.5095765590667725,
+        0.4879381060600281,
+        0.48708218336105347,
+        0.48622798919677734,
+        0.482494980096817,
+        0.48205727338790894,
+        0.47831499576568604,
+        0.47176235914230347,
+        0.4713207483291626
+      ],
+      "gt": "Lots of white buildings are on the bankes of a curved river ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_467.tif",
+        "Sydney_ORIGINAL_316.tif",
+        "Sydney_ORIGINAL_318.tif",
+        "Sydney_ORIGINAL_319.tif",
+        "Sydney_ORIGINAL_327.tif",
+        "Sydney_ORIGINAL_320.tif",
+        "Sydney_ORIGINAL_498.tif",
+        "Sydney_ORIGINAL_518.tif",
+        "Sydney_ORIGINAL_468.tif",
+        "Sydney_ORIGINAL_465.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_467.tif",
+        "Sydney_ORIGINAL_316.tif",
+        "Sydney_ORIGINAL_318.tif",
+        "Sydney_ORIGINAL_319.tif",
+        "Sydney_ORIGINAL_327.tif",
+        "Sydney_ORIGINAL_320.tif",
+        "Sydney_ORIGINAL_498.tif",
+        "Sydney_ORIGINAL_518.tif",
+        "Sydney_ORIGINAL_468.tif",
+        "Sydney_ORIGINAL_465.tif"
+      ],
+      "scores": [
+        0.7565277814865112,
+        0.7557986378669739,
+        0.7508231401443481,
+        0.7309215068817139,
+        0.7108675241470337,
+        0.7092968225479126,
+        0.6633895039558411,
+        0.660611093044281,
+        0.6512711048126221,
+        0.6423740386962891
+      ]
+    }
+  },
+  "443.tif": {
+    "captions": {
+      "retrieved": [
+        "A part of deep green shining ocean .",
+        "This is a part of deep shining ocean .",
+        "This is a part of deep green sparkling sea .",
+        "This is a part of ocean with deep green water shining .",
+        "This is a part of ocean with deep green waters .",
+        "This is a part of ocean with deep green water .",
+        "This is a part of ocean with deep green sparkling water .",
+        "A part of ocean with deep green sparkling waters .",
+        "A part of ocean with deep green waters .",
+        "A part of ocean with deep green sparkling water ."
+      ],
+      "top_10": [
+        "A part of deep green shining ocean .",
+        "This is a part of deep shining ocean .",
+        "This is a part of deep green sparkling sea .",
+        "This is a part of ocean with deep green water shining .",
+        "This is a part of ocean with deep green waters .",
+        "This is a part of ocean with deep green water .",
+        "This is a part of ocean with deep green sparkling water .",
+        "A part of ocean with deep green sparkling waters .",
+        "A part of ocean with deep green waters .",
+        "A part of ocean with deep green sparkling water ."
+      ],
+      "scores": [
+        0.5065315365791321,
+        0.5045608282089233,
+        0.503272294998169,
+        0.4885317385196686,
+        0.48095184564590454,
+        0.4791066646575928,
+        0.4788331687450409,
+        0.47815558314323425,
+        0.47797641158103943,
+        0.4772699475288391
+      ],
+      "gt": "This is a part of ocean with deep green water ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_430.tif",
+        "Sydney_ORIGINAL_429.tif",
+        "Sydney_ORIGINAL_425.tif",
+        "Sydney_ORIGINAL_424.tif",
+        "Sydney_ORIGINAL_402.tif",
+        "Sydney_ORIGINAL_418.tif",
+        "Sydney_ORIGINAL_401.tif",
+        "Sydney_ORIGINAL_391.tif",
+        "Sydney_ORIGINAL_405.tif",
+        "Sydney_ORIGINAL_428.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_430.tif",
+        "Sydney_ORIGINAL_429.tif",
+        "Sydney_ORIGINAL_425.tif",
+        "Sydney_ORIGINAL_424.tif",
+        "Sydney_ORIGINAL_402.tif",
+        "Sydney_ORIGINAL_418.tif",
+        "Sydney_ORIGINAL_401.tif",
+        "Sydney_ORIGINAL_391.tif",
+        "Sydney_ORIGINAL_405.tif",
+        "Sydney_ORIGINAL_428.tif"
+      ],
+      "scores": [
+        0.8984590768814087,
+        0.8857430815696716,
+        0.8783845901489258,
+        0.8607626557350159,
+        0.8549084663391113,
+        0.8454563617706299,
+        0.8439220786094666,
+        0.8431411981582642,
+        0.8407628536224365,
+        0.8393135666847229
+      ]
+    }
+  },
+  "444.tif": {
+    "captions": {
+      "retrieved": [
+        "This is a part of ocean with deep green water shining .",
+        "This is a part of ocean with deep green water .",
+        "This is a part of ocean with deep green waters .",
+        "A part of ocean with deep green waters a red line at the corner .",
+        "This is a part of ocean with deep green sparkling water .",
+        "This is a part of deep shining ocean .",
+        "A part of ocean with deep green waters .",
+        "A part of ocean with deep green sparkling water .",
+        "A part of ocean with deep green sparkling waters .",
+        "This is a part of deep green sparkling sea a red line at the corner ."
+      ],
+      "top_10": [
+        "This is a part of ocean with deep green water shining .",
+        "This is a part of ocean with deep green water .",
+        "This is a part of ocean with deep green waters .",
+        "A part of ocean with deep green waters a red line at the corner .",
+        "This is a part of ocean with deep green sparkling water .",
+        "This is a part of deep shining ocean .",
+        "A part of ocean with deep green waters .",
+        "A part of ocean with deep green sparkling water .",
+        "A part of ocean with deep green sparkling waters .",
+        "This is a part of deep green sparkling sea a red line at the corner ."
+      ],
+      "scores": [
+        0.5421696305274963,
+        0.533288836479187,
+        0.5329371094703674,
+        0.5279893279075623,
+        0.5237547159194946,
+        0.5139583945274353,
+        0.5116379857063293,
+        0.5061297416687012,
+        0.5046586394309998,
+        0.5040407776832581
+      ],
+      "gt": "A part of ocean with deep green waters ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_430.tif",
+        "Sydney_ORIGINAL_429.tif",
+        "Sydney_ORIGINAL_402.tif",
+        "Sydney_ORIGINAL_425.tif",
+        "Sydney_ORIGINAL_413.tif",
+        "Sydney_ORIGINAL_418.tif",
+        "Sydney_ORIGINAL_391.tif",
+        "Sydney_ORIGINAL_403.tif",
+        "Sydney_ORIGINAL_427.tif",
+        "Sydney_ORIGINAL_412.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_430.tif",
+        "Sydney_ORIGINAL_429.tif",
+        "Sydney_ORIGINAL_402.tif",
+        "Sydney_ORIGINAL_425.tif",
+        "Sydney_ORIGINAL_413.tif",
+        "Sydney_ORIGINAL_418.tif",
+        "Sydney_ORIGINAL_391.tif",
+        "Sydney_ORIGINAL_403.tif",
+        "Sydney_ORIGINAL_427.tif",
+        "Sydney_ORIGINAL_412.tif"
+      ],
+      "scores": [
+        0.9535624384880066,
+        0.925448477268219,
+        0.9205911159515381,
+        0.920587956905365,
+        0.9091852903366089,
+        0.9088155627250671,
+        0.9086579084396362,
+        0.9062122702598572,
+        0.9010463953018188,
+        0.8984167575836182
+      ]
+    }
+  },
+  "445.tif": {
+    "captions": {
+      "retrieved": [
+        "A part of ocean with deep green waters .",
+        "A part of deep green shining ocean .",
+        "A part of ocean with deep green sparkling water .",
+        "A part of ocean with deep green sparkling waters .",
+        "This is a part of deep shining ocean .",
+        "This is a part of deep green sparkling sea .",
+        "This is a part of ocean with deep green waters .",
+        "This is a part of ocean with deep green water .",
+        "This is a part of ocean with deep green water shining .",
+        "This is a part of ocean with deep green sparkling water ."
+      ],
+      "top_10": [
+        "A part of ocean with deep green waters .",
+        "A part of deep green shining ocean .",
+        "A part of ocean with deep green sparkling water .",
+        "A part of ocean with deep green sparkling waters .",
+        "This is a part of deep shining ocean .",
+        "This is a part of deep green sparkling sea .",
+        "This is a part of ocean with deep green waters .",
+        "This is a part of ocean with deep green water .",
+        "This is a part of ocean with deep green water shining .",
+        "This is a part of ocean with deep green sparkling water ."
+      ],
+      "scores": [
+        0.5397771596908569,
+        0.5396546125411987,
+        0.5379846096038818,
+        0.5368993878364563,
+        0.5306537747383118,
+        0.5296075940132141,
+        0.5279731750488281,
+        0.5273373126983643,
+        0.5272049903869629,
+        0.5214711427688599
+      ],
+      "gt": "This is a part of deep green sparkling sea ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_403.tif",
+        "Sydney_ORIGINAL_382.tif",
+        "Sydney_ORIGINAL_391.tif",
+        "Sydney_ORIGINAL_418.tif",
+        "Sydney_ORIGINAL_412.tif",
+        "Sydney_ORIGINAL_402.tif",
+        "Sydney_ORIGINAL_413.tif",
+        "Sydney_ORIGINAL_401.tif",
+        "Sydney_ORIGINAL_405.tif",
+        "Sydney_ORIGINAL_430.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_403.tif",
+        "Sydney_ORIGINAL_382.tif",
+        "Sydney_ORIGINAL_391.tif",
+        "Sydney_ORIGINAL_418.tif",
+        "Sydney_ORIGINAL_412.tif",
+        "Sydney_ORIGINAL_402.tif",
+        "Sydney_ORIGINAL_413.tif",
+        "Sydney_ORIGINAL_401.tif",
+        "Sydney_ORIGINAL_405.tif",
+        "Sydney_ORIGINAL_430.tif"
+      ],
+      "scores": [
+        0.969872236251831,
+        0.9627001285552979,
+        0.9617156386375427,
+        0.9614573121070862,
+        0.9609078764915466,
+        0.9597393870353699,
+        0.9591072201728821,
+        0.9572349786758423,
+        0.9550286531448364,
+        0.9545425176620483
+      ]
+    }
+  },
+  "446.tif": {
+    "captions": {
+      "retrieved": [
+        "This is a part of ocean with deep green water shining .",
+        "This is a part of ocean with deep green waters .",
+        "This is a part of ocean with deep green water .",
+        "A part of ocean with deep green waters .",
+        "This is a part of ocean with deep green sparkling water .",
+        "A part of deep green shining ocean .",
+        "This is a part of deep green sparkling sea .",
+        "A part of ocean with deep green sparkling water .",
+        "A part of ocean with deep green sparkling waters .",
+        "This is a part of deep shining ocean ."
+      ],
+      "top_10": [
+        "This is a part of ocean with deep green water shining .",
+        "This is a part of ocean with deep green waters .",
+        "This is a part of ocean with deep green water .",
+        "A part of ocean with deep green waters .",
+        "This is a part of ocean with deep green sparkling water .",
+        "A part of deep green shining ocean .",
+        "This is a part of deep green sparkling sea .",
+        "A part of ocean with deep green sparkling water .",
+        "A part of ocean with deep green sparkling waters .",
+        "This is a part of deep shining ocean ."
+      ],
+      "scores": [
+        0.5675987005233765,
+        0.5662916898727417,
+        0.5658655762672424,
+        0.5543699264526367,
+        0.5501443147659302,
+        0.5464959144592285,
+        0.5430771112442017,
+        0.5419215559959412,
+        0.5405546426773071,
+        0.5405099391937256
+      ],
+      "gt": "A part of ocean with deep green waters ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_413.tif",
+        "Sydney_ORIGINAL_402.tif",
+        "Sydney_ORIGINAL_401.tif",
+        "Sydney_ORIGINAL_403.tif",
+        "Sydney_ORIGINAL_430.tif",
+        "Sydney_ORIGINAL_405.tif",
+        "Sydney_ORIGINAL_418.tif",
+        "Sydney_ORIGINAL_412.tif",
+        "Sydney_ORIGINAL_416.tif",
+        "Sydney_ORIGINAL_404.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_413.tif",
+        "Sydney_ORIGINAL_402.tif",
+        "Sydney_ORIGINAL_401.tif",
+        "Sydney_ORIGINAL_403.tif",
+        "Sydney_ORIGINAL_430.tif",
+        "Sydney_ORIGINAL_405.tif",
+        "Sydney_ORIGINAL_418.tif",
+        "Sydney_ORIGINAL_412.tif",
+        "Sydney_ORIGINAL_416.tif",
+        "Sydney_ORIGINAL_404.tif"
+      ],
+      "scores": [
+        0.9764336347579956,
+        0.9748544692993164,
+        0.9705588221549988,
+        0.9697162508964539,
+        0.9681333303451538,
+        0.9678086042404175,
+        0.9675536155700684,
+        0.9635559320449829,
+        0.9625353813171387,
+        0.9617643356323242
+      ]
+    }
+  },
+  "447.tif": {
+    "captions": {
+      "retrieved": [
+        "This is a part of ocean with deep green water shining .",
+        "This is a part of ocean with deep green waters .",
+        "This is a part of ocean with deep green water .",
+        "This is a part of ocean with deep green sparkling water .",
+        "A part of ocean with deep green waters .",
+        "This is a part of deep green sparkling sea .",
+        "A part of deep green shining ocean .",
+        "This is a part of deep shining ocean .",
+        "A part of ocean with deep green sparkling water .",
+        "A part of ocean with deep green sparkling waters ."
+      ],
+      "top_10": [
+        "This is a part of ocean with deep green water shining .",
+        "This is a part of ocean with deep green waters .",
+        "This is a part of ocean with deep green water .",
+        "This is a part of ocean with deep green sparkling water .",
+        "A part of ocean with deep green waters .",
+        "This is a part of deep green sparkling sea .",
+        "A part of deep green shining ocean .",
+        "This is a part of deep shining ocean .",
+        "A part of ocean with deep green sparkling water .",
+        "A part of ocean with deep green sparkling waters ."
+      ],
+      "scores": [
+        0.5795066952705383,
+        0.5752273797988892,
+        0.5741759538650513,
+        0.5609503984451294,
+        0.5572020411491394,
+        0.5526476502418518,
+        0.5494182109832764,
+        0.5461271405220032,
+        0.5451542139053345,
+        0.5448048710823059
+      ],
+      "gt": "This is a part of deep green sparkling sea ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_413.tif",
+        "Sydney_ORIGINAL_401.tif",
+        "Sydney_ORIGINAL_416.tif",
+        "Sydney_ORIGINAL_402.tif",
+        "Sydney_ORIGINAL_415.tif",
+        "Sydney_ORIGINAL_403.tif",
+        "Sydney_ORIGINAL_380.tif",
+        "Sydney_ORIGINAL_428.tif",
+        "Sydney_ORIGINAL_404.tif",
+        "Sydney_ORIGINAL_418.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_413.tif",
+        "Sydney_ORIGINAL_401.tif",
+        "Sydney_ORIGINAL_416.tif",
+        "Sydney_ORIGINAL_402.tif",
+        "Sydney_ORIGINAL_415.tif",
+        "Sydney_ORIGINAL_403.tif",
+        "Sydney_ORIGINAL_380.tif",
+        "Sydney_ORIGINAL_428.tif",
+        "Sydney_ORIGINAL_404.tif",
+        "Sydney_ORIGINAL_418.tif"
+      ],
+      "scores": [
+        0.9819270372390747,
+        0.9763816595077515,
+        0.9744538068771362,
+        0.9735508561134338,
+        0.9723487496376038,
+        0.9716154932975769,
+        0.9709259867668152,
+        0.9708527326583862,
+        0.9691364169120789,
+        0.9670569896697998
+      ]
+    }
+  },
+  "448.tif": {
+    "captions": {
+      "retrieved": [
+        "This is a part of deep green sparkling sea with a straight highway on the beach .",
+        "A part of ocean with deep green water while a highway passed by .",
+        "This is a part of deep green sparkling sea while a highway passed by .",
+        "A part of ocean with deep green waters while a highway passed by .",
+        "This is a part of deep green sparkling sea with a highway on the beach .",
+        "This is a part of deep green sparkling sea with a highway beside .",
+        "There is a highway beside the deep green ocean .",
+        "This is a part of ocean with deep green water shining and a straight highway on the beach .",
+        "This is a part of deep green sparkling sea with a highway passed by .",
+        "A part of deep green ocean with a highway beside ."
+      ],
+      "top_10": [
+        "This is a part of deep green sparkling sea with a straight highway on the beach .",
+        "A part of ocean with deep green water while a highway passed by .",
+        "This is a part of deep green sparkling sea while a highway passed by .",
+        "A part of ocean with deep green waters while a highway passed by .",
+        "This is a part of deep green sparkling sea with a highway on the beach .",
+        "This is a part of deep green sparkling sea with a highway beside .",
+        "There is a highway beside the deep green ocean .",
+        "This is a part of ocean with deep green water shining and a straight highway on the beach .",
+        "This is a part of deep green sparkling sea with a highway passed by .",
+        "A part of deep green ocean with a highway beside ."
+      ],
+      "scores": [
+        0.6093918681144714,
+        0.6063956022262573,
+        0.6060018539428711,
+        0.6020215749740601,
+        0.600989580154419,
+        0.5996501445770264,
+        0.5948439836502075,
+        0.5927883386611938,
+        0.5869795680046082,
+        0.5841015577316284
+      ],
+      "gt": "This is a part of ocean with deep green water shining and a highway beside ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_386.tif",
+        "Sydney_ORIGINAL_378.tif",
+        "Sydney_ORIGINAL_395.tif",
+        "Sydney_ORIGINAL_362.tif",
+        "Sydney_ORIGINAL_432.tif",
+        "Sydney_ORIGINAL_411.tif",
+        "Sydney_ORIGINAL_431.tif",
+        "Sydney_ORIGINAL_366.tif",
+        "Sydney_ORIGINAL_379.tif",
+        "Sydney_ORIGINAL_393.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_386.tif",
+        "Sydney_ORIGINAL_378.tif",
+        "Sydney_ORIGINAL_395.tif",
+        "Sydney_ORIGINAL_362.tif",
+        "Sydney_ORIGINAL_432.tif",
+        "Sydney_ORIGINAL_411.tif",
+        "Sydney_ORIGINAL_431.tif",
+        "Sydney_ORIGINAL_366.tif",
+        "Sydney_ORIGINAL_379.tif",
+        "Sydney_ORIGINAL_393.tif"
+      ],
+      "scores": [
+        0.9079076647758484,
+        0.9045100212097168,
+        0.8953455090522766,
+        0.8758329153060913,
+        0.8517049551010132,
+        0.8489515781402588,
+        0.8278603553771973,
+        0.809476375579834,
+        0.8035441040992737,
+        0.8024159669876099
+      ]
+    }
+  },
+  "449.tif": {
+    "captions": {
+      "retrieved": [
+        "This is a part of ocean with deep green water shining .",
+        "This is a part of ocean with deep green waters .",
+        "This is a part of ocean with deep green water .",
+        "This is a part of ocean with deep green sparkling water .",
+        "A part of ocean with deep green waters .",
+        "This is a part of deep green sparkling sea .",
+        "A part of ocean with deep green sparkling water .",
+        "A part of ocean with deep green sparkling waters .",
+        "A part of deep green shining ocean .",
+        "A part of ocean with deep green waters a red line at the corner ."
+      ],
+      "top_10": [
+        "This is a part of ocean with deep green water shining .",
+        "This is a part of ocean with deep green waters .",
+        "This is a part of ocean with deep green water .",
+        "This is a part of ocean with deep green sparkling water .",
+        "A part of ocean with deep green waters .",
+        "This is a part of deep green sparkling sea .",
+        "A part of ocean with deep green sparkling water .",
+        "A part of ocean with deep green sparkling waters .",
+        "A part of deep green shining ocean .",
+        "A part of ocean with deep green waters a red line at the corner ."
+      ],
+      "scores": [
+        0.5660536289215088,
+        0.5656619071960449,
+        0.5648043155670166,
+        0.553078293800354,
+        0.5470776557922363,
+        0.5428671836853027,
+        0.5392535924911499,
+        0.5383061170578003,
+        0.5286446213722229,
+        0.5176189541816711
+      ],
+      "gt": "This is a part of ocean with deep green water ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_403.tif",
+        "Sydney_ORIGINAL_427.tif",
+        "Sydney_ORIGINAL_405.tif",
+        "Sydney_ORIGINAL_415.tif",
+        "Sydney_ORIGINAL_401.tif",
+        "Sydney_ORIGINAL_413.tif",
+        "Sydney_ORIGINAL_425.tif",
+        "Sydney_ORIGINAL_416.tif",
+        "Sydney_ORIGINAL_402.tif",
+        "Sydney_ORIGINAL_404.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_403.tif",
+        "Sydney_ORIGINAL_427.tif",
+        "Sydney_ORIGINAL_405.tif",
+        "Sydney_ORIGINAL_415.tif",
+        "Sydney_ORIGINAL_401.tif",
+        "Sydney_ORIGINAL_413.tif",
+        "Sydney_ORIGINAL_425.tif",
+        "Sydney_ORIGINAL_416.tif",
+        "Sydney_ORIGINAL_402.tif",
+        "Sydney_ORIGINAL_404.tif"
+      ],
+      "scores": [
+        0.9577245712280273,
+        0.956566333770752,
+        0.9538019895553589,
+        0.9513624906539917,
+        0.9510695338249207,
+        0.9471569061279297,
+        0.9468899965286255,
+        0.9453258514404297,
+        0.9422416687011719,
+        0.941749095916748
+      ]
+    }
+  },
+  "450.tif": {
+    "captions": {
+      "retrieved": [
+        "This is a part of ocean with deep green waters .",
+        "This is a part of ocean with deep green water shining .",
+        "This is a part of ocean with deep green water .",
+        "This is a part of ocean with deep green sparkling water .",
+        "A part of ocean with deep green waters .",
+        "A part of ocean with deep green sparkling water .",
+        "A part of ocean with deep green sparkling waters .",
+        "This is a part of deep green sparkling sea .",
+        "A part of ocean with deep green waters a red line at the corner .",
+        "This is a part of deep shining ocean ."
+      ],
+      "top_10": [
+        "This is a part of ocean with deep green waters .",
+        "This is a part of ocean with deep green water shining .",
+        "This is a part of ocean with deep green water .",
+        "This is a part of ocean with deep green sparkling water .",
+        "A part of ocean with deep green waters .",
+        "A part of ocean with deep green sparkling water .",
+        "A part of ocean with deep green sparkling waters .",
+        "This is a part of deep green sparkling sea .",
+        "A part of ocean with deep green waters a red line at the corner .",
+        "This is a part of deep shining ocean ."
+      ],
+      "scores": [
+        0.5641114711761475,
+        0.5634136199951172,
+        0.5629875659942627,
+        0.5479492545127869,
+        0.5453165769577026,
+        0.5333693027496338,
+        0.532727062702179,
+        0.5273393392562866,
+        0.5252668857574463,
+        0.5219017267227173
+      ],
+      "gt": "A part of ocean with deep green waters ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_415.tif",
+        "Sydney_ORIGINAL_403.tif",
+        "Sydney_ORIGINAL_413.tif",
+        "Sydney_ORIGINAL_427.tif",
+        "Sydney_ORIGINAL_412.tif",
+        "Sydney_ORIGINAL_377.tif",
+        "Sydney_ORIGINAL_401.tif",
+        "Sydney_ORIGINAL_371.tif",
+        "Sydney_ORIGINAL_402.tif",
+        "Sydney_ORIGINAL_416.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_415.tif",
+        "Sydney_ORIGINAL_403.tif",
+        "Sydney_ORIGINAL_413.tif",
+        "Sydney_ORIGINAL_427.tif",
+        "Sydney_ORIGINAL_412.tif",
+        "Sydney_ORIGINAL_377.tif",
+        "Sydney_ORIGINAL_401.tif",
+        "Sydney_ORIGINAL_371.tif",
+        "Sydney_ORIGINAL_402.tif",
+        "Sydney_ORIGINAL_416.tif"
+      ],
+      "scores": [
+        0.9630020260810852,
+        0.9588601589202881,
+        0.9548928737640381,
+        0.9533421993255615,
+        0.9480568766593933,
+        0.9471447467803955,
+        0.9448595643043518,
+        0.9420291185379028,
+        0.9407305717468262,
+        0.9407273530960083
+      ]
+    }
+  },
+  "451.tif": {
+    "captions": {
+      "retrieved": [
+        "A part of ocean with dark waters .",
+        "A part of ocean with dark water .",
+        "There is a part of ocean with dark waters .",
+        "This is a part of ocean with dark water .",
+        "This is a part of ocean with deep green waters .",
+        "This is a part of ocean with deep green water .",
+        "This is a part of ocean with deep green water shining .",
+        "This is a part of deep shining ocean .",
+        "A part of ocean with deep green waters .",
+        "This is a part of ocean with deep green sparkling water ."
+      ],
+      "top_10": [
+        "A part of ocean with dark waters .",
+        "A part of ocean with dark water .",
+        "There is a part of ocean with dark waters .",
+        "This is a part of ocean with dark water .",
+        "This is a part of ocean with deep green waters .",
+        "This is a part of ocean with deep green water .",
+        "This is a part of ocean with deep green water shining .",
+        "This is a part of deep shining ocean .",
+        "A part of ocean with deep green waters .",
+        "This is a part of ocean with deep green sparkling water ."
+      ],
+      "scores": [
+        0.5652412176132202,
+        0.5633255243301392,
+        0.5617235898971558,
+        0.551468014717102,
+        0.5513526201248169,
+        0.5506666898727417,
+        0.5486310720443726,
+        0.5286350250244141,
+        0.5275784730911255,
+        0.5265299677848816
+      ],
+      "gt": "This is a part of ocean with deep green water ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_398.tif",
+        "Sydney_ORIGINAL_397.tif",
+        "Sydney_ORIGINAL_407.tif",
+        "Sydney_ORIGINAL_419.tif",
+        "Sydney_ORIGINAL_415.tif",
+        "Sydney_ORIGINAL_403.tif",
+        "Sydney_ORIGINAL_373.tif",
+        "Sydney_ORIGINAL_392.tif",
+        "Sydney_ORIGINAL_413.tif",
+        "Sydney_ORIGINAL_371.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_398.tif",
+        "Sydney_ORIGINAL_397.tif",
+        "Sydney_ORIGINAL_407.tif",
+        "Sydney_ORIGINAL_419.tif",
+        "Sydney_ORIGINAL_415.tif",
+        "Sydney_ORIGINAL_403.tif",
+        "Sydney_ORIGINAL_373.tif",
+        "Sydney_ORIGINAL_392.tif",
+        "Sydney_ORIGINAL_413.tif",
+        "Sydney_ORIGINAL_371.tif"
+      ],
+      "scores": [
+        0.9426006078720093,
+        0.9394254684448242,
+        0.9316235780715942,
+        0.9268591403961182,
+        0.9263098239898682,
+        0.9221293926239014,
+        0.9210343956947327,
+        0.9198789000511169,
+        0.917018473148346,
+        0.9156577587127686
+      ]
+    }
+  },
+  "539.tif": {
+    "captions": {
+      "retrieved": [
+        "A residential area with many houses arranged neatly and some industial houses beside .",
+        "Many roads with plants on the roadsides go through the industrial area .",
+        "An industrial area with many white buildings and warehouses .",
+        "Many warehouses and white buildings in the industrial area .",
+        "An industrial area with many white buildings and warehouses in it .",
+        "Some roads go through the industrial area with many buildings .",
+        "Many warehouses arranged in lines in the industrial area with some roads goes through .",
+        "Many warehouses arranged neatly in the industrial area .",
+        "There are many warehouses and white buildings in the industrial area .",
+        "Lots of warehouses arranged in lines in the industrial area ."
+      ],
+      "top_10": [
+        "A residential area with many houses arranged neatly and some industial houses beside .",
+        "Many roads with plants on the roadsides go through the industrial area .",
+        "An industrial area with many white buildings and warehouses .",
+        "Many warehouses and white buildings in the industrial area .",
+        "An industrial area with many white buildings and warehouses in it .",
+        "Some roads go through the industrial area with many buildings .",
+        "Many warehouses arranged in lines in the industrial area with some roads goes through .",
+        "Many warehouses arranged neatly in the industrial area .",
+        "There are many warehouses and white buildings in the industrial area .",
+        "Lots of warehouses arranged in lines in the industrial area ."
+      ],
+      "scores": [
+        0.5120757818222046,
+        0.5078659057617188,
+        0.5030978918075562,
+        0.5012625455856323,
+        0.5005959272384644,
+        0.4931696951389313,
+        0.49292105436325073,
+        0.48878005146980286,
+        0.48630616068840027,
+        0.4826553165912628
+      ],
+      "gt": "This is an industrial area with many white buildings densely arranged while a residential area beside ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_479.tif",
+        "Sydney_ORIGINAL_460.tif",
+        "Sydney_ORIGINAL_488.tif",
+        "Sydney_ORIGINAL_469.tif",
+        "Sydney_ORIGINAL_478.tif",
+        "Sydney_ORIGINAL_502.tif",
+        "Sydney_ORIGINAL_501.tif",
+        "Sydney_ORIGINAL_466.tif",
+        "Sydney_ORIGINAL_457.tif",
+        "Sydney_ORIGINAL_525.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_479.tif",
+        "Sydney_ORIGINAL_460.tif",
+        "Sydney_ORIGINAL_488.tif",
+        "Sydney_ORIGINAL_469.tif",
+        "Sydney_ORIGINAL_478.tif",
+        "Sydney_ORIGINAL_502.tif",
+        "Sydney_ORIGINAL_501.tif",
+        "Sydney_ORIGINAL_466.tif",
+        "Sydney_ORIGINAL_457.tif",
+        "Sydney_ORIGINAL_525.tif"
+      ],
+      "scores": [
+        0.8345447778701782,
+        0.8170261383056641,
+        0.7837061882019043,
+        0.7717773914337158,
+        0.7705543637275696,
+        0.7622626423835754,
+        0.7587812542915344,
+        0.7568764686584473,
+        0.7568414807319641,
+        0.7508924007415771
+      ]
+    }
+  },
+  "540.tif": {
+    "captions": {
+      "retrieved": [
+        "Many roads with plants on the roadsides go through the industrial area .",
+        "Some roads go through the industrial area with many buildings .",
+        "A crossroad in the middle of the industrial area .",
+        "There is a crossroad in the middle of the industrial area .",
+        "An industrial area with many houses beside .",
+        "This is an industrail area with many buildings with white roofs .",
+        "There are many white buildings in the industrial area with a crossroad in the middle .",
+        "An industrial area with many white buildings and a crossroad in the middle .",
+        "Many roads goes through the industrial area .",
+        "Some roads go through the industrial area with many white buildings ."
+      ],
+      "top_10": [
+        "Many roads with plants on the roadsides go through the industrial area .",
+        "Some roads go through the industrial area with many buildings .",
+        "A crossroad in the middle of the industrial area .",
+        "There is a crossroad in the middle of the industrial area .",
+        "An industrial area with many houses beside .",
+        "This is an industrail area with many buildings with white roofs .",
+        "There are many white buildings in the industrial area with a crossroad in the middle .",
+        "An industrial area with many white buildings and a crossroad in the middle .",
+        "Many roads goes through the industrial area .",
+        "Some roads go through the industrial area with many white buildings ."
+      ],
+      "scores": [
+        0.5427899360656738,
+        0.5384094715118408,
+        0.5351149439811707,
+        0.5310935974121094,
+        0.5275457501411438,
+        0.5205297470092773,
+        0.5172461271286011,
+        0.5131663084030151,
+        0.5118135213851929,
+        0.511580228805542
+      ],
+      "gt": "An industrial area with many white buildings densely arranged ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_485.tif",
+        "Sydney_ORIGINAL_492.tif",
+        "Sydney_ORIGINAL_460.tif",
+        "Sydney_ORIGINAL_473.tif",
+        "Sydney_ORIGINAL_471.tif",
+        "Sydney_ORIGINAL_493.tif",
+        "Sydney_ORIGINAL_472.tif",
+        "Sydney_ORIGINAL_515.tif",
+        "Sydney_ORIGINAL_514.tif",
+        "Sydney_ORIGINAL_503.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_485.tif",
+        "Sydney_ORIGINAL_492.tif",
+        "Sydney_ORIGINAL_460.tif",
+        "Sydney_ORIGINAL_473.tif",
+        "Sydney_ORIGINAL_471.tif",
+        "Sydney_ORIGINAL_493.tif",
+        "Sydney_ORIGINAL_472.tif",
+        "Sydney_ORIGINAL_515.tif",
+        "Sydney_ORIGINAL_514.tif",
+        "Sydney_ORIGINAL_503.tif"
+      ],
+      "scores": [
+        0.852878749370575,
+        0.8338832855224609,
+        0.8301965594291687,
+        0.8235413432121277,
+        0.818865180015564,
+        0.8181266784667969,
+        0.8132885098457336,
+        0.8050612211227417,
+        0.8037586808204651,
+        0.8033155202865601
+      ]
+    }
+  },
+  "541.tif": {
+    "captions": {
+      "retrieved": [
+        "There are many buildings densely arranged in the industrial buildings .",
+        "An industrial area with many buildings arranged densely .",
+        "Some roads go through the industrial area with many white buildings arranged densely .",
+        "There are many white buildings arranged densely in the industrail area .",
+        "Many buildings with white and red roofs arranged densely in the industrial area .",
+        "There are some buildings arranged densely in the residential area .",
+        "Many white buildings are densely arranged in the industrial area while some houses beside .",
+        "A railway passing by the industrial area which has some white buildings densely arranged .",
+        "Many white buildings arranged densely in the industrial area .",
+        "An industrial area with many white buildings arranged densely ."
+      ],
+      "top_10": [
+        "There are many buildings densely arranged in the industrial buildings .",
+        "An industrial area with many buildings arranged densely .",
+        "Some roads go through the industrial area with many white buildings arranged densely .",
+        "There are many white buildings arranged densely in the industrail area .",
+        "Many buildings with white and red roofs arranged densely in the industrial area .",
+        "There are some buildings arranged densely in the residential area .",
+        "Many white buildings are densely arranged in the industrial area while some houses beside .",
+        "A railway passing by the industrial area which has some white buildings densely arranged .",
+        "Many white buildings arranged densely in the industrial area .",
+        "An industrial area with many white buildings arranged densely ."
+      ],
+      "scores": [
+        0.5811536908149719,
+        0.5542460680007935,
+        0.5349964499473572,
+        0.5305793881416321,
+        0.5213360786437988,
+        0.5169686079025269,
+        0.5145618319511414,
+        0.5137479305267334,
+        0.5107494592666626,
+        0.5089176893234253
+      ],
+      "gt": "An industrial area with many white buildings densely arranged while a lawn beside ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_523.tif",
+        "Sydney_ORIGINAL_517.tif",
+        "Sydney_ORIGINAL_508.tif",
+        "Sydney_ORIGINAL_516.tif",
+        "Sydney_ORIGINAL_519.tif",
+        "Sydney_ORIGINAL_509.tif",
+        "Sydney_ORIGINAL_506.tif",
+        "Sydney_ORIGINAL_498.tif",
+        "Sydney_ORIGINAL_487.tif",
+        "Sydney_ORIGINAL_503.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_523.tif",
+        "Sydney_ORIGINAL_517.tif",
+        "Sydney_ORIGINAL_508.tif",
+        "Sydney_ORIGINAL_516.tif",
+        "Sydney_ORIGINAL_519.tif",
+        "Sydney_ORIGINAL_509.tif",
+        "Sydney_ORIGINAL_506.tif",
+        "Sydney_ORIGINAL_498.tif",
+        "Sydney_ORIGINAL_487.tif",
+        "Sydney_ORIGINAL_503.tif"
+      ],
+      "scores": [
+        0.7614741325378418,
+        0.751684844493866,
+        0.7369205951690674,
+        0.7360888123512268,
+        0.7193342447280884,
+        0.7192666530609131,
+        0.7191435694694519,
+        0.714266300201416,
+        0.7069039344787598,
+        0.6964900493621826
+      ]
+    }
+  },
+  "542.tif": {
+    "captions": {
+      "retrieved": [
+        "An industrial area with some buildings of white and orange roofs arranged neatly .",
+        "An industrial area with buildings of white and orange roofs .",
+        "This is an industrial area with some different white buildings .",
+        "Some roads with plants on the roadside pass through the industrial area .",
+        "There are some road with green plants on the roadside pass through the industrial area .",
+        "Some roads with plants on the roadside go through the industrial area .",
+        "This is an industrial area with some different white buildings and a river passed by .",
+        "An industrail area with many buildings of white and orange roofs .",
+        "An industrial area with some white buildings while some roads goes through this area .",
+        "There are some white buildings in the industrial area with some roads go through ."
+      ],
+      "top_10": [
+        "An industrial area with some buildings of white and orange roofs arranged neatly .",
+        "An industrial area with buildings of white and orange roofs .",
+        "This is an industrial area with some different white buildings .",
+        "Some roads with plants on the roadside pass through the industrial area .",
+        "There are some road with green plants on the roadside pass through the industrial area .",
+        "Some roads with plants on the roadside go through the industrial area .",
+        "This is an industrial area with some different white buildings and a river passed by .",
+        "An industrail area with many buildings of white and orange roofs .",
+        "An industrial area with some white buildings while some roads goes through this area .",
+        "There are some white buildings in the industrial area with some roads go through ."
+      ],
+      "scores": [
+        0.5145524740219116,
+        0.4895119071006775,
+        0.48445677757263184,
+        0.4642537832260132,
+        0.45797020196914673,
+        0.4556567668914795,
+        0.4530223309993744,
+        0.4522709846496582,
+        0.45122218132019043,
+        0.44914913177490234
+      ],
+      "gt": "There are many white buildings arranged densely in the industrial area with a lawn beside ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_455.tif",
+        "Sydney_ORIGINAL_498.tif",
+        "Sydney_ORIGINAL_454.tif",
+        "Sydney_ORIGINAL_469.tif",
+        "Sydney_ORIGINAL_526.tif",
+        "Sydney_ORIGINAL_506.tif",
+        "Sydney_ORIGINAL_482.tif",
+        "Sydney_ORIGINAL_523.tif",
+        "Sydney_ORIGINAL_489.tif",
+        "Sydney_ORIGINAL_468.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_455.tif",
+        "Sydney_ORIGINAL_498.tif",
+        "Sydney_ORIGINAL_454.tif",
+        "Sydney_ORIGINAL_469.tif",
+        "Sydney_ORIGINAL_526.tif",
+        "Sydney_ORIGINAL_506.tif",
+        "Sydney_ORIGINAL_482.tif",
+        "Sydney_ORIGINAL_523.tif",
+        "Sydney_ORIGINAL_489.tif",
+        "Sydney_ORIGINAL_468.tif"
+      ],
+      "scores": [
+        0.6067519783973694,
+        0.6000446081161499,
+        0.5896873474121094,
+        0.5888179540634155,
+        0.5884324908256531,
+        0.5878264904022217,
+        0.5816599726676941,
+        0.5758492946624756,
+        0.5690089464187622,
+        0.5645013451576233
+      ]
+    }
+  },
+  "543.tif": {
+    "captions": {
+      "retrieved": [],
+      "top_10": [
+        "there are many cars parking on the region beside the buildings in the industrial region .",
+        "many fields near the industrial area near the road .",
+        "many buildings are in an industriala area near some green trees .",
+        "An industrial area with many houses beside .",
+        "Many white buildings are densely arranged in the industrial area while some houses beside .",
+        "there is a farmland  a factory and a residential area together with some roads .",
+        "many industrial buildings are near a urban area and some green trees and meadows .",
+        "many buildings with cars near them are between farmlands and green trees respectively in an industrial area .",
+        "many buildings with parking lots and green trees are in an industrial area .",
+        "many green trees are around many buildings with many cars in an industrial area ."
+      ],
+      "scores": [
+        0.42395055294036865,
+        0.40878304839134216,
+        0.40660926699638367,
+        0.4051349461078644,
+        0.4028479754924774,
+        0.4009929597377777,
+        0.39579886198043823,
+        0.3951837420463562,
+        0.389045387506485,
+        0.3873245120048523
+      ],
+      "gt": "An industrial area with many white buildings and containers ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_474.tif",
+        "Sydney_ORIGINAL_517.tif",
+        "RSICD_ORIGINAL_industrial_326.jpg",
+        "RSICD_ORIGINAL_industrial_209.jpg",
+        "Sydney_ORIGINAL_523.tif",
+        "RSICD_ORIGINAL_industrial_244.jpg",
+        "RSICD_ORIGINAL_industrial_338.jpg",
+        "RSICD_ORIGINAL_industrial_331.jpg",
+        "RSICD_ORIGINAL_industrial_264.jpg",
+        "Sydney_ORIGINAL_516.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_474.tif",
+        "Sydney_ORIGINAL_517.tif",
+        "RSICD_ORIGINAL_industrial_326.jpg",
+        "RSICD_ORIGINAL_industrial_209.jpg",
+        "Sydney_ORIGINAL_523.tif",
+        "RSICD_ORIGINAL_industrial_244.jpg",
+        "RSICD_ORIGINAL_industrial_338.jpg",
+        "RSICD_ORIGINAL_industrial_331.jpg",
+        "RSICD_ORIGINAL_industrial_264.jpg",
+        "Sydney_ORIGINAL_516.tif"
+      ],
+      "scores": [
+        0.6507912278175354,
+        0.6185654401779175,
+        0.6180181503295898,
+        0.6155228018760681,
+        0.6113833785057068,
+        0.6014869213104248,
+        0.595596432685852,
+        0.5834610462188721,
+        0.5787225365638733,
+        0.5750535726547241
+      ]
+    }
+  },
+  "544.tif": {
+    "captions": {
+      "retrieved": [
+        "Many roads with plants on the roadsides go through the industrial area .",
+        "An industrial area with some white buildings densely arranged while some roads goes though .",
+        "An industrial area with some white buildings densely arranged while some roads go through .",
+        "There are some road with green plants on the roadside pass through the industrial area .",
+        "An industrial area with many white buildings arranged densely .",
+        "An industrial area with lots of cars parked neatly and many buildings beside .",
+        "Some roads with plants on the roadside pass through the industrial area .",
+        "An industrial area with many white buildings densely arranged .",
+        "Some roads with plants on the roadside go through the industrial area .",
+        "There are some white buildings arranged densely in the industrial area while some roads go through ."
+      ],
+      "top_10": [
+        "Many roads with plants on the roadsides go through the industrial area .",
+        "An industrial area with some white buildings densely arranged while some roads goes though .",
+        "An industrial area with some white buildings densely arranged while some roads go through .",
+        "There are some road with green plants on the roadside pass through the industrial area .",
+        "An industrial area with many white buildings arranged densely .",
+        "An industrial area with lots of cars parked neatly and many buildings beside .",
+        "Some roads with plants on the roadside pass through the industrial area .",
+        "An industrial area with many white buildings densely arranged .",
+        "Some roads with plants on the roadside go through the industrial area .",
+        "There are some white buildings arranged densely in the industrial area while some roads go through ."
+      ],
+      "scores": [
+        0.5063250064849854,
+        0.5050983428955078,
+        0.5050080418586731,
+        0.4989222586154938,
+        0.4855359196662903,
+        0.4851318299770355,
+        0.48341840505599976,
+        0.4823671281337738,
+        0.4812159538269043,
+        0.48088547587394714
+      ],
+      "gt": "An industrial area with many white buildings densely arranged while a residential area beside ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_498.tif",
+        "Sydney_ORIGINAL_506.tif",
+        "Sydney_ORIGINAL_527.tif",
+        "Sydney_ORIGINAL_454.tif",
+        "Sydney_ORIGINAL_519.tif",
+        "Sydney_ORIGINAL_515.tif",
+        "Sydney_ORIGINAL_500.tif",
+        "Sydney_ORIGINAL_482.tif",
+        "Sydney_ORIGINAL_517.tif",
+        "Sydney_ORIGINAL_481.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_498.tif",
+        "Sydney_ORIGINAL_506.tif",
+        "Sydney_ORIGINAL_527.tif",
+        "Sydney_ORIGINAL_454.tif",
+        "Sydney_ORIGINAL_519.tif",
+        "Sydney_ORIGINAL_515.tif",
+        "Sydney_ORIGINAL_500.tif",
+        "Sydney_ORIGINAL_482.tif",
+        "Sydney_ORIGINAL_517.tif",
+        "Sydney_ORIGINAL_481.tif"
+      ],
+      "scores": [
+        0.8064707517623901,
+        0.7492316961288452,
+        0.7416449785232544,
+        0.7411288022994995,
+        0.739651620388031,
+        0.7373838424682617,
+        0.7349629402160645,
+        0.7314449548721313,
+        0.7245675325393677,
+        0.7230969071388245
+      ]
+    }
+  },
+  "545.tif": {
+    "captions": {
+      "retrieved": [
+        "Many roads with plants on the roadsides go through the industrial area .",
+        "An industrial area with some white buildings densely arranged while some roads go through .",
+        "An industrial area with some white buildings densely arranged while some roads goes though .",
+        "Some roads with plants on the roadside go through the industrial area .",
+        "Some roads with plants on the roadside pass through the industrial area .",
+        "There are some white buildings arranged densely in the industrial area while some roads go through .",
+        "An industrial area with some white buildings while some roads goes through this area .",
+        "There are some white buildings in the industrial area with some roads go through .",
+        "An industrial area with many white buildings and some roads go through .",
+        "This is an industrial area with some white buildings densely arranged ."
+      ],
+      "top_10": [
+        "Many roads with plants on the roadsides go through the industrial area .",
+        "An industrial area with some white buildings densely arranged while some roads go through .",
+        "An industrial area with some white buildings densely arranged while some roads goes though .",
+        "Some roads with plants on the roadside go through the industrial area .",
+        "Some roads with plants on the roadside pass through the industrial area .",
+        "There are some white buildings arranged densely in the industrial area while some roads go through .",
+        "An industrial area with some white buildings while some roads goes through this area .",
+        "There are some white buildings in the industrial area with some roads go through .",
+        "An industrial area with many white buildings and some roads go through .",
+        "This is an industrial area with some white buildings densely arranged ."
+      ],
+      "scores": [
+        0.5508424043655396,
+        0.5284088850021362,
+        0.5283370614051819,
+        0.5229474902153015,
+        0.5226860046386719,
+        0.5203254818916321,
+        0.5028383731842041,
+        0.4994140863418579,
+        0.4981960952281952,
+        0.4962666630744934
+      ],
+      "gt": "An industrial area with many white buildings densely arranged while a residential area beside ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_522.tif",
+        "Sydney_ORIGINAL_527.tif",
+        "Sydney_ORIGINAL_499.tif",
+        "Sydney_ORIGINAL_517.tif",
+        "Sydney_ORIGINAL_506.tif",
+        "Sydney_ORIGINAL_473.tif",
+        "Sydney_ORIGINAL_483.tif",
+        "Sydney_ORIGINAL_521.tif",
+        "Sydney_ORIGINAL_500.tif",
+        "Sydney_ORIGINAL_471.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_522.tif",
+        "Sydney_ORIGINAL_527.tif",
+        "Sydney_ORIGINAL_499.tif",
+        "Sydney_ORIGINAL_517.tif",
+        "Sydney_ORIGINAL_506.tif",
+        "Sydney_ORIGINAL_473.tif",
+        "Sydney_ORIGINAL_483.tif",
+        "Sydney_ORIGINAL_521.tif",
+        "Sydney_ORIGINAL_500.tif",
+        "Sydney_ORIGINAL_471.tif"
+      ],
+      "scores": [
+        0.8066160082817078,
+        0.8018271327018738,
+        0.7997887134552002,
+        0.7974129915237427,
+        0.7961100339889526,
+        0.7950679063796997,
+        0.7886050343513489,
+        0.778690755367279,
+        0.7781787514686584,
+        0.776644766330719
+      ]
+    }
+  },
+  "546.tif": {
+    "captions": {
+      "retrieved": [
+        "There is a lawn and some plants beside the industrial area .",
+        "Some plants and a lawn beside an industrial area .",
+        "An industrial area with lots of white houses while a lawn beside .",
+        "An industrial area with many buildings of white and red roofs and a lawn beside .",
+        "An industrial area with some white buildings while a lawn beside .",
+        "An industrial area with some white buildings densely arranged while a lawn beside .",
+        "An industrial area with many white buildings and a lawn beside .",
+        "An industrial area with many white and red buildings while a lawn beside .",
+        "An industrail area with some white buildings while a railway passed by .",
+        "There is a railway passing by the industrial area ."
+      ],
+      "top_10": [
+        "There is a lawn and some plants beside the industrial area .",
+        "Some plants and a lawn beside an industrial area .",
+        "An industrial area with lots of white houses while a lawn beside .",
+        "An industrial area with many buildings of white and red roofs and a lawn beside .",
+        "An industrial area with some white buildings while a lawn beside .",
+        "An industrial area with some white buildings densely arranged while a lawn beside .",
+        "An industrial area with many white buildings and a lawn beside .",
+        "An industrial area with many white and red buildings while a lawn beside .",
+        "An industrail area with some white buildings while a railway passed by .",
+        "There is a railway passing by the industrial area ."
+      ],
+      "scores": [
+        0.5112533569335938,
+        0.5024664402008057,
+        0.49725955724716187,
+        0.48419690132141113,
+        0.48407354950904846,
+        0.47391390800476074,
+        0.4738016426563263,
+        0.47198486328125,
+        0.4704626798629761,
+        0.46261781454086304
+      ],
+      "gt": "There is a lawn with a industrial area beside ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_526.tif",
+        "Sydney_ORIGINAL_456.tif",
+        "Sydney_ORIGINAL_498.tif",
+        "Sydney_ORIGINAL_523.tif",
+        "Sydney_ORIGINAL_497.tif",
+        "Sydney_ORIGINAL_514.tif",
+        "Sydney_ORIGINAL_505.tif",
+        "Sydney_ORIGINAL_459.tif",
+        "Sydney_ORIGINAL_527.tif",
+        "Sydney_ORIGINAL_460.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_526.tif",
+        "Sydney_ORIGINAL_456.tif",
+        "Sydney_ORIGINAL_498.tif",
+        "Sydney_ORIGINAL_523.tif",
+        "Sydney_ORIGINAL_497.tif",
+        "Sydney_ORIGINAL_514.tif",
+        "Sydney_ORIGINAL_505.tif",
+        "Sydney_ORIGINAL_459.tif",
+        "Sydney_ORIGINAL_527.tif",
+        "Sydney_ORIGINAL_460.tif"
+      ],
+      "scores": [
+        0.7155564427375793,
+        0.6838432550430298,
+        0.678216278553009,
+        0.6626694202423096,
+        0.6595364212989807,
+        0.6533304452896118,
+        0.640347421169281,
+        0.6365271806716919,
+        0.636125922203064,
+        0.6256527900695801
+      ]
+    }
+  },
+  "547.tif": {
+    "captions": {
+      "retrieved": [
+        "An industrial area with many houses beside .",
+        "Many roads goes through the industrial area ."
+      ],
+      "top_10": [
+        "An industrial area with many houses beside .",
+        "Many roads goes through the industrial area .",
+        "Many warehouses and white buildings in the industrial area .",
+        "Lots of cars parked in the parking lot in the industrial area .",
+        "There are many buildings with white buildings in the industrial area .",
+        "An industrial area with many white buildings and warehouses .",
+        "Some roads go through the industrial area .",
+        "Many roads with plants on the roadsides go through the industrial area .",
+        "This is an industrail area with many buildings with white roofs .",
+        "An industrial area with many white buildings and warehouses in it ."
+      ],
+      "scores": [
+        0.45539379119873047,
+        0.4533500075340271,
+        0.4446033835411072,
+        0.44455766677856445,
+        0.4410027265548706,
+        0.4407038390636444,
+        0.4393234848976135,
+        0.4351051449775696,
+        0.4343847334384918,
+        0.43396854400634766
+      ],
+      "gt": "An industrial area with many white and grey buildings densely arranged while a lawn beside ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_460.tif",
+        "Sydney_ORIGINAL_492.tif",
+        "Sydney_ORIGINAL_466.tif",
+        "Sydney_ORIGINAL_490.tif",
+        "Sydney_ORIGINAL_479.tif",
+        "Sydney_ORIGINAL_478.tif",
+        "Sydney_ORIGINAL_493.tif",
+        "Sydney_ORIGINAL_488.tif",
+        "Sydney_ORIGINAL_452.tif",
+        "Sydney_ORIGINAL_491.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_460.tif",
+        "Sydney_ORIGINAL_492.tif",
+        "Sydney_ORIGINAL_466.tif",
+        "Sydney_ORIGINAL_490.tif",
+        "Sydney_ORIGINAL_479.tif",
+        "Sydney_ORIGINAL_478.tif",
+        "Sydney_ORIGINAL_493.tif",
+        "Sydney_ORIGINAL_488.tif",
+        "Sydney_ORIGINAL_452.tif",
+        "Sydney_ORIGINAL_491.tif"
+      ],
+      "scores": [
+        0.741634726524353,
+        0.7219328880310059,
+        0.710760235786438,
+        0.7091190218925476,
+        0.7081562280654907,
+        0.7063112258911133,
+        0.7052503228187561,
+        0.690964937210083,
+        0.685651421546936,
+        0.6683409810066223
+      ]
+    }
+  },
+  "608.tif": {
+    "captions": {
+      "retrieved": [],
+      "top_10": [
+        "A river with deep green water are beside two runways .",
+        "The two deep blue rivers go through the wasteland .",
+        "Two straight freeways go through the wasteland .",
+        "The two runways go through the clearing and one of the runways of the designation marking is 10L .",
+        "A river with deep green water are beside some runways .",
+        "Two straight runways with white mark lines on while a river beside .",
+        "There is a river beside two runways .",
+        "There are two runways with white mark lines on while a river beside .",
+        "There is a river beside some runways .",
+        "This is a part of deep green sparkling sea with two speedboats on the ocean ."
+      ],
+      "scores": [
+        0.4464995265007019,
+        0.4195358455181122,
+        0.41783541440963745,
+        0.417721152305603,
+        0.4177163243293762,
+        0.4124794006347656,
+        0.4117785394191742,
+        0.408988356590271,
+        0.4085213840007782,
+        0.40370190143585205
+      ],
+      "gt": "There is a narrow rectangular runway going through the lawn ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_583.tif",
+        "Sydney_ORIGINAL_581.tif",
+        "Sydney_ORIGINAL_584.tif",
+        "Sydney_ORIGINAL_592.tif",
+        "Sydney_ORIGINAL_587.tif",
+        "Sydney_ORIGINAL_579.tif",
+        "Sydney_ORIGINAL_593.tif",
+        "Sydney_ORIGINAL_586.tif",
+        "Sydney_ORIGINAL_599.tif",
+        "Sydney_ORIGINAL_585.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_583.tif",
+        "Sydney_ORIGINAL_581.tif",
+        "Sydney_ORIGINAL_584.tif",
+        "Sydney_ORIGINAL_592.tif",
+        "Sydney_ORIGINAL_587.tif",
+        "Sydney_ORIGINAL_579.tif",
+        "Sydney_ORIGINAL_593.tif",
+        "Sydney_ORIGINAL_586.tif",
+        "Sydney_ORIGINAL_599.tif",
+        "Sydney_ORIGINAL_585.tif"
+      ],
+      "scores": [
+        0.573667049407959,
+        0.5606698989868164,
+        0.5552070140838623,
+        0.5494377017021179,
+        0.5315767526626587,
+        0.5283839702606201,
+        0.5150305032730103,
+        0.5136483311653137,
+        0.5041027069091797,
+        0.5032556653022766
+      ]
+    }
+  },
+  "609.tif": {
+    "captions": {
+      "retrieved": [
+        "There is a river beside a straight runway .",
+        "Two straight runways with white mark lines on while a river beside .",
+        "A river with deep green water are beside a narrow runway .",
+        "A river with deep green water are beside two runways .",
+        "Some straight runways with white mark lines on while a river beside .",
+        "There is a river beside a narrow runway .",
+        "Two straight runways are parallel to each other while some white marking lines on them .",
+        "A river with deep green water are beside a runway .",
+        "Two straight white runways with a red airplane on the wide one are parallel to each other .",
+        "A straight runway with many mark lines on it while some lawns beside ."
+      ],
+      "top_10": [
+        "There is a river beside a straight runway .",
+        "Two straight runways with white mark lines on while a river beside .",
+        "A river with deep green water are beside a narrow runway .",
+        "A river with deep green water are beside two runways .",
+        "Some straight runways with white mark lines on while a river beside .",
+        "There is a river beside a narrow runway .",
+        "Two straight runways are parallel to each other while some white marking lines on them .",
+        "A river with deep green water are beside a runway .",
+        "Two straight white runways with a red airplane on the wide one are parallel to each other .",
+        "A straight runway with many mark lines on it while some lawns beside ."
+      ],
+      "scores": [
+        0.6094526052474976,
+        0.6016288995742798,
+        0.5867865085601807,
+        0.5835649371147156,
+        0.5727815628051758,
+        0.5714766979217529,
+        0.5671368837356567,
+        0.5608624815940857,
+        0.5590078234672546,
+        0.5557836294174194
+      ],
+      "gt": "There is a river beside a wide runway ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_584.tif",
+        "Sydney_ORIGINAL_598.tif",
+        "Sydney_ORIGINAL_592.tif",
+        "Sydney_ORIGINAL_599.tif",
+        "Sydney_ORIGINAL_591.tif",
+        "Sydney_ORIGINAL_586.tif",
+        "Sydney_ORIGINAL_597.tif",
+        "Sydney_ORIGINAL_594.tif",
+        "Sydney_ORIGINAL_600.tif",
+        "Sydney_ORIGINAL_596.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_584.tif",
+        "Sydney_ORIGINAL_598.tif",
+        "Sydney_ORIGINAL_592.tif",
+        "Sydney_ORIGINAL_599.tif",
+        "Sydney_ORIGINAL_591.tif",
+        "Sydney_ORIGINAL_586.tif",
+        "Sydney_ORIGINAL_597.tif",
+        "Sydney_ORIGINAL_594.tif",
+        "Sydney_ORIGINAL_600.tif",
+        "Sydney_ORIGINAL_596.tif"
+      ],
+      "scores": [
+        0.8424057364463806,
+        0.8393413424491882,
+        0.8389958739280701,
+        0.838747501373291,
+        0.8262131810188293,
+        0.8249188661575317,
+        0.8226456642150879,
+        0.8223592042922974,
+        0.8193615078926086,
+        0.8137549757957458
+      ]
+    }
+  },
+  "610.tif": {
+    "captions": {
+      "retrieved": [
+        "A river with deep green water are beside two runways .",
+        "A river with deep green water are beside a narrow runway .",
+        "A river with deep green water are beside a runway .",
+        "Two straight runways with white mark lines on while a river beside .",
+        "There is a river beside a narrow runway .",
+        "There are two runways with white mark lines on while a river beside .",
+        "A river with deep green water are beside some runways .",
+        "There is a river beside a straight runway ."
+      ],
+      "top_10": [
+        "A river with deep green water are beside two runways .",
+        "A river with deep green water are beside a narrow runway .",
+        "A river with deep green water are beside a runway .",
+        "Two straight runways with white mark lines on while a river beside .",
+        "There is a river beside a narrow runway .",
+        "There are two runways with white mark lines on while a river beside .",
+        "A river with deep green water are beside some runways .",
+        "There is a river beside a straight runway .",
+        "Two straight white runways with a red airplane on the wide one are parallel to each other .",
+        "A river with deep green waters beside a some runways ."
+      ],
+      "scores": [
+        0.5583814382553101,
+        0.5192679166793823,
+        0.5190576910972595,
+        0.48873084783554077,
+        0.4708319902420044,
+        0.46074849367141724,
+        0.4583386778831482,
+        0.4522966146469116,
+        0.4455982446670532,
+        0.4417235255241394
+      ],
+      "gt": "A narrow runway on the river bank ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_592.tif",
+        "Sydney_ORIGINAL_590.tif",
+        "Sydney_ORIGINAL_584.tif",
+        "Sydney_ORIGINAL_593.tif",
+        "Sydney_ORIGINAL_601.tif",
+        "Sydney_ORIGINAL_600.tif",
+        "Sydney_ORIGINAL_597.tif",
+        "Sydney_ORIGINAL_591.tif",
+        "Sydney_ORIGINAL_586.tif",
+        "Sydney_ORIGINAL_598.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_592.tif",
+        "Sydney_ORIGINAL_590.tif",
+        "Sydney_ORIGINAL_584.tif",
+        "Sydney_ORIGINAL_593.tif",
+        "Sydney_ORIGINAL_601.tif",
+        "Sydney_ORIGINAL_600.tif",
+        "Sydney_ORIGINAL_597.tif",
+        "Sydney_ORIGINAL_591.tif",
+        "Sydney_ORIGINAL_586.tif",
+        "Sydney_ORIGINAL_598.tif"
+      ],
+      "scores": [
+        0.6971696019172668,
+        0.6751796007156372,
+        0.6654655337333679,
+        0.6542249321937561,
+        0.6512803435325623,
+        0.6228200197219849,
+        0.6198123097419739,
+        0.6182323098182678,
+        0.5923861265182495,
+        0.5801490545272827
+      ]
+    }
+  },
+  "611.tif": {
+    "captions": {
+      "retrieved": [
+        "This is a part of ocean with a sand beach beside .",
+        "A river with deep green water are beside a runway .",
+        "A river with deep green water are beside a narrow runway .",
+        "This is a part of ocean with dark water with a sand beach beside .",
+        "This is a part of deep green sparkling sea with a sand beach beside .",
+        "A part of ocean with green sparkling water while a sand beach beside .",
+        "A part of ocean with deep green waters and a beach beside .",
+        "A river with deep green water are beside some runways .",
+        "A very wide river with some sands beside .",
+        "A part of ocean with deep green sparkling water and a sand beach beside ."
+      ],
+      "top_10": [
+        "This is a part of ocean with a sand beach beside .",
+        "A river with deep green water are beside a runway .",
+        "A river with deep green water are beside a narrow runway .",
+        "This is a part of ocean with dark water with a sand beach beside .",
+        "This is a part of deep green sparkling sea with a sand beach beside .",
+        "A part of ocean with green sparkling water while a sand beach beside .",
+        "A part of ocean with deep green waters and a beach beside .",
+        "A river with deep green water are beside some runways .",
+        "A very wide river with some sands beside .",
+        "A part of ocean with deep green sparkling water and a sand beach beside ."
+      ],
+      "scores": [
+        0.5052157044410706,
+        0.47645440697669983,
+        0.47043490409851074,
+        0.4700521230697632,
+        0.469038188457489,
+        0.46838757395744324,
+        0.46463656425476074,
+        0.46449074149131775,
+        0.46235543489456177,
+        0.461833119392395
+      ],
+      "gt": "A narrow curved runway are on the river bank ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_593.tif",
+        "Sydney_ORIGINAL_431.tif",
+        "Sydney_ORIGINAL_573.tif",
+        "Sydney_ORIGINAL_410.tif",
+        "Sydney_ORIGINAL_363.tif",
+        "Sydney_ORIGINAL_411.tif",
+        "Sydney_ORIGINAL_379.tif",
+        "Sydney_ORIGINAL_388.tif",
+        "Sydney_ORIGINAL_340.tif",
+        "Sydney_ORIGINAL_395.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_593.tif",
+        "Sydney_ORIGINAL_431.tif",
+        "Sydney_ORIGINAL_573.tif",
+        "Sydney_ORIGINAL_410.tif",
+        "Sydney_ORIGINAL_363.tif",
+        "Sydney_ORIGINAL_411.tif",
+        "Sydney_ORIGINAL_379.tif",
+        "Sydney_ORIGINAL_388.tif",
+        "Sydney_ORIGINAL_340.tif",
+        "Sydney_ORIGINAL_395.tif"
+      ],
+      "scores": [
+        0.6808948516845703,
+        0.6419996619224548,
+        0.6354535818099976,
+        0.6292515993118286,
+        0.624442994594574,
+        0.6193500757217407,
+        0.616506814956665,
+        0.6014634370803833,
+        0.593791127204895,
+        0.5920262336730957
+      ]
+    }
+  },
+  "612.tif": {
+    "captions": {
+      "retrieved": [
+        "There are some curved runways with many marking lines on it while some lawns beside .",
+        "Some curved ruwnays with many marking lines on it while some lawns beside .",
+        "This is a runway with many marking lines on it while some lawns beside .",
+        "A runway with many marking lines on it while some lawns beside .",
+        "There are some runways with white marking lines are intersected in the airport .",
+        "Many runways are intersected to each other while some lawns beside .",
+        "Many runways with marking lines and some lawn in the middle .",
+        "There are some runways with different kinds of marking lines .",
+        "Some runways with white marking lines on are intersected to each other .",
+        "There are some marking lines on the runways while some lawns beside ."
+      ],
+      "top_10": [
+        "There are some curved runways with many marking lines on it while some lawns beside .",
+        "Some curved ruwnays with many marking lines on it while some lawns beside .",
+        "This is a runway with many marking lines on it while some lawns beside .",
+        "A runway with many marking lines on it while some lawns beside .",
+        "There are some runways with white marking lines are intersected in the airport .",
+        "There are some runways with white marking lines are intersected in the airport .",
+        "Many runways are intersected to each other while some lawns beside .",
+        "Many runways are intersected to each other while some lawns beside .",
+        "Many runways with marking lines and some lawn in the middle .",
+        "There are some runways with different kinds of marking lines ."
+      ],
+      "scores": [
+        0.535113513469696,
+        0.5287222862243652,
+        0.5264143943786621,
+        0.5258484482765198,
+        0.5192094445228577,
+        0.5192093849182129,
+        0.5185588002204895,
+        0.5185587406158447,
+        0.517098069190979,
+        0.5164363384246826
+      ],
+      "gt": "There are some curved runways with many marking lines on it while some lawns beside ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_583.tif",
+        "Sydney_ORIGINAL_581.tif",
+        "Sydney_ORIGINAL_599.tif",
+        "Sydney_ORIGINAL_588.tif",
+        "Sydney_ORIGINAL_585.tif",
+        "Sydney_ORIGINAL_577.tif",
+        "Sydney_ORIGINAL_569.tif",
+        "Sydney_ORIGINAL_578.tif",
+        "Sydney_ORIGINAL_559.tif",
+        "Sydney_ORIGINAL_568.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_583.tif",
+        "Sydney_ORIGINAL_581.tif",
+        "Sydney_ORIGINAL_599.tif",
+        "Sydney_ORIGINAL_588.tif",
+        "Sydney_ORIGINAL_585.tif",
+        "Sydney_ORIGINAL_577.tif",
+        "Sydney_ORIGINAL_569.tif",
+        "Sydney_ORIGINAL_578.tif",
+        "Sydney_ORIGINAL_559.tif",
+        "Sydney_ORIGINAL_568.tif"
+      ],
+      "scores": [
+        0.8717818856239319,
+        0.8543114066123962,
+        0.8540016412734985,
+        0.8518545627593994,
+        0.8508719205856323,
+        0.849798858165741,
+        0.8475942015647888,
+        0.844199538230896,
+        0.838772177696228,
+        0.8330896496772766
+      ]
+    }
+  },
+  "613.tif": {
+    "captions": {
+      "retrieved": [
+        "Two straight runways are parallel to each other while some white marking lines on them .",
+        "There is a lawn separate two straight parallel runways .",
+        "Two straight runways separated by a lawn are parallel to each other .",
+        "There are some white marking lines on two parallel straight runways .",
+        "Two straight white runways with white marking lines on are parallel to each other .",
+        "Two straight white runways with a red airplane on the wide one are parallel to each other .",
+        "A straight runway with many mark lines on it while some lawns beside .",
+        "A straight runway with many marking lines on it while some lawns beside .",
+        "Two straight runways with white mark lines on while a river beside .",
+        "Some marking lines are on the straight runway while some lawns beside ."
+      ],
+      "top_10": [
+        "Two straight runways are parallel to each other while some white marking lines on them .",
+        "There is a lawn separate two straight parallel runways .",
+        "There is a lawn separate two straight parallel runways .",
+        "Two straight runways separated by a lawn are parallel to each other .",
+        "Two straight runways separated by a lawn are parallel to each other .",
+        "There are some white marking lines on two parallel straight runways .",
+        "There are some white marking lines on two parallel straight runways .",
+        "Two straight white runways with white marking lines on are parallel to each other .",
+        "Two straight white runways with white marking lines on are parallel to each other .",
+        "Two straight white runways with a red airplane on the wide one are parallel to each other ."
+      ],
+      "scores": [
+        0.6005399227142334,
+        0.5940902233123779,
+        0.5940901637077332,
+        0.5848395228385925,
+        0.5848394632339478,
+        0.564407467842102,
+        0.5644074082374573,
+        0.5546842217445374,
+        0.5546841621398926,
+        0.5061345100402832
+      ],
+      "gt": "There are some curved runways with many marking lines on it while some lawns beside ."
+    },
+    "images": {
+      "retrieved": [
+        "Sydney_ORIGINAL_585.tif",
+        "Sydney_ORIGINAL_578.tif",
+        "Sydney_ORIGINAL_583.tif",
+        "Sydney_ORIGINAL_599.tif",
+        "Sydney_ORIGINAL_551.tif",
+        "Sydney_ORIGINAL_594.tif",
+        "Sydney_ORIGINAL_584.tif",
+        "Sydney_ORIGINAL_586.tif",
+        "Sydney_ORIGINAL_568.tif",
+        "Sydney_ORIGINAL_577.tif"
+      ],
+      "top_10": [
+        "Sydney_ORIGINAL_585.tif",
+        "Sydney_ORIGINAL_578.tif",
+        "Sydney_ORIGINAL_583.tif",
+        "Sydney_ORIGINAL_599.tif",
+        "Sydney_ORIGINAL_551.tif",
+        "Sydney_ORIGINAL_594.tif",
+        "Sydney_ORIGINAL_584.tif",
+        "Sydney_ORIGINAL_586.tif",
+        "Sydney_ORIGINAL_568.tif",
+        "Sydney_ORIGINAL_577.tif"
+      ],
+      "scores": [
+        0.9398267269134521,
+        0.9115738272666931,
+        0.8984827399253845,
+        0.8899893760681152,
+        0.8799811005592346,
+        0.8757279515266418,
+        0.8749160170555115,
+        0.8724188208580017,
+        0.8480693101882935,
+        0.8448283672332764
+      ]
+    }
+  },
+  "threshold_img_txt": 0.447697177529335,
+  "threshold_img_img": 0.447697177529335
+}
